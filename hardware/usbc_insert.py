@@ -31,6 +31,9 @@ PITCH = 30.0                       # socket centre to socket centre
 OPEN_W, OPEN_H, WALL = PITCH + 19.5, 6.0, 8.0
 FIT_W, FIT_H = 0.3, 0.2            # total clearance of the printed parts in the opening
 
+CLIP_LESS = 0.5                    # clip only: thinner than the bezel through the stack. The 5.8 mm clip was
+                                   # too tall on the first build and had to be thinned by hand (2026-12-15)
+
 # ---- socket
 FLANGE_W, FLANGE_T, NOSE = 19.0, 3.5, 3.0
 HOLE_INSET = 2.2                   # ear hole centre from the flange end
@@ -49,6 +52,7 @@ BAR_H, BAR_T = 1.8, 2.0            # low bar behind each body, wires pass over i
 WIRE_GAP = 0.6                     # space between the back of a body and its bar
 
 PW, PH = OPEN_W - FIT_W, OPEN_H - FIT_H
+CH = PH - CLIP_LESS                # clip height through the stack
 SOCK_X = (-PITCH / 2, PITCH / 2)
 HOLES_X = [sx + s * (FLANGE_W / 2 - HOLE_INSET) for sx in SOCK_X for s in (-1, 1)]
 Y_FL = NOSE + FLANGE_T             # back of the flanges
@@ -76,16 +80,18 @@ def bezel():
 
 
 def clip():
+    def cbox(x0, x1, y0, y1, z0=-CH / 2, z1=CH / 2):
+        return ybox(x0, x1, y0, y1, z0, z1)
     assert WALL - Y_FL > 0.5
     gap_fl = PITCH - FLANGE_W - FLANGE_FIT            # between the two flanges
     gap_body = PITCH - BODY_W - BODY_FIT              # between the two bodies
-    c = ybox(-gap_fl / 2, gap_fl / 2, NOSE, Y_FL)     # centre block, front part (touches the bezel)
-    c += ybox(-gap_body / 2, gap_body / 2, Y_FL, CLIP_END)
+    c = cbox(-gap_fl / 2, gap_fl / 2, NOSE, Y_FL)     # centre block, front part (touches the bezel)
+    c += cbox(-gap_body / 2, gap_body / 2, Y_FL, CLIP_END)
     for s in (-1, 1):
         inner = s * (PITCH / 2 + BODY_W / 2 + BODY_FIT / 2)
-        c += ybox(*sorted((inner, s * PW / 2)), Y_FL, CLIP_END)                           # outer arm
-        c += ybox(*sorted((s * PW / 2, s * (PW / 2 + EAR))), WALL, WALL + EAR_T)          # ear
-        c += ybox(*sorted((s * gap_body / 2, inner)), CLIP_END - BAR_T, CLIP_END, -PH / 2, -PH / 2 + BAR_H)  # bar
+        c += cbox(*sorted((inner, s * PW / 2)), Y_FL, CLIP_END)                           # outer arm
+        c += cbox(*sorted((s * PW / 2, s * (PW / 2 + EAR))), WALL, WALL + EAR_T)          # ear
+        c += cbox(*sorted((s * gap_body / 2, inner)), CLIP_END - BAR_T, CLIP_END, -CH / 2, -CH / 2 + BAR_H)  # bar
     for x in HOLES_X:
         c -= ycyl(SCREW_TAP, Y_FL, CLIP_END, x)
     c -= ycyl(SCREW_TAP, NOSE, CLIP_END, 0.0)
@@ -110,5 +116,5 @@ if __name__ == "__main__":
         print(f"{name}: {bb.size.X:.2f} x {bb.size.Y:.2f} x {bb.size.Z:.2f} mm")
     print("overlaps (should be 0): clip/sockets", round(sum((c & q).volume for q in s), 3),
           " bezel/sockets", round(sum((b & q).volume for q in s), 3), " bezel/clip", round((b & c).volume, 3))
-    print(f"opening {OPEN_W} x {OPEN_H} x {WALL}; parts {PW:.1f} x {PH:.1f}; clip reaches {CLIP_END - WALL:.1f} into the case; "
+    print(f"opening {OPEN_W} x {OPEN_H} x {WALL}; bezel {PW:.1f} x {PH:.1f}, clip {CH:.1f} tall; clip reaches {CLIP_END - WALL:.1f} into the case; "
           f"outer arm {PW / 2 - (PITCH / 2 + BODY_W / 2 + BODY_FIT / 2):.2f} wide, centre block {PITCH - FLANGE_W - FLANGE_FIT:.1f} then {PITCH - BODY_W - BODY_FIT:.1f}")
