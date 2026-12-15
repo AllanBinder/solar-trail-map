@@ -1,0 +1,13 @@
+{
+  "_about": "Hanoi province pack (2026-12-10). Whole province (OSM relation 1903516) at z9-12 in the light overview style, clipped to the boundary plus 1 km; Ham Lon (Soc Son) hiking detail from samples/hamlon.tpk: z13-14 over the whole Ham Lon box, z15 over the forested hill, z16 over the hill core with the lake. Rebuild: see tools/README.md 'Region packs'.",
+  "out": "../../firmware/data/maps/hanoi.tpk",
+  "sidecar": "build/hanoi.txt",
+  "boundary": "hanoi_boundary.geojson",
+  "budget": 1480000,
+  "layers": [
+    {"name": "province", "pack": "build/hanoi_overview.tpk", "zooms": "9-12", "clip": true, "clip_buffer_km": 1.0},
+    {"name": "Ham Lon", "pack": "../samples/hamlon.tpk", "zooms": "13-14"},
+    {"name": "Ham Lon hill z15", "pack": "../samples/hamlon.tpk", "zooms": "15", "bbox_only": [105.775, 21.295, 105.810, 21.325]},
+    {"name": "Ham Lon core z16", "pack": "../samples/hamlon.tpk", "zooms": "16", "bbox_only": [105.778, 21.297, 105.808, 21.322]}
+  ]
+}

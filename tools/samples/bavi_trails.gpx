@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trail-slate-tools" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ba Vi summit paths (OSM, ODbL)</name></metadata>
+<wpt lat="21.048820" lon="105.346220"><ele>845.0</ele><name>Núi Hang Hùm</name></wpt>
+<wpt lat="21.057996" lon="105.367347"><ele>1296.0</ele><name>Đỉnh Vua</name></wpt>
+<wpt lat="21.062345" lon="105.360749"><ele>1226.0</ele><name>Đỉnh Tản Viên</name></wpt>
+<wpt lat="21.069448" lon="105.358007"><ele>1131.0</ele><name>Đỉnh Ngọc Hoa</name></wpt>
+<trk><name>OSM path 1570426532</name>
+<trkseg>
+<trkpt lat="21.058271" lon="105.367121"></trkpt>
+<trkpt lat="21.057908" lon="105.367148"></trkpt>
+<trkpt lat="21.057661" lon="105.367424"></trkpt>
+<trkpt lat="21.057661" lon="105.367562"></trkpt>
+<trkpt lat="21.057700" lon="105.367584"></trkpt>
+<trkpt lat="21.057820" lon="105.367571"></trkpt>
+<trkpt lat="21.058065" lon="105.367442"></trkpt>
+<trkpt lat="21.058139" lon="105.367282"></trkpt>
+<trkpt lat="21.058271" lon="105.367121"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1570426533</name>
+<trkseg>
+<trkpt lat="21.057770" lon="105.367280"></trkpt>
+<trkpt lat="21.057608" lon="105.367190"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1570426530</name>
+<trkseg>
+<trkpt lat="21.060648" lon="105.363265"></trkpt>
+<trkpt lat="21.060655" lon="105.363079"></trkpt>
+<trkpt lat="21.060813" lon="105.362857"></trkpt>
+<trkpt lat="21.060861" lon="105.362755"></trkpt>
+<trkpt lat="21.060905" lon="105.362514"></trkpt>
+<trkpt lat="21.061179" lon="105.362017"></trkpt>
+<trkpt lat="21.061387" lon="105.361892"></trkpt>
+<trkpt lat="21.061442" lon="105.361801"></trkpt>
+<trkpt lat="21.061550" lon="105.361711"></trkpt>
+<trkpt lat="21.061679" lon="105.361678"></trkpt>
+<trkpt lat="21.061744" lon="105.361473"></trkpt>
+<trkpt lat="21.061954" lon="105.361374"></trkpt>
+<trkpt lat="21.062062" lon="105.361376"></trkpt>
+<trkpt lat="21.062126" lon="105.361345"></trkpt>
+<trkpt lat="21.062162" lon="105.360869"></trkpt>
+<trkpt lat="21.062284" lon="105.360670"></trkpt>
+<trkpt lat="21.062372" lon="105.360622"></trkpt>
+<trkpt lat="21.062461" lon="105.360628"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1570426531</name>
+<trkseg>
+<trkpt lat="21.060648" lon="105.363265"></trkpt>
+<trkpt lat="21.060576" lon="105.363211"></trkpt>
+<trkpt lat="21.060376" lon="105.363218"></trkpt>
+<trkpt lat="21.060119" lon="105.363322"></trkpt>
+<trkpt lat="21.060043" lon="105.363371"></trkpt>
+<trkpt lat="21.059985" lon="105.363461"></trkpt>
+<trkpt lat="21.060094" lon="105.364042"></trkpt>
+<trkpt lat="21.060266" lon="105.364383"></trkpt>
+<trkpt lat="21.060181" lon="105.364568"></trkpt>
+<trkpt lat="21.059823" lon="105.365105"></trkpt>
+<trkpt lat="21.059811" lon="105.365429"></trkpt>
+<trkpt lat="21.059753" lon="105.365432"></trkpt>
+<trkpt lat="21.059582" lon="105.365294"></trkpt>
+<trkpt lat="21.059504" lon="105.365200"></trkpt>
+<trkpt lat="21.059428" lon="105.365006"></trkpt>
+<trkpt lat="21.059346" lon="105.365001"></trkpt>
+<trkpt lat="21.059271" lon="105.365118"></trkpt>
+<trkpt lat="21.059217" lon="105.365269"></trkpt>
+<trkpt lat="21.059226" lon="105.365464"></trkpt>
+<trkpt lat="21.059506" lon="105.365982"></trkpt>
+<trkpt lat="21.059527" lon="105.366120"></trkpt>
+<trkpt lat="21.059501" lon="105.366175"></trkpt>
+<trkpt lat="21.059456" lon="105.366188"></trkpt>
+<trkpt lat="21.059128" lon="105.365883"></trkpt>
+<trkpt lat="21.059070" lon="105.365856"></trkpt>
+<trkpt lat="21.059004" lon="105.365901"></trkpt>
+<trkpt lat="21.059150" lon="105.366597"></trkpt>
+<trkpt lat="21.059155" lon="105.366829"></trkpt>
+<trkpt lat="21.059099" lon="105.366986"></trkpt>
+<trkpt lat="21.059013" lon="105.367083"></trkpt>
+<trkpt lat="21.058956" lon="105.367068"></trkpt>
+<trkpt lat="21.058962" lon="105.366889"></trkpt>
+<trkpt lat="21.058939" lon="105.366836"></trkpt>
+<trkpt lat="21.058735" lon="105.366563"></trkpt>
+<trkpt lat="21.058654" lon="105.366531"></trkpt>
+<trkpt lat="21.058355" lon="105.366812"></trkpt>
+<trkpt lat="21.058325" lon="105.366897"></trkpt>
+<trkpt lat="21.058340" lon="105.367062"></trkpt>
+<trkpt lat="21.058271" lon="105.367121"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 222069957</name>
+<trkseg>
+<trkpt lat="21.073548" lon="105.364854"></trkpt>
+<trkpt lat="21.073340" lon="105.364942"></trkpt>
+<trkpt lat="21.073141" lon="105.364828"></trkpt>
+<trkpt lat="21.072997" lon="105.364650"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1570426536</name>
+<trkseg>
+<trkpt lat="21.073493" lon="105.365121"></trkpt>
+<trkpt lat="21.073340" lon="105.364942"></trkpt>
+</trkseg>
+</trk>
+</gpx>

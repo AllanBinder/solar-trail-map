@@ -1,0 +1,20 @@
+solar-trail-map
+Copyright 2026 Loggr LLC
+
+This product includes software developed by Loggr LLC and contributors.
+
+Licensing
+---------
+Firmware, tools and everything else not listed below or in THIRD_PARTY.md:
+Apache License, Version 2.0 (see LICENSE).
+hardware/ (case cut files, printed parts and their generators):
+CERN-OHL-P v2 (see hardware/LICENSE).
+Map packs and trail files (*.tpk, *.gpx, *.geojson): made from OpenStreetMap
+data, Open Database License (see THIRD_PARTY.md).
+
+Trademarks
+----------
+The name "Muon Sortes" is a trademark of Loggr LLC. The licenses above do not
+grant any right to use that mark or to imply the project is made or endorsed
+by Loggr LLC. "Based on AllanBinder/solar-trail-map" with a link to the source
+is welcome.

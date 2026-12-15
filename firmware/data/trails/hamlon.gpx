@@ -1,0 +1,3858 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trail-slate-tools" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ham Lon, Soc Son</name></metadata>
+<wpt lat="21.29391" lon="105.79521"><name>DT35 Viewpoint</name><desc>viewpoint</desc></wpt>
+<wpt lat="21.29835" lon="105.79888"><name>Son Trang Camping</name><desc>camp site</desc></wpt>
+<wpt lat="21.28764" lon="105.82232"><ele>309.0</ele><name>Núi Đền</name><desc>peak</desc></wpt>
+<wpt lat="21.30705" lon="105.77385"><ele>290.0</ele><name>Llum Peak</name><desc>peak</desc></wpt>
+<wpt lat="21.30904" lon="105.78376"><name>Ban Tien Lake Viewpoint</name><desc>viewpoint</desc></wpt>
+<wpt lat="21.31394" lon="105.78321"><ele>335.0</ele><name>Lonely Tree Viewpoint</name><desc>viewpoint</desc></wpt>
+<wpt lat="21.30331" lon="105.78876"><ele>430.0</ele><name>Núi A Hưn</name><desc>peak</desc></wpt>
+<wpt lat="21.30568" lon="105.78889"><ele>425.0</ele><name>Đỉnh Ngạo Thiên</name><desc>peak</desc></wpt>
+<wpt lat="21.30415" lon="105.79926"><name>Thông Thả Camping</name><desc>camp site</desc></wpt>
+<wpt lat="21.30603" lon="105.79906"><name>Boar Glamping</name><desc>camp site</desc></wpt>
+<wpt lat="21.30690" lon="105.79974"><name>Lieu Mung Camping</name><desc>camp site</desc></wpt>
+<wpt lat="21.31415" lon="105.79307"><name>Silverstone Viewpoint</name><desc>viewpoint</desc></wpt>
+<wpt lat="21.31410" lon="105.78895"><ele>462.0</ele><name>Núi Hàm Lợn</name><desc>peak</desc></wpt>
+<wpt lat="21.32409" lon="105.78149"><ele>90.0</ele><name>Camp site</name><desc>camp site</desc></wpt>
+<wpt lat="21.31755" lon="105.79373"><name>Đồi Sim</name><desc>viewpoint</desc></wpt>
+<wpt lat="21.31880" lon="105.79436"><name>Minh Tri Viewpoint</name><desc>viewpoint</desc></wpt>
+<wpt lat="21.31839" lon="105.79539"><name>Doc Cam Viewpoint</name><desc>viewpoint</desc></wpt>
+<wpt lat="21.30441" lon="105.80391"><name>Chu Thien Camping</name><desc>camp site</desc></wpt>
+<wpt lat="21.30458" lon="105.80459"><name>Trang Thieu Camping</name><desc>camp site</desc></wpt>
+<wpt lat="21.29868" lon="105.77505"><name>Hồ Ban Tiện</name><desc>lake</desc></wpt>
+<wpt lat="21.30380" lon="105.80039"><name>Hồ Hàm Lợn</name><desc>lake</desc></wpt>
+<wpt lat="21.31605" lon="105.77305"><name>Hồ Đồng Đò</name><desc>lake</desc></wpt>
+<wpt lat="21.31709" lon="105.80993"><name>Hồ Hoa Sơn</name><desc>lake</desc></wpt>
+<wpt lat="21.30086" lon="105.80074"><name>NS14-Ham Lon Lake</name></wpt>
+<wpt lat="21.31169" lon="105.77884"><name>Llum Lookout Tower</name><desc>tower</desc></wpt>
+<wpt lat="21.29519" lon="105.79957"><name>Ham Lon Lookout Tower</name><desc>tower</desc></wpt>
+<wpt lat="21.32240" lon="105.81100"><ele>90.0</ele><name>Chom Nui Lookout Tower</name><desc>tower</desc></wpt>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.31527" lon="105.78987"></trkpt>
+<trkpt lat="21.31484" lon="105.78971"></trkpt>
+<trkpt lat="21.31403" lon="105.78874"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Chan Ai 2025</name>
+<trkseg>
+<trkpt lat="21.29340" lon="105.78247"></trkpt>
+<trkpt lat="21.29327" lon="105.78291"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Trail</name>
+<trkseg>
+<trkpt lat="21.32615" lon="105.79776"></trkpt>
+<trkpt lat="21.32584" lon="105.79771"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Fire Trail</name>
+<trkseg>
+<trkpt lat="21.28370" lon="105.80516"></trkpt>
+<trkpt lat="21.28377" lon="105.80460"></trkpt>
+<trkpt lat="21.28395" lon="105.80406"></trkpt>
+<trkpt lat="21.28414" lon="105.80376"></trkpt>
+<trkpt lat="21.28591" lon="105.80181"></trkpt>
+<trkpt lat="21.28636" lon="105.80086"></trkpt>
+<trkpt lat="21.28855" lon="105.79913"></trkpt>
+<trkpt lat="21.28884" lon="105.79872"></trkpt>
+<trkpt lat="21.28990" lon="105.79821"></trkpt>
+<trkpt lat="21.29028" lon="105.79820"></trkpt>
+<trkpt lat="21.29041" lon="105.79832"></trkpt>
+<trkpt lat="21.29050" lon="105.79877"></trkpt>
+<trkpt lat="21.29070" lon="105.79933"></trkpt>
+<trkpt lat="21.29088" lon="105.80039"></trkpt>
+<trkpt lat="21.29093" lon="105.80049"></trkpt>
+<trkpt lat="21.29111" lon="105.80067"></trkpt>
+<trkpt lat="21.29154" lon="105.80087"></trkpt>
+<trkpt lat="21.29186" lon="105.80091"></trkpt>
+<trkpt lat="21.29212" lon="105.80080"></trkpt>
+<trkpt lat="21.29239" lon="105.80044"></trkpt>
+<trkpt lat="21.29258" lon="105.79998"></trkpt>
+<trkpt lat="21.29298" lon="105.79953"></trkpt>
+<trkpt lat="21.29407" lon="105.79887"></trkpt>
+<trkpt lat="21.29468" lon="105.79862"></trkpt>
+<trkpt lat="21.29538" lon="105.79856"></trkpt>
+<trkpt lat="21.29584" lon="105.79813"></trkpt>
+<trkpt lat="21.29622" lon="105.79811"></trkpt>
+<trkpt lat="21.29649" lon="105.79797"></trkpt>
+<trkpt lat="21.29656" lon="105.79778"></trkpt>
+<trkpt lat="21.29648" lon="105.79756"></trkpt>
+<trkpt lat="21.29638" lon="105.79746"></trkpt>
+<trkpt lat="21.29562" lon="105.79713"></trkpt>
+<trkpt lat="21.29547" lon="105.79680"></trkpt>
+<trkpt lat="21.29553" lon="105.79666"></trkpt>
+<trkpt lat="21.29561" lon="105.79659"></trkpt>
+<trkpt lat="21.29623" lon="105.79635"></trkpt>
+<trkpt lat="21.29668" lon="105.79578"></trkpt>
+<trkpt lat="21.29677" lon="105.79574"></trkpt>
+<trkpt lat="21.29748" lon="105.79574"></trkpt>
+<trkpt lat="21.29798" lon="105.79608"></trkpt>
+<trkpt lat="21.29816" lon="105.79610"></trkpt>
+<trkpt lat="21.29832" lon="105.79597"></trkpt>
+<trkpt lat="21.29836" lon="105.79572"></trkpt>
+<trkpt lat="21.29844" lon="105.79565"></trkpt>
+<trkpt lat="21.29885" lon="105.79569"></trkpt>
+<trkpt lat="21.29909" lon="105.79581"></trkpt>
+<trkpt lat="21.29956" lon="105.79620"></trkpt>
+<trkpt lat="21.29966" lon="105.79619"></trkpt>
+<trkpt lat="21.29978" lon="105.79612"></trkpt>
+<trkpt lat="21.29983" lon="105.79600"></trkpt>
+<trkpt lat="21.29987" lon="105.79541"></trkpt>
+<trkpt lat="21.29994" lon="105.79530"></trkpt>
+<trkpt lat="21.30021" lon="105.79498"></trkpt>
+<trkpt lat="21.30040" lon="105.79492"></trkpt>
+<trkpt lat="21.30052" lon="105.79502"></trkpt>
+<trkpt lat="21.30079" lon="105.79544"></trkpt>
+<trkpt lat="21.30136" lon="105.79573"></trkpt>
+<trkpt lat="21.30180" lon="105.79582"></trkpt>
+<trkpt lat="21.30206" lon="105.79579"></trkpt>
+<trkpt lat="21.30218" lon="105.79574"></trkpt>
+<trkpt lat="21.30239" lon="105.79553"></trkpt>
+<trkpt lat="21.30248" lon="105.79530"></trkpt>
+<trkpt lat="21.30254" lon="105.79523"></trkpt>
+<trkpt lat="21.30284" lon="105.79514"></trkpt>
+<trkpt lat="21.30312" lon="105.79496"></trkpt>
+<trkpt lat="21.30334" lon="105.79428"></trkpt>
+<trkpt lat="21.30344" lon="105.79410"></trkpt>
+<trkpt lat="21.30371" lon="105.79383"></trkpt>
+<trkpt lat="21.30382" lon="105.79379"></trkpt>
+<trkpt lat="21.30395" lon="105.79387"></trkpt>
+<trkpt lat="21.30404" lon="105.79441"></trkpt>
+<trkpt lat="21.30422" lon="105.79468"></trkpt>
+<trkpt lat="21.30476" lon="105.79521"></trkpt>
+<trkpt lat="21.30503" lon="105.79617"></trkpt>
+<trkpt lat="21.30509" lon="105.79624"></trkpt>
+<trkpt lat="21.30524" lon="105.79630"></trkpt>
+<trkpt lat="21.30536" lon="105.79625"></trkpt>
+<trkpt lat="21.30558" lon="105.79602"></trkpt>
+<trkpt lat="21.30558" lon="105.79590"></trkpt>
+<trkpt lat="21.30542" lon="105.79541"></trkpt>
+<trkpt lat="21.30557" lon="105.79502"></trkpt>
+<trkpt lat="21.30580" lon="105.79483"></trkpt>
+<trkpt lat="21.30631" lon="105.79460"></trkpt>
+<trkpt lat="21.30667" lon="105.79431"></trkpt>
+<trkpt lat="21.30688" lon="105.79423"></trkpt>
+<trkpt lat="21.30704" lon="105.79427"></trkpt>
+<trkpt lat="21.30707" lon="105.79463"></trkpt>
+<trkpt lat="21.30717" lon="105.79491"></trkpt>
+<trkpt lat="21.30721" lon="105.79497"></trkpt>
+<trkpt lat="21.30735" lon="105.79500"></trkpt>
+<trkpt lat="21.30847" lon="105.79490"></trkpt>
+<trkpt lat="21.30856" lon="105.79473"></trkpt>
+<trkpt lat="21.30847" lon="105.79428"></trkpt>
+<trkpt lat="21.30852" lon="105.79420"></trkpt>
+<trkpt lat="21.30868" lon="105.79414"></trkpt>
+<trkpt lat="21.30881" lon="105.79415"></trkpt>
+<trkpt lat="21.30890" lon="105.79442"></trkpt>
+<trkpt lat="21.30908" lon="105.79456"></trkpt>
+<trkpt lat="21.30970" lon="105.79461"></trkpt>
+<trkpt lat="21.30977" lon="105.79471"></trkpt>
+<trkpt lat="21.30977" lon="105.79483"></trkpt>
+<trkpt lat="21.30956" lon="105.79511"></trkpt>
+<trkpt lat="21.30944" lon="105.79546"></trkpt>
+<trkpt lat="21.30944" lon="105.79557"></trkpt>
+<trkpt lat="21.30959" lon="105.79586"></trkpt>
+<trkpt lat="21.30957" lon="105.79605"></trkpt>
+<trkpt lat="21.30903" lon="105.79659"></trkpt>
+<trkpt lat="21.30809" lon="105.79721"></trkpt>
+<trkpt lat="21.30705" lon="105.79816"></trkpt>
+<trkpt lat="21.30702" lon="105.79833"></trkpt>
+<trkpt lat="21.30704" lon="105.79843"></trkpt>
+<trkpt lat="21.30714" lon="105.79853"></trkpt>
+<trkpt lat="21.30749" lon="105.79863"></trkpt>
+<trkpt lat="21.30792" lon="105.79899"></trkpt>
+<trkpt lat="21.30806" lon="105.79902"></trkpt>
+<trkpt lat="21.30836" lon="105.79904"></trkpt>
+<trkpt lat="21.30927" lon="105.79886"></trkpt>
+<trkpt lat="21.30966" lon="105.79867"></trkpt>
+<trkpt lat="21.30977" lon="105.79869"></trkpt>
+<trkpt lat="21.31009" lon="105.79889"></trkpt>
+<trkpt lat="21.31078" lon="105.79896"></trkpt>
+<trkpt lat="21.31106" lon="105.79888"></trkpt>
+<trkpt lat="21.31203" lon="105.79839"></trkpt>
+<trkpt lat="21.31227" lon="105.79790"></trkpt>
+<trkpt lat="21.31232" lon="105.79781"></trkpt>
+<trkpt lat="21.31239" lon="105.79779"></trkpt>
+<trkpt lat="21.31257" lon="105.79791"></trkpt>
+<trkpt lat="21.31264" lon="105.79818"></trkpt>
+<trkpt lat="21.31316" lon="105.79857"></trkpt>
+<trkpt lat="21.31323" lon="105.79887"></trkpt>
+<trkpt lat="21.31321" lon="105.79905"></trkpt>
+<trkpt lat="21.31306" lon="105.79918"></trkpt>
+<trkpt lat="21.31280" lon="105.79928"></trkpt>
+<trkpt lat="21.31231" lon="105.80011"></trkpt>
+<trkpt lat="21.31219" lon="105.80021"></trkpt>
+<trkpt lat="21.31002" lon="105.80113"></trkpt>
+<trkpt lat="21.30904" lon="105.80130"></trkpt>
+<trkpt lat="21.30895" lon="105.80138"></trkpt>
+<trkpt lat="21.30890" lon="105.80175"></trkpt>
+<trkpt lat="21.30902" lon="105.80196"></trkpt>
+<trkpt lat="21.30965" lon="105.80214"></trkpt>
+<trkpt lat="21.30999" lon="105.80237"></trkpt>
+<trkpt lat="21.31063" lon="105.80256"></trkpt>
+<trkpt lat="21.31120" lon="105.80306"></trkpt>
+<trkpt lat="21.31125" lon="105.80329"></trkpt>
+<trkpt lat="21.31124" lon="105.80344"></trkpt>
+<trkpt lat="21.31092" lon="105.80400"></trkpt>
+<trkpt lat="21.31083" lon="105.80444"></trkpt>
+<trkpt lat="21.30995" lon="105.80510"></trkpt>
+<trkpt lat="21.30874" lon="105.80537"></trkpt>
+<trkpt lat="21.30807" lon="105.80531"></trkpt>
+<trkpt lat="21.30742" lon="105.80500"></trkpt>
+<trkpt lat="21.30692" lon="105.80496"></trkpt>
+<trkpt lat="21.30626" lon="105.80509"></trkpt>
+<trkpt lat="21.30587" lon="105.80499"></trkpt>
+<trkpt lat="21.30568" lon="105.80500"></trkpt>
+<trkpt lat="21.30535" lon="105.80521"></trkpt>
+<trkpt lat="21.30540" lon="105.80575"></trkpt>
+<trkpt lat="21.30537" lon="105.80583"></trkpt>
+<trkpt lat="21.30523" lon="105.80594"></trkpt>
+<trkpt lat="21.30500" lon="105.80595"></trkpt>
+<trkpt lat="21.30457" lon="105.80586"></trkpt>
+<trkpt lat="21.30423" lon="105.80532"></trkpt>
+<trkpt lat="21.30394" lon="105.80512"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Fire Trail</name>
+<trkseg>
+<trkpt lat="21.29008" lon="105.77499"></trkpt>
+<trkpt lat="21.29050" lon="105.77636"></trkpt>
+<trkpt lat="21.29056" lon="105.77708"></trkpt>
+<trkpt lat="21.29065" lon="105.77740"></trkpt>
+<trkpt lat="21.29094" lon="105.77795"></trkpt>
+<trkpt lat="21.29111" lon="105.77816"></trkpt>
+<trkpt lat="21.29131" lon="105.77826"></trkpt>
+<trkpt lat="21.29165" lon="105.77829"></trkpt>
+<trkpt lat="21.29176" lon="105.77836"></trkpt>
+<trkpt lat="21.29227" lon="105.77903"></trkpt>
+<trkpt lat="21.29238" lon="105.77928"></trkpt>
+<trkpt lat="21.29244" lon="105.77971"></trkpt>
+<trkpt lat="21.29227" lon="105.78016"></trkpt>
+<trkpt lat="21.29226" lon="105.78045"></trkpt>
+<trkpt lat="21.29250" lon="105.78067"></trkpt>
+<trkpt lat="21.29278" lon="105.78113"></trkpt>
+<trkpt lat="21.29309" lon="105.78140"></trkpt>
+<trkpt lat="21.29316" lon="105.78155"></trkpt>
+<trkpt lat="21.29334" lon="105.78239"></trkpt>
+<trkpt lat="21.29340" lon="105.78247"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Thien Phu Lam Fire Trail</name>
+<trkseg>
+<trkpt lat="21.28968" lon="105.79112"></trkpt>
+<trkpt lat="21.28924" lon="105.79153"></trkpt>
+<trkpt lat="21.28871" lon="105.79180"></trkpt>
+<trkpt lat="21.28857" lon="105.79183"></trkpt>
+<trkpt lat="21.28847" lon="105.79177"></trkpt>
+<trkpt lat="21.28823" lon="105.79144"></trkpt>
+<trkpt lat="21.28798" lon="105.79129"></trkpt>
+<trkpt lat="21.28762" lon="105.79121"></trkpt>
+<trkpt lat="21.28750" lon="105.79124"></trkpt>
+<trkpt lat="21.28733" lon="105.79146"></trkpt>
+<trkpt lat="21.28713" lon="105.79158"></trkpt>
+<trkpt lat="21.28708" lon="105.79167"></trkpt>
+<trkpt lat="21.28694" lon="105.79212"></trkpt>
+<trkpt lat="21.28691" lon="105.79239"></trkpt>
+<trkpt lat="21.28698" lon="105.79275"></trkpt>
+<trkpt lat="21.28713" lon="105.79284"></trkpt>
+<trkpt lat="21.28733" lon="105.79278"></trkpt>
+<trkpt lat="21.28811" lon="105.79271"></trkpt>
+<trkpt lat="21.28840" lon="105.79278"></trkpt>
+<trkpt lat="21.28868" lon="105.79302"></trkpt>
+<trkpt lat="21.28884" lon="105.79306"></trkpt>
+<trkpt lat="21.28893" lon="105.79325"></trkpt>
+<trkpt lat="21.28921" lon="105.79318"></trkpt>
+<trkpt lat="21.29055" lon="105.79376"></trkpt>
+<trkpt lat="21.29111" lon="105.79382"></trkpt>
+<trkpt lat="21.29132" lon="105.79346"></trkpt>
+<trkpt lat="21.29157" lon="105.79329"></trkpt>
+<trkpt lat="21.29174" lon="105.79326"></trkpt>
+<trkpt lat="21.29184" lon="105.79333"></trkpt>
+<trkpt lat="21.29195" lon="105.79373"></trkpt>
+<trkpt lat="21.29222" lon="105.79393"></trkpt>
+<trkpt lat="21.29226" lon="105.79419"></trkpt>
+<trkpt lat="21.29288" lon="105.79450"></trkpt>
+<trkpt lat="21.29336" lon="105.79429"></trkpt>
+<trkpt lat="21.29344" lon="105.79404"></trkpt>
+<trkpt lat="21.29355" lon="105.79394"></trkpt>
+<trkpt lat="21.29373" lon="105.79398"></trkpt>
+<trkpt lat="21.29389" lon="105.79413"></trkpt>
+<trkpt lat="21.29433" lon="105.79415"></trkpt>
+<trkpt lat="21.29454" lon="105.79410"></trkpt>
+<trkpt lat="21.29497" lon="105.79368"></trkpt>
+<trkpt lat="21.29534" lon="105.79366"></trkpt>
+<trkpt lat="21.29552" lon="105.79370"></trkpt>
+<trkpt lat="21.29572" lon="105.79356"></trkpt>
+<trkpt lat="21.29653" lon="105.79374"></trkpt>
+<trkpt lat="21.29680" lon="105.79363"></trkpt>
+<trkpt lat="21.29704" lon="105.79385"></trkpt>
+<trkpt lat="21.29753" lon="105.79387"></trkpt>
+<trkpt lat="21.29760" lon="105.79385"></trkpt>
+<trkpt lat="21.29780" lon="105.79356"></trkpt>
+<trkpt lat="21.29797" lon="105.79343"></trkpt>
+<trkpt lat="21.29829" lon="105.79338"></trkpt>
+<trkpt lat="21.29846" lon="105.79329"></trkpt>
+<trkpt lat="21.29867" lon="105.79324"></trkpt>
+<trkpt lat="21.29913" lon="105.79332"></trkpt>
+<trkpt lat="21.29940" lon="105.79293"></trkpt>
+<trkpt lat="21.29956" lon="105.79283"></trkpt>
+<trkpt lat="21.29981" lon="105.79287"></trkpt>
+<trkpt lat="21.30027" lon="105.79333"></trkpt>
+<trkpt lat="21.30048" lon="105.79281"></trkpt>
+<trkpt lat="21.30040" lon="105.79247"></trkpt>
+<trkpt lat="21.30040" lon="105.79226"></trkpt>
+<trkpt lat="21.30058" lon="105.79212"></trkpt>
+<trkpt lat="21.30077" lon="105.79188"></trkpt>
+<trkpt lat="21.30091" lon="105.79150"></trkpt>
+<trkpt lat="21.30103" lon="105.79136"></trkpt>
+<trkpt lat="21.30111" lon="105.79102"></trkpt>
+<trkpt lat="21.30150" lon="105.79026"></trkpt>
+<trkpt lat="21.30146" lon="105.79014"></trkpt>
+<trkpt lat="21.30123" lon="105.79002"></trkpt>
+<trkpt lat="21.30118" lon="105.78995"></trkpt>
+<trkpt lat="21.30115" lon="105.78982"></trkpt>
+<trkpt lat="21.30126" lon="105.78943"></trkpt>
+<trkpt lat="21.30124" lon="105.78933"></trkpt>
+<trkpt lat="21.30085" lon="105.78907"></trkpt>
+<trkpt lat="21.30055" lon="105.78900"></trkpt>
+<trkpt lat="21.30028" lon="105.78874"></trkpt>
+<trkpt lat="21.29986" lon="105.78865"></trkpt>
+<trkpt lat="21.29969" lon="105.78838"></trkpt>
+<trkpt lat="21.29963" lon="105.78836"></trkpt>
+<trkpt lat="21.29914" lon="105.78847"></trkpt>
+<trkpt lat="21.29855" lon="105.78896"></trkpt>
+<trkpt lat="21.29844" lon="105.78896"></trkpt>
+<trkpt lat="21.29821" lon="105.78884"></trkpt>
+<trkpt lat="21.29817" lon="105.78874"></trkpt>
+<trkpt lat="21.29835" lon="105.78811"></trkpt>
+<trkpt lat="21.29876" lon="105.78741"></trkpt>
+<trkpt lat="21.29895" lon="105.78684"></trkpt>
+<trkpt lat="21.29893" lon="105.78674"></trkpt>
+<trkpt lat="21.29879" lon="105.78651"></trkpt>
+<trkpt lat="21.29870" lon="105.78603"></trkpt>
+<trkpt lat="21.29850" lon="105.78585"></trkpt>
+<trkpt lat="21.29797" lon="105.78571"></trkpt>
+</trkseg>
+</trk>
+<trk><name>DT35 Trail</name>
+<trkseg>
+<trkpt lat="21.29750" lon="105.79386"></trkpt>
+<trkpt lat="21.29739" lon="105.79397"></trkpt>
+<trkpt lat="21.29706" lon="105.79408"></trkpt>
+<trkpt lat="21.29664" lon="105.79392"></trkpt>
+<trkpt lat="21.29632" lon="105.79399"></trkpt>
+<trkpt lat="21.29580" lon="105.79395"></trkpt>
+<trkpt lat="21.29518" lon="105.79405"></trkpt>
+<trkpt lat="21.29469" lon="105.79434"></trkpt>
+<trkpt lat="21.29409" lon="105.79451"></trkpt>
+<trkpt lat="21.29395" lon="105.79463"></trkpt>
+<trkpt lat="21.29386" lon="105.79488"></trkpt>
+<trkpt lat="21.29377" lon="105.79500"></trkpt>
+<trkpt lat="21.29344" lon="105.79515"></trkpt>
+<trkpt lat="21.29325" lon="105.79530"></trkpt>
+<trkpt lat="21.29310" lon="105.79535"></trkpt>
+<trkpt lat="21.29266" lon="105.79533"></trkpt>
+<trkpt lat="21.29254" lon="105.79537"></trkpt>
+<trkpt lat="21.29234" lon="105.79565"></trkpt>
+<trkpt lat="21.29208" lon="105.79628"></trkpt>
+<trkpt lat="21.29185" lon="105.79628"></trkpt>
+<trkpt lat="21.29164" lon="105.79644"></trkpt>
+<trkpt lat="21.29112" lon="105.79669"></trkpt>
+<trkpt lat="21.29064" lon="105.79703"></trkpt>
+<trkpt lat="21.29037" lon="105.79713"></trkpt>
+<trkpt lat="21.29010" lon="105.79733"></trkpt>
+<trkpt lat="21.28979" lon="105.79740"></trkpt>
+<trkpt lat="21.28958" lon="105.79750"></trkpt>
+<trkpt lat="21.28930" lon="105.79782"></trkpt>
+<trkpt lat="21.28899" lon="105.79800"></trkpt>
+<trkpt lat="21.28891" lon="105.79816"></trkpt>
+<trkpt lat="21.28892" lon="105.79828"></trkpt>
+<trkpt lat="21.28906" lon="105.79831"></trkpt>
+<trkpt lat="21.28915" lon="105.79860"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1196303729</name>
+<trkseg>
+<trkpt lat="21.28537" lon="105.80032"></trkpt>
+<trkpt lat="21.28539" lon="105.80050"></trkpt>
+<trkpt lat="21.28549" lon="105.80063"></trkpt>
+<trkpt lat="21.28537" lon="105.80105"></trkpt>
+<trkpt lat="21.28540" lon="105.80123"></trkpt>
+<trkpt lat="21.28538" lon="105.80149"></trkpt>
+<trkpt lat="21.28523" lon="105.80163"></trkpt>
+<trkpt lat="21.28494" lon="105.80170"></trkpt>
+<trkpt lat="21.28482" lon="105.80169"></trkpt>
+<trkpt lat="21.28478" lon="105.80175"></trkpt>
+<trkpt lat="21.28480" lon="105.80186"></trkpt>
+<trkpt lat="21.28459" lon="105.80197"></trkpt>
+<trkpt lat="21.28450" lon="105.80215"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1196303726</name>
+<trkseg>
+<trkpt lat="21.28481" lon="105.79718"></trkpt>
+<trkpt lat="21.28501" lon="105.79742"></trkpt>
+<trkpt lat="21.28542" lon="105.79774"></trkpt>
+<trkpt lat="21.28552" lon="105.79779"></trkpt>
+<trkpt lat="21.28580" lon="105.79780"></trkpt>
+<trkpt lat="21.28601" lon="105.79815"></trkpt>
+<trkpt lat="21.28607" lon="105.79857"></trkpt>
+<trkpt lat="21.28600" lon="105.79888"></trkpt>
+<trkpt lat="21.28608" lon="105.79903"></trkpt>
+<trkpt lat="21.28604" lon="105.79916"></trkpt>
+<trkpt lat="21.28589" lon="105.79935"></trkpt>
+<trkpt lat="21.28585" lon="105.79953"></trkpt>
+<trkpt lat="21.28582" lon="105.80039"></trkpt>
+<trkpt lat="21.28576" lon="105.80052"></trkpt>
+<trkpt lat="21.28583" lon="105.80080"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1251160861</name>
+<trkseg>
+<trkpt lat="21.28404" lon="105.80028"></trkpt>
+<trkpt lat="21.28431" lon="105.80008"></trkpt>
+<trkpt lat="21.28462" lon="105.80024"></trkpt>
+<trkpt lat="21.28469" lon="105.80022"></trkpt>
+<trkpt lat="21.28470" lon="105.80013"></trkpt>
+<trkpt lat="21.28462" lon="105.80000"></trkpt>
+<trkpt lat="21.28465" lon="105.79995"></trkpt>
+<trkpt lat="21.28496" lon="105.80003"></trkpt>
+<trkpt lat="21.28514" lon="105.80019"></trkpt>
+<trkpt lat="21.28526" lon="105.80017"></trkpt>
+<trkpt lat="21.28542" lon="105.80003"></trkpt>
+<trkpt lat="21.28550" lon="105.79988"></trkpt>
+<trkpt lat="21.28553" lon="105.79958"></trkpt>
+<trkpt lat="21.28562" lon="105.79923"></trkpt>
+<trkpt lat="21.28578" lon="105.79907"></trkpt>
+<trkpt lat="21.28603" lon="105.79893"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1251160863</name>
+<trkseg>
+<trkpt lat="21.28590" lon="105.79512"></trkpt>
+<trkpt lat="21.28542" lon="105.79539"></trkpt>
+<trkpt lat="21.28538" lon="105.79563"></trkpt>
+<trkpt lat="21.28527" lon="105.79586"></trkpt>
+<trkpt lat="21.28529" lon="105.79594"></trkpt>
+<trkpt lat="21.28559" lon="105.79608"></trkpt>
+<trkpt lat="21.28609" lon="105.79617"></trkpt>
+<trkpt lat="21.28735" lon="105.79667"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 896979249</name>
+<trkseg>
+<trkpt lat="21.29347" lon="105.78489"></trkpt>
+<trkpt lat="21.29384" lon="105.78502"></trkpt>
+<trkpt lat="21.29408" lon="105.78522"></trkpt>
+<trkpt lat="21.29466" lon="105.78511"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ngách 20 Ngõ 7 Đường Đập Đỉnh Phú</name>
+<trkseg>
+<trkpt lat="21.29327" lon="105.78291"></trkpt>
+<trkpt lat="21.29306" lon="105.78339"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1034751765</name>
+<trkseg>
+<trkpt lat="21.29589" lon="105.78641"></trkpt>
+<trkpt lat="21.29574" lon="105.78661"></trkpt>
+<trkpt lat="21.29564" lon="105.78666"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1125534514</name>
+<trkseg>
+<trkpt lat="21.29590" lon="105.78587"></trkpt>
+<trkpt lat="21.29585" lon="105.78571"></trkpt>
+<trkpt lat="21.29576" lon="105.78562"></trkpt>
+<trkpt lat="21.29543" lon="105.78572"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM steps 1395892161</name>
+<trkseg>
+<trkpt lat="21.29450" lon="105.78447"></trkpt>
+<trkpt lat="21.29455" lon="105.78416"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM steps 1395892162</name>
+<trkseg>
+<trkpt lat="21.29450" lon="105.78429"></trkpt>
+<trkpt lat="21.29424" lon="105.78407"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Hai Con Cho Shortcut</name>
+<trkseg>
+<trkpt lat="21.29575" lon="105.78453"></trkpt>
+<trkpt lat="21.29548" lon="105.78483"></trkpt>
+<trkpt lat="21.29525" lon="105.78495"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Fire Trail</name>
+<trkseg>
+<trkpt lat="21.29340" lon="105.78247"></trkpt>
+<trkpt lat="21.29351" lon="105.78255"></trkpt>
+<trkpt lat="21.29393" lon="105.78260"></trkpt>
+<trkpt lat="21.29451" lon="105.78316"></trkpt>
+<trkpt lat="21.29471" lon="105.78351"></trkpt>
+<trkpt lat="21.29544" lon="105.78396"></trkpt>
+<trkpt lat="21.29591" lon="105.78388"></trkpt>
+<trkpt lat="21.29631" lon="105.78349"></trkpt>
+<trkpt lat="21.29663" lon="105.78290"></trkpt>
+<trkpt lat="21.29674" lon="105.78284"></trkpt>
+<trkpt lat="21.29689" lon="105.78287"></trkpt>
+<trkpt lat="21.29696" lon="105.78299"></trkpt>
+<trkpt lat="21.29701" lon="105.78356"></trkpt>
+<trkpt lat="21.29712" lon="105.78372"></trkpt>
+<trkpt lat="21.29731" lon="105.78389"></trkpt>
+<trkpt lat="21.29740" lon="105.78416"></trkpt>
+<trkpt lat="21.29746" lon="105.78423"></trkpt>
+<trkpt lat="21.29805" lon="105.78454"></trkpt>
+<trkpt lat="21.29823" lon="105.78453"></trkpt>
+<trkpt lat="21.29843" lon="105.78444"></trkpt>
+<trkpt lat="21.29851" lon="105.78436"></trkpt>
+<trkpt lat="21.29866" lon="105.78402"></trkpt>
+<trkpt lat="21.29884" lon="105.78388"></trkpt>
+<trkpt lat="21.29913" lon="105.78395"></trkpt>
+<trkpt lat="21.29941" lon="105.78427"></trkpt>
+<trkpt lat="21.30005" lon="105.78456"></trkpt>
+<trkpt lat="21.30051" lon="105.78434"></trkpt>
+<trkpt lat="21.30077" lon="105.78426"></trkpt>
+<trkpt lat="21.30083" lon="105.78422"></trkpt>
+<trkpt lat="21.30097" lon="105.78396"></trkpt>
+<trkpt lat="21.30117" lon="105.78391"></trkpt>
+<trkpt lat="21.30127" lon="105.78398"></trkpt>
+<trkpt lat="21.30142" lon="105.78438"></trkpt>
+<trkpt lat="21.30207" lon="105.78444"></trkpt>
+<trkpt lat="21.30227" lon="105.78450"></trkpt>
+<trkpt lat="21.30252" lon="105.78478"></trkpt>
+<trkpt lat="21.30260" lon="105.78482"></trkpt>
+<trkpt lat="21.30274" lon="105.78482"></trkpt>
+<trkpt lat="21.30302" lon="105.78456"></trkpt>
+<trkpt lat="21.30345" lon="105.78427"></trkpt>
+<trkpt lat="21.30389" lon="105.78431"></trkpt>
+<trkpt lat="21.30399" lon="105.78438"></trkpt>
+<trkpt lat="21.30409" lon="105.78489"></trkpt>
+<trkpt lat="21.30424" lon="105.78509"></trkpt>
+<trkpt lat="21.30439" lon="105.78516"></trkpt>
+<trkpt lat="21.30466" lon="105.78509"></trkpt>
+<trkpt lat="21.30528" lon="105.78471"></trkpt>
+<trkpt lat="21.30537" lon="105.78461"></trkpt>
+<trkpt lat="21.30571" lon="105.78389"></trkpt>
+<trkpt lat="21.30578" lon="105.78380"></trkpt>
+<trkpt lat="21.30597" lon="105.78375"></trkpt>
+<trkpt lat="21.30608" lon="105.78384"></trkpt>
+<trkpt lat="21.30653" lon="105.78497"></trkpt>
+<trkpt lat="21.30697" lon="105.78525"></trkpt>
+<trkpt lat="21.30732" lon="105.78533"></trkpt>
+<trkpt lat="21.30845" lon="105.78513"></trkpt>
+<trkpt lat="21.30856" lon="105.78505"></trkpt>
+<trkpt lat="21.30863" lon="105.78468"></trkpt>
+<trkpt lat="21.30932" lon="105.78330"></trkpt>
+<trkpt lat="21.30959" lon="105.78323"></trkpt>
+<trkpt lat="21.30965" lon="105.78325"></trkpt>
+<trkpt lat="21.31023" lon="105.78388"></trkpt>
+<trkpt lat="21.31061" lon="105.78397"></trkpt>
+<trkpt lat="21.31109" lon="105.78416"></trkpt>
+<trkpt lat="21.31155" lon="105.78448"></trkpt>
+<trkpt lat="21.31228" lon="105.78477"></trkpt>
+<trkpt lat="21.31239" lon="105.78475"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025791154</name>
+<trkseg>
+<trkpt lat="21.30123" lon="105.78394"></trkpt>
+<trkpt lat="21.30170" lon="105.78348"></trkpt>
+<trkpt lat="21.30179" lon="105.78310"></trkpt>
+<trkpt lat="21.30178" lon="105.78287"></trkpt>
+<trkpt lat="21.30168" lon="105.78258"></trkpt>
+<trkpt lat="21.30157" lon="105.78242"></trkpt>
+<trkpt lat="21.30098" lon="105.78211"></trkpt>
+<trkpt lat="21.30066" lon="105.78222"></trkpt>
+<trkpt lat="21.30039" lon="105.78239"></trkpt>
+<trkpt lat="21.30030" lon="105.78237"></trkpt>
+<trkpt lat="21.30009" lon="105.78214"></trkpt>
+<trkpt lat="21.29927" lon="105.78091"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Thien Phu Lam Fire Trail</name>
+<trkseg>
+<trkpt lat="21.29812" lon="105.78576"></trkpt>
+<trkpt lat="21.29839" lon="105.78593"></trkpt>
+<trkpt lat="21.29850" lon="105.78609"></trkpt>
+<trkpt lat="21.29853" lon="105.78620"></trkpt>
+<trkpt lat="21.29850" lon="105.78656"></trkpt>
+<trkpt lat="21.29857" lon="105.78680"></trkpt>
+<trkpt lat="21.29855" lon="105.78698"></trkpt>
+<trkpt lat="21.29830" lon="105.78735"></trkpt>
+<trkpt lat="21.29808" lon="105.78747"></trkpt>
+<trkpt lat="21.29786" lon="105.78769"></trkpt>
+<trkpt lat="21.29747" lon="105.78823"></trkpt>
+<trkpt lat="21.29699" lon="105.78834"></trkpt>
+<trkpt lat="21.29652" lon="105.78867"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Pit Stop Fire Trail</name>
+<trkseg>
+<trkpt lat="21.29398" lon="105.78401"></trkpt>
+<trkpt lat="21.29422" lon="105.78431"></trkpt>
+<trkpt lat="21.29496" lon="105.78483"></trkpt>
+<trkpt lat="21.29546" lon="105.78532"></trkpt>
+<trkpt lat="21.29575" lon="105.78540"></trkpt>
+<trkpt lat="21.29590" lon="105.78552"></trkpt>
+<trkpt lat="21.29592" lon="105.78576"></trkpt>
+<trkpt lat="21.29587" lon="105.78623"></trkpt>
+<trkpt lat="21.29593" lon="105.78661"></trkpt>
+<trkpt lat="21.29598" lon="105.78674"></trkpt>
+<trkpt lat="21.29631" lon="105.78699"></trkpt>
+<trkpt lat="21.29644" lon="105.78744"></trkpt>
+<trkpt lat="21.29640" lon="105.78771"></trkpt>
+<trkpt lat="21.29635" lon="105.78778"></trkpt>
+<trkpt lat="21.29601" lon="105.78789"></trkpt>
+<trkpt lat="21.29586" lon="105.78801"></trkpt>
+<trkpt lat="21.29554" lon="105.78798"></trkpt>
+<trkpt lat="21.29542" lon="105.78800"></trkpt>
+<trkpt lat="21.29515" lon="105.78824"></trkpt>
+<trkpt lat="21.29503" lon="105.78827"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1034751766</name>
+<trkseg>
+<trkpt lat="21.29593" lon="105.78661"></trkpt>
+<trkpt lat="21.29606" lon="105.78668"></trkpt>
+<trkpt lat="21.29622" lon="105.78670"></trkpt>
+<trkpt lat="21.29641" lon="105.78663"></trkpt>
+<trkpt lat="21.29631" lon="105.78638"></trkpt>
+<trkpt lat="21.29659" lon="105.78556"></trkpt>
+<trkpt lat="21.29655" lon="105.78550"></trkpt>
+<trkpt lat="21.29617" lon="105.78569"></trkpt>
+<trkpt lat="21.29606" lon="105.78569"></trkpt>
+<trkpt lat="21.29592" lon="105.78561"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1035990517</name>
+<trkseg>
+<trkpt lat="21.29582" lon="105.78702"></trkpt>
+<trkpt lat="21.29602" lon="105.78697"></trkpt>
+<trkpt lat="21.29615" lon="105.78701"></trkpt>
+<trkpt lat="21.29628" lon="105.78696"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1035990519</name>
+<trkseg>
+<trkpt lat="21.29592" lon="105.78557"></trkpt>
+<trkpt lat="21.29615" lon="105.78549"></trkpt>
+<trkpt lat="21.29589" lon="105.78520"></trkpt>
+<trkpt lat="21.29530" lon="105.78500"></trkpt>
+<trkpt lat="21.29518" lon="105.78490"></trkpt>
+<trkpt lat="21.29496" lon="105.78483"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1035990522</name>
+<trkseg>
+<trkpt lat="21.29589" lon="105.78520"></trkpt>
+<trkpt lat="21.29607" lon="105.78510"></trkpt>
+<trkpt lat="21.29598" lon="105.78500"></trkpt>
+<trkpt lat="21.29561" lon="105.78496"></trkpt>
+<trkpt lat="21.29538" lon="105.78472"></trkpt>
+<trkpt lat="21.29520" lon="105.78466"></trkpt>
+<trkpt lat="21.29465" lon="105.78418"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1166165638</name>
+<trkseg>
+<trkpt lat="21.29700" lon="105.78089"></trkpt>
+<trkpt lat="21.29676" lon="105.78178"></trkpt>
+<trkpt lat="21.29622" lon="105.78259"></trkpt>
+<trkpt lat="21.29602" lon="105.78313"></trkpt>
+</trkseg>
+</trk>
+<trk><name>A Hun Trail</name>
+<trkseg>
+<trkpt lat="21.30331" lon="105.78876"></trkpt>
+<trkpt lat="21.30267" lon="105.78825"></trkpt>
+<trkpt lat="21.30202" lon="105.78795"></trkpt>
+<trkpt lat="21.30123" lon="105.78731"></trkpt>
+<trkpt lat="21.30110" lon="105.78728"></trkpt>
+<trkpt lat="21.30074" lon="105.78731"></trkpt>
+<trkpt lat="21.30054" lon="105.78725"></trkpt>
+<trkpt lat="21.30042" lon="105.78708"></trkpt>
+<trkpt lat="21.29991" lon="105.78666"></trkpt>
+<trkpt lat="21.29951" lon="105.78607"></trkpt>
+<trkpt lat="21.29921" lon="105.78590"></trkpt>
+<trkpt lat="21.29856" lon="105.78570"></trkpt>
+<trkpt lat="21.29812" lon="105.78563"></trkpt>
+<trkpt lat="21.29799" lon="105.78566"></trkpt>
+<trkpt lat="21.29797" lon="105.78571"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1251160864</name>
+<trkseg>
+<trkpt lat="21.29319" lon="105.78284"></trkpt>
+<trkpt lat="21.29293" lon="105.78225"></trkpt>
+<trkpt lat="21.29264" lon="105.78185"></trkpt>
+<trkpt lat="21.29240" lon="105.78162"></trkpt>
+<trkpt lat="21.29212" lon="105.78147"></trkpt>
+<trkpt lat="21.29169" lon="105.78143"></trkpt>
+<trkpt lat="21.29159" lon="105.78144"></trkpt>
+<trkpt lat="21.29155" lon="105.78150"></trkpt>
+<trkpt lat="21.29156" lon="105.78160"></trkpt>
+<trkpt lat="21.29163" lon="105.78164"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1253102172</name>
+<trkseg>
+<trkpt lat="21.30197" lon="105.78269"></trkpt>
+<trkpt lat="21.30184" lon="105.78257"></trkpt>
+<trkpt lat="21.30166" lon="105.78224"></trkpt>
+<trkpt lat="21.30141" lon="105.78214"></trkpt>
+<trkpt lat="21.30100" lon="105.78181"></trkpt>
+<trkpt lat="21.30043" lon="105.78165"></trkpt>
+<trkpt lat="21.30027" lon="105.78154"></trkpt>
+<trkpt lat="21.29974" lon="105.78074"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Pit Stop Fire Trail</name>
+<trkseg>
+<trkpt lat="21.29797" lon="105.78571"></trkpt>
+<trkpt lat="21.29785" lon="105.78539"></trkpt>
+<trkpt lat="21.29748" lon="105.78496"></trkpt>
+<trkpt lat="21.29722" lon="105.78479"></trkpt>
+<trkpt lat="21.29692" lon="105.78467"></trkpt>
+<trkpt lat="21.29624" lon="105.78454"></trkpt>
+<trkpt lat="21.29562" lon="105.78450"></trkpt>
+<trkpt lat="21.29489" lon="105.78413"></trkpt>
+<trkpt lat="21.29477" lon="105.78418"></trkpt>
+<trkpt lat="21.29458" lon="105.78417"></trkpt>
+<trkpt lat="21.29398" lon="105.78401"></trkpt>
+<trkpt lat="21.29373" lon="105.78380"></trkpt>
+<trkpt lat="21.29359" lon="105.78361"></trkpt>
+<trkpt lat="21.29339" lon="105.78308"></trkpt>
+<trkpt lat="21.29327" lon="105.78291"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1146160621</name>
+<trkseg>
+<trkpt lat="21.30124" lon="105.77945"></trkpt>
+<trkpt lat="21.30127" lon="105.77984"></trkpt>
+<trkpt lat="21.30147" lon="105.78050"></trkpt>
+<trkpt lat="21.30155" lon="105.78059"></trkpt>
+<trkpt lat="21.30223" lon="105.78097"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025750147</name>
+<trkseg>
+<trkpt lat="21.29767" lon="105.78518"></trkpt>
+<trkpt lat="21.29726" lon="105.78598"></trkpt>
+<trkpt lat="21.29724" lon="105.78604"></trkpt>
+<trkpt lat="21.29733" lon="105.78621"></trkpt>
+<trkpt lat="21.29751" lon="105.78625"></trkpt>
+<trkpt lat="21.29761" lon="105.78620"></trkpt>
+<trkpt lat="21.29798" lon="105.78584"></trkpt>
+<trkpt lat="21.29812" lon="105.78576"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025791155</name>
+<trkseg>
+<trkpt lat="21.30176" lon="105.78324"></trkpt>
+<trkpt lat="21.30165" lon="105.78292"></trkpt>
+<trkpt lat="21.30156" lon="105.78281"></trkpt>
+<trkpt lat="21.30128" lon="105.78262"></trkpt>
+<trkpt lat="21.30106" lon="105.78255"></trkpt>
+<trkpt lat="21.30076" lon="105.78262"></trkpt>
+<trkpt lat="21.30045" lon="105.78305"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025791156</name>
+<trkseg>
+<trkpt lat="21.30123" lon="105.78394"></trkpt>
+<trkpt lat="21.30141" lon="105.78345"></trkpt>
+<trkpt lat="21.30137" lon="105.78333"></trkpt>
+<trkpt lat="21.30132" lon="105.78330"></trkpt>
+<trkpt lat="21.30125" lon="105.78335"></trkpt>
+<trkpt lat="21.30116" lon="105.78355"></trkpt>
+<trkpt lat="21.30133" lon="105.78366"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1166165636</name>
+<trkseg>
+<trkpt lat="21.30009" lon="105.78214"></trkpt>
+<trkpt lat="21.29918" lon="105.78318"></trkpt>
+<trkpt lat="21.29970" lon="105.78326"></trkpt>
+<trkpt lat="21.29976" lon="105.78330"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1265071171</name>
+<trkseg>
+<trkpt lat="21.29851" lon="105.78436"></trkpt>
+<trkpt lat="21.29869" lon="105.78449"></trkpt>
+<trkpt lat="21.29868" lon="105.78477"></trkpt>
+<trkpt lat="21.29885" lon="105.78518"></trkpt>
+<trkpt lat="21.29876" lon="105.78543"></trkpt>
+<trkpt lat="21.29856" lon="105.78570"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1272214275</name>
+<trkseg>
+<trkpt lat="21.30141" lon="105.78214"></trkpt>
+<trkpt lat="21.30157" lon="105.78242"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1272214276</name>
+<trkseg>
+<trkpt lat="21.30085" lon="105.78175"></trkpt>
+<trkpt lat="21.30097" lon="105.78191"></trkpt>
+<trkpt lat="21.30100" lon="105.78212"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1409126420</name>
+<trkseg>
+<trkpt lat="21.29706" lon="105.78453"></trkpt>
+<trkpt lat="21.29735" lon="105.78489"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Thien Phu Lam Fire Trail</name>
+<trkseg>
+<trkpt lat="21.29258" lon="105.79123"></trkpt>
+<trkpt lat="21.29237" lon="105.79148"></trkpt>
+<trkpt lat="21.29231" lon="105.79182"></trkpt>
+<trkpt lat="21.29223" lon="105.79188"></trkpt>
+<trkpt lat="21.29192" lon="105.79151"></trkpt>
+<trkpt lat="21.29137" lon="105.79132"></trkpt>
+<trkpt lat="21.29113" lon="105.79096"></trkpt>
+<trkpt lat="21.29061" lon="105.79052"></trkpt>
+<trkpt lat="21.29055" lon="105.79042"></trkpt>
+<trkpt lat="21.29032" lon="105.79046"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Thien Phu Lam Fire Trail</name>
+<trkseg>
+<trkpt lat="21.29472" lon="105.78824"></trkpt>
+<trkpt lat="21.29431" lon="105.78875"></trkpt>
+<trkpt lat="21.29428" lon="105.78884"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Thien Phu Lam Fire Trail</name>
+<trkseg>
+<trkpt lat="21.29032" lon="105.79046"></trkpt>
+<trkpt lat="21.29024" lon="105.79062"></trkpt>
+<trkpt lat="21.29003" lon="105.79087"></trkpt>
+<trkpt lat="21.28968" lon="105.79112"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1119500752</name>
+<trkseg>
+<trkpt lat="21.29516" lon="105.79860"></trkpt>
+<trkpt lat="21.29519" lon="105.79957"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1258085043</name>
+<trkseg>
+<trkpt lat="21.29374" lon="105.79501"></trkpt>
+<trkpt lat="21.29391" lon="105.79521"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 310080691</name>
+<trkseg>
+<trkpt lat="21.30086" lon="105.80074"></trkpt>
+<trkpt lat="21.30063" lon="105.80024"></trkpt>
+<trkpt lat="21.30071" lon="105.80012"></trkpt>
+<trkpt lat="21.30086" lon="105.80003"></trkpt>
+<trkpt lat="21.30117" lon="105.79957"></trkpt>
+<trkpt lat="21.30157" lon="105.79970"></trkpt>
+<trkpt lat="21.30180" lon="105.79960"></trkpt>
+<trkpt lat="21.30197" lon="105.79965"></trkpt>
+<trkpt lat="21.30252" lon="105.79967"></trkpt>
+<trkpt lat="21.30304" lon="105.79980"></trkpt>
+<trkpt lat="21.30352" lon="105.79981"></trkpt>
+<trkpt lat="21.30414" lon="105.79940"></trkpt>
+<trkpt lat="21.30439" lon="105.79937"></trkpt>
+<trkpt lat="21.30473" lon="105.79947"></trkpt>
+<trkpt lat="21.30493" lon="105.79948"></trkpt>
+<trkpt lat="21.30516" lon="105.79940"></trkpt>
+<trkpt lat="21.30576" lon="105.79901"></trkpt>
+<trkpt lat="21.30595" lon="105.79884"></trkpt>
+<trkpt lat="21.30615" lon="105.79858"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025754164</name>
+<trkseg>
+<trkpt lat="21.30421" lon="105.79939"></trkpt>
+<trkpt lat="21.30419" lon="105.79929"></trkpt>
+<trkpt lat="21.30433" lon="105.79896"></trkpt>
+<trkpt lat="21.30416" lon="105.79863"></trkpt>
+<trkpt lat="21.30413" lon="105.79845"></trkpt>
+<trkpt lat="21.30391" lon="105.79825"></trkpt>
+<trkpt lat="21.30371" lon="105.79782"></trkpt>
+<trkpt lat="21.30318" lon="105.79766"></trkpt>
+<trkpt lat="21.30252" lon="105.79775"></trkpt>
+<trkpt lat="21.30202" lon="105.79797"></trkpt>
+<trkpt lat="21.30165" lon="105.79823"></trkpt>
+<trkpt lat="21.30154" lon="105.79825"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1025849839</name>
+<trkseg>
+<trkpt lat="21.29760" lon="105.79385"></trkpt>
+<trkpt lat="21.29783" lon="105.79448"></trkpt>
+<trkpt lat="21.29798" lon="105.79518"></trkpt>
+<trkpt lat="21.29827" lon="105.79550"></trkpt>
+<trkpt lat="21.29836" lon="105.79572"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Thien Phu Lam Fire Trail</name>
+<trkseg>
+<trkpt lat="21.29760" lon="105.79385"></trkpt>
+<trkpt lat="21.29755" lon="105.79369"></trkpt>
+<trkpt lat="21.29739" lon="105.79361"></trkpt>
+<trkpt lat="21.29691" lon="105.79326"></trkpt>
+<trkpt lat="21.29677" lon="105.79321"></trkpt>
+<trkpt lat="21.29642" lon="105.79328"></trkpt>
+<trkpt lat="21.29544" lon="105.79288"></trkpt>
+<trkpt lat="21.29518" lon="105.79291"></trkpt>
+<trkpt lat="21.29512" lon="105.79278"></trkpt>
+<trkpt lat="21.29460" lon="105.79271"></trkpt>
+<trkpt lat="21.29440" lon="105.79273"></trkpt>
+<trkpt lat="21.29421" lon="105.79285"></trkpt>
+<trkpt lat="21.29399" lon="105.79278"></trkpt>
+<trkpt lat="21.29381" lon="105.79252"></trkpt>
+<trkpt lat="21.29359" lon="105.79237"></trkpt>
+<trkpt lat="21.29338" lon="105.79243"></trkpt>
+<trkpt lat="21.29320" lon="105.79240"></trkpt>
+<trkpt lat="21.29292" lon="105.79207"></trkpt>
+<trkpt lat="21.29258" lon="105.79123"></trkpt>
+<trkpt lat="21.29251" lon="105.79101"></trkpt>
+<trkpt lat="21.29247" lon="105.79028"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025849845</name>
+<trkseg>
+<trkpt lat="21.29652" lon="105.78867"></trkpt>
+<trkpt lat="21.29619" lon="105.78933"></trkpt>
+<trkpt lat="21.29611" lon="105.78941"></trkpt>
+<trkpt lat="21.29582" lon="105.78957"></trkpt>
+<trkpt lat="21.29548" lon="105.78949"></trkpt>
+<trkpt lat="21.29525" lon="105.78933"></trkpt>
+<trkpt lat="21.29499" lon="105.78872"></trkpt>
+<trkpt lat="21.29481" lon="105.78853"></trkpt>
+<trkpt lat="21.29472" lon="105.78824"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025852314</name>
+<trkseg>
+<trkpt lat="21.29860" lon="105.79268"></trkpt>
+<trkpt lat="21.29839" lon="105.79277"></trkpt>
+<trkpt lat="21.29803" lon="105.79285"></trkpt>
+<trkpt lat="21.29763" lon="105.79282"></trkpt>
+<trkpt lat="21.29727" lon="105.79286"></trkpt>
+<trkpt lat="21.29634" lon="105.79268"></trkpt>
+<trkpt lat="21.29612" lon="105.79256"></trkpt>
+<trkpt lat="21.29596" lon="105.79254"></trkpt>
+<trkpt lat="21.29564" lon="105.79238"></trkpt>
+<trkpt lat="21.29559" lon="105.79230"></trkpt>
+<trkpt lat="21.29558" lon="105.79219"></trkpt>
+<trkpt lat="21.29562" lon="105.79202"></trkpt>
+<trkpt lat="21.29552" lon="105.79177"></trkpt>
+<trkpt lat="21.29534" lon="105.79173"></trkpt>
+<trkpt lat="21.29522" lon="105.79177"></trkpt>
+<trkpt lat="21.29506" lon="105.79170"></trkpt>
+<trkpt lat="21.29495" lon="105.79145"></trkpt>
+<trkpt lat="21.29490" lon="105.79103"></trkpt>
+<trkpt lat="21.29470" lon="105.79075"></trkpt>
+<trkpt lat="21.29429" lon="105.79045"></trkpt>
+<trkpt lat="21.29407" lon="105.79036"></trkpt>
+<trkpt lat="21.29381" lon="105.79016"></trkpt>
+<trkpt lat="21.29358" lon="105.79009"></trkpt>
+<trkpt lat="21.29329" lon="105.79014"></trkpt>
+<trkpt lat="21.29301" lon="105.79035"></trkpt>
+<trkpt lat="21.29283" lon="105.79030"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1167493539</name>
+<trkseg>
+<trkpt lat="21.30086" lon="105.80074"></trkpt>
+<trkpt lat="21.30041" lon="105.80030"></trkpt>
+<trkpt lat="21.30033" lon="105.80013"></trkpt>
+<trkpt lat="21.30034" lon="105.79999"></trkpt>
+<trkpt lat="21.30046" lon="105.79975"></trkpt>
+<trkpt lat="21.30068" lon="105.79954"></trkpt>
+<trkpt lat="21.30074" lon="105.79937"></trkpt>
+<trkpt lat="21.30074" lon="105.79922"></trkpt>
+<trkpt lat="21.30102" lon="105.79887"></trkpt>
+<trkpt lat="21.30117" lon="105.79879"></trkpt>
+<trkpt lat="21.30140" lon="105.79883"></trkpt>
+<trkpt lat="21.30152" lon="105.79881"></trkpt>
+<trkpt lat="21.30186" lon="105.79868"></trkpt>
+<trkpt lat="21.30198" lon="105.79868"></trkpt>
+<trkpt lat="21.30281" lon="105.79846"></trkpt>
+<trkpt lat="21.30326" lon="105.79805"></trkpt>
+<trkpt lat="21.30371" lon="105.79782"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.30331" lon="105.78876"></trkpt>
+<trkpt lat="21.30288" lon="105.78966"></trkpt>
+<trkpt lat="21.30272" lon="105.79032"></trkpt>
+<trkpt lat="21.30254" lon="105.79067"></trkpt>
+<trkpt lat="21.30248" lon="105.79101"></trkpt>
+<trkpt lat="21.30238" lon="105.79111"></trkpt>
+<trkpt lat="21.30229" lon="105.79135"></trkpt>
+<trkpt lat="21.30205" lon="105.79165"></trkpt>
+<trkpt lat="21.30192" lon="105.79196"></trkpt>
+<trkpt lat="21.30175" lon="105.79212"></trkpt>
+<trkpt lat="21.30165" lon="105.79232"></trkpt>
+<trkpt lat="21.30151" lon="105.79248"></trkpt>
+<trkpt lat="21.30122" lon="105.79259"></trkpt>
+<trkpt lat="21.30106" lon="105.79270"></trkpt>
+<trkpt lat="21.30057" lon="105.79321"></trkpt>
+<trkpt lat="21.30027" lon="105.79333"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Thien Phu Lam Fire Trail</name>
+<trkseg>
+<trkpt lat="21.29652" lon="105.78867"></trkpt>
+<trkpt lat="21.29564" lon="105.78834"></trkpt>
+<trkpt lat="21.29472" lon="105.78824"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.30027" lon="105.79333"></trkpt>
+<trkpt lat="21.30026" lon="105.79350"></trkpt>
+<trkpt lat="21.30048" lon="105.79395"></trkpt>
+<trkpt lat="21.30040" lon="105.79420"></trkpt>
+<trkpt lat="21.30041" lon="105.79445"></trkpt>
+<trkpt lat="21.30032" lon="105.79492"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025849847</name>
+<trkseg>
+<trkpt lat="21.29717" lon="105.79284"></trkpt>
+<trkpt lat="21.29760" lon="105.79236"></trkpt>
+<trkpt lat="21.29763" lon="105.79211"></trkpt>
+<trkpt lat="21.29754" lon="105.79182"></trkpt>
+<trkpt lat="21.29765" lon="105.79150"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025852315</name>
+<trkseg>
+<trkpt lat="21.29755" lon="105.79369"></trkpt>
+<trkpt lat="21.29780" lon="105.79331"></trkpt>
+<trkpt lat="21.29817" lon="105.79317"></trkpt>
+<trkpt lat="21.29837" lon="105.79294"></trkpt>
+<trkpt lat="21.29852" lon="105.79287"></trkpt>
+<trkpt lat="21.29863" lon="105.79275"></trkpt>
+<trkpt lat="21.29805" lon="105.79206"></trkpt>
+<trkpt lat="21.29804" lon="105.79200"></trkpt>
+<trkpt lat="21.29810" lon="105.79186"></trkpt>
+<trkpt lat="21.29848" lon="105.79141"></trkpt>
+<trkpt lat="21.29867" lon="105.79129"></trkpt>
+<trkpt lat="21.29868" lon="105.79113"></trkpt>
+<trkpt lat="21.29852" lon="105.79105"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025852316</name>
+<trkseg>
+<trkpt lat="21.29852" lon="105.79287"></trkpt>
+<trkpt lat="21.29924" lon="105.79274"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1030281297</name>
+<trkseg>
+<trkpt lat="21.29649" lon="105.78878"></trkpt>
+<trkpt lat="21.29673" lon="105.78890"></trkpt>
+<trkpt lat="21.29679" lon="105.78899"></trkpt>
+<trkpt lat="21.29682" lon="105.78929"></trkpt>
+<trkpt lat="21.29666" lon="105.78954"></trkpt>
+<trkpt lat="21.29662" lon="105.78980"></trkpt>
+<trkpt lat="21.29666" lon="105.79001"></trkpt>
+<trkpt lat="21.29671" lon="105.79007"></trkpt>
+<trkpt lat="21.29712" lon="105.79022"></trkpt>
+<trkpt lat="21.29745" lon="105.79015"></trkpt>
+<trkpt lat="21.29752" lon="105.79024"></trkpt>
+</trkseg>
+</trk>
+<trk><name>DT35 Trail</name>
+<trkseg>
+<trkpt lat="21.30027" lon="105.79333"></trkpt>
+<trkpt lat="21.29997" lon="105.79338"></trkpt>
+<trkpt lat="21.29959" lon="105.79357"></trkpt>
+<trkpt lat="21.29891" lon="105.79382"></trkpt>
+<trkpt lat="21.29861" lon="105.79385"></trkpt>
+<trkpt lat="21.29855" lon="105.79390"></trkpt>
+<trkpt lat="21.29785" lon="105.79380"></trkpt>
+<trkpt lat="21.29760" lon="105.79385"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1037331171</name>
+<trkseg>
+<trkpt lat="21.29929" lon="105.79998"></trkpt>
+<trkpt lat="21.29947" lon="105.79961"></trkpt>
+<trkpt lat="21.29964" lon="105.79902"></trkpt>
+<trkpt lat="21.30002" lon="105.79864"></trkpt>
+<trkpt lat="21.30050" lon="105.79842"></trkpt>
+<trkpt lat="21.30084" lon="105.79817"></trkpt>
+<trkpt lat="21.30161" lon="105.79784"></trkpt>
+<trkpt lat="21.30183" lon="105.79767"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.29905" lon="105.79963"></trkpt>
+<trkpt lat="21.29897" lon="105.79932"></trkpt>
+<trkpt lat="21.29895" lon="105.79873"></trkpt>
+<trkpt lat="21.29909" lon="105.79818"></trkpt>
+<trkpt lat="21.29905" lon="105.79770"></trkpt>
+<trkpt lat="21.29907" lon="105.79744"></trkpt>
+<trkpt lat="21.29918" lon="105.79727"></trkpt>
+<trkpt lat="21.29944" lon="105.79648"></trkpt>
+<trkpt lat="21.29953" lon="105.79640"></trkpt>
+<trkpt lat="21.29960" lon="105.79620"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1167493540</name>
+<trkseg>
+<trkpt lat="21.30109" lon="105.79880"></trkpt>
+<trkpt lat="21.30108" lon="105.79897"></trkpt>
+<trkpt lat="21.30120" lon="105.79956"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1268040523</name>
+<trkseg>
+<trkpt lat="21.29829" lon="105.79849"></trkpt>
+<trkpt lat="21.29815" lon="105.79828"></trkpt>
+<trkpt lat="21.29806" lon="105.79824"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1380640741</name>
+<trkseg>
+<trkpt lat="21.30154" lon="105.79825"></trkpt>
+<trkpt lat="21.30139" lon="105.79830"></trkpt>
+<trkpt lat="21.30123" lon="105.79842"></trkpt>
+<trkpt lat="21.30109" lon="105.79880"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1497684458</name>
+<trkseg>
+<trkpt lat="21.29870" lon="105.79926"></trkpt>
+<trkpt lat="21.29853" lon="105.79914"></trkpt>
+<trkpt lat="21.29832" lon="105.79925"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Son Trang Trail</name>
+<trkseg>
+<trkpt lat="21.29623" lon="105.79635"></trkpt>
+<trkpt lat="21.29638" lon="105.79673"></trkpt>
+<trkpt lat="21.29666" lon="105.79718"></trkpt>
+<trkpt lat="21.29688" lon="105.79731"></trkpt>
+<trkpt lat="21.29699" lon="105.79755"></trkpt>
+<trkpt lat="21.29708" lon="105.79780"></trkpt>
+<trkpt lat="21.29712" lon="105.79827"></trkpt>
+<trkpt lat="21.29727" lon="105.79886"></trkpt>
+<trkpt lat="21.29741" lon="105.79913"></trkpt>
+<trkpt lat="21.29751" lon="105.79929"></trkpt>
+<trkpt lat="21.29793" lon="105.79961"></trkpt>
+<trkpt lat="21.29818" lon="105.79998"></trkpt>
+<trkpt lat="21.29832" lon="105.80000"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1051855637</name>
+<trkseg>
+<trkpt lat="21.29097" lon="105.80504"></trkpt>
+<trkpt lat="21.29088" lon="105.80490"></trkpt>
+<trkpt lat="21.29088" lon="105.80483"></trkpt>
+<trkpt lat="21.29098" lon="105.80474"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1051855638</name>
+<trkseg>
+<trkpt lat="21.29599" lon="105.80381"></trkpt>
+<trkpt lat="21.29588" lon="105.80317"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1165880061</name>
+<trkseg>
+<trkpt lat="21.29525" lon="105.80751"></trkpt>
+<trkpt lat="21.29554" lon="105.80711"></trkpt>
+<trkpt lat="21.29639" lon="105.80538"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1165880062</name>
+<trkseg>
+<trkpt lat="21.29554" lon="105.80711"></trkpt>
+<trkpt lat="21.29587" lon="105.80714"></trkpt>
+<trkpt lat="21.29607" lon="105.80706"></trkpt>
+<trkpt lat="21.29628" lon="105.80691"></trkpt>
+<trkpt lat="21.29696" lon="105.80621"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.30188" lon="105.80644"></trkpt>
+<trkpt lat="21.30254" lon="105.80667"></trkpt>
+<trkpt lat="21.30263" lon="105.80693"></trkpt>
+<trkpt lat="21.30276" lon="105.80707"></trkpt>
+<trkpt lat="21.30329" lon="105.80720"></trkpt>
+<trkpt lat="21.30353" lon="105.80719"></trkpt>
+<trkpt lat="21.30385" lon="105.80740"></trkpt>
+<trkpt lat="21.30426" lon="105.80753"></trkpt>
+<trkpt lat="21.30456" lon="105.80742"></trkpt>
+<trkpt lat="21.30518" lon="105.80731"></trkpt>
+<trkpt lat="21.30543" lon="105.80736"></trkpt>
+<trkpt lat="21.30550" lon="105.80727"></trkpt>
+<trkpt lat="21.30575" lon="105.80736"></trkpt>
+<trkpt lat="21.30609" lon="105.80735"></trkpt>
+<trkpt lat="21.30650" lon="105.80716"></trkpt>
+<trkpt lat="21.30682" lon="105.80711"></trkpt>
+<trkpt lat="21.30711" lon="105.80725"></trkpt>
+<trkpt lat="21.30738" lon="105.80714"></trkpt>
+<trkpt lat="21.30780" lon="105.80713"></trkpt>
+<trkpt lat="21.30858" lon="105.80686"></trkpt>
+<trkpt lat="21.30887" lon="105.80662"></trkpt>
+<trkpt lat="21.30907" lon="105.80658"></trkpt>
+<trkpt lat="21.30913" lon="105.80654"></trkpt>
+<trkpt lat="21.30949" lon="105.80587"></trkpt>
+<trkpt lat="21.30979" lon="105.80559"></trkpt>
+<trkpt lat="21.31000" lon="105.80546"></trkpt>
+<trkpt lat="21.31023" lon="105.80519"></trkpt>
+<trkpt lat="21.31054" lon="105.80511"></trkpt>
+<trkpt lat="21.31108" lon="105.80481"></trkpt>
+<trkpt lat="21.31125" lon="105.80482"></trkpt>
+<trkpt lat="21.31144" lon="105.80457"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1165880063</name>
+<trkseg>
+<trkpt lat="21.29628" lon="105.80691"></trkpt>
+<trkpt lat="21.29663" lon="105.80740"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM steps 1258241155</name>
+<trkseg>
+<trkpt lat="21.30214" lon="105.80221"></trkpt>
+<trkpt lat="21.30236" lon="105.80190"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM steps 1258241156</name>
+<trkseg>
+<trkpt lat="21.30143" lon="105.80178"></trkpt>
+<trkpt lat="21.30172" lon="105.80140"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1266509722</name>
+<trkseg>
+<trkpt lat="21.30214" lon="105.80221"></trkpt>
+<trkpt lat="21.30195" lon="105.80243"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1474582443</name>
+<trkseg>
+<trkpt lat="21.30188" lon="105.80644"></trkpt>
+<trkpt lat="21.30148" lon="105.80603"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM footway 1165097342</name>
+<trkseg>
+<trkpt lat="21.29388" lon="105.81853"></trkpt>
+<trkpt lat="21.29398" lon="105.81776"></trkpt>
+<trkpt lat="21.29357" lon="105.81753"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM footway 310080698</name>
+<trkseg>
+<trkpt lat="21.28946" lon="105.82355"></trkpt>
+<trkpt lat="21.28970" lon="105.82289"></trkpt>
+<trkpt lat="21.29012" lon="105.82258"></trkpt>
+<trkpt lat="21.29010" lon="105.82240"></trkpt>
+<trkpt lat="21.29052" lon="105.82199"></trkpt>
+<trkpt lat="21.29075" lon="105.82162"></trkpt>
+<trkpt lat="21.29096" lon="105.82150"></trkpt>
+<trkpt lat="21.29123" lon="105.82146"></trkpt>
+<trkpt lat="21.29197" lon="105.82088"></trkpt>
+<trkpt lat="21.29230" lon="105.82055"></trkpt>
+<trkpt lat="21.29273" lon="105.82029"></trkpt>
+<trkpt lat="21.29308" lon="105.82019"></trkpt>
+<trkpt lat="21.29392" lon="105.81903"></trkpt>
+<trkpt lat="21.29402" lon="105.81859"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1358306919</name>
+<trkseg>
+<trkpt lat="21.29227" lon="105.82413"></trkpt>
+<trkpt lat="21.29243" lon="105.82414"></trkpt>
+<trkpt lat="21.29258" lon="105.82408"></trkpt>
+<trkpt lat="21.29360" lon="105.82431"></trkpt>
+<trkpt lat="21.29402" lon="105.82461"></trkpt>
+<trkpt lat="21.29461" lon="105.82492"></trkpt>
+<trkpt lat="21.29484" lon="105.82512"></trkpt>
+<trkpt lat="21.29511" lon="105.82536"></trkpt>
+<trkpt lat="21.29558" lon="105.82598"></trkpt>
+<trkpt lat="21.29582" lon="105.82614"></trkpt>
+<trkpt lat="21.29620" lon="105.82655"></trkpt>
+<trkpt lat="21.29626" lon="105.82656"></trkpt>
+<trkpt lat="21.29637" lon="105.82651"></trkpt>
+<trkpt lat="21.29655" lon="105.82622"></trkpt>
+<trkpt lat="21.29680" lon="105.82605"></trkpt>
+<trkpt lat="21.29693" lon="105.82584"></trkpt>
+<trkpt lat="21.29684" lon="105.82538"></trkpt>
+<trkpt lat="21.29687" lon="105.82529"></trkpt>
+<trkpt lat="21.29677" lon="105.82507"></trkpt>
+<trkpt lat="21.29691" lon="105.82494"></trkpt>
+<trkpt lat="21.29685" lon="105.82448"></trkpt>
+<trkpt lat="21.29688" lon="105.82432"></trkpt>
+<trkpt lat="21.29680" lon="105.82406"></trkpt>
+<trkpt lat="21.29692" lon="105.82389"></trkpt>
+<trkpt lat="21.29707" lon="105.82351"></trkpt>
+<trkpt lat="21.29704" lon="105.82294"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Trail</name>
+<trkseg>
+<trkpt lat="21.32615" lon="105.79776"></trkpt>
+<trkpt lat="21.32631" lon="105.79801"></trkpt>
+<trkpt lat="21.32621" lon="105.79823"></trkpt>
+<trkpt lat="21.32626" lon="105.79846"></trkpt>
+<trkpt lat="21.32632" lon="105.79860"></trkpt>
+<trkpt lat="21.32661" lon="105.79879"></trkpt>
+<trkpt lat="21.32660" lon="105.79897"></trkpt>
+<trkpt lat="21.32666" lon="105.79915"></trkpt>
+<trkpt lat="21.32694" lon="105.79939"></trkpt>
+<trkpt lat="21.32706" lon="105.79940"></trkpt>
+<trkpt lat="21.32719" lon="105.79950"></trkpt>
+<trkpt lat="21.32752" lon="105.79993"></trkpt>
+<trkpt lat="21.32761" lon="105.79999"></trkpt>
+<trkpt lat="21.32787" lon="105.79998"></trkpt>
+<trkpt lat="21.32797" lon="105.80010"></trkpt>
+<trkpt lat="21.32805" lon="105.80040"></trkpt>
+<trkpt lat="21.32862" lon="105.80070"></trkpt>
+<trkpt lat="21.32871" lon="105.80080"></trkpt>
+<trkpt lat="21.32886" lon="105.80111"></trkpt>
+<trkpt lat="21.32896" lon="105.80158"></trkpt>
+<trkpt lat="21.32866" lon="105.80235"></trkpt>
+<trkpt lat="21.32843" lon="105.80258"></trkpt>
+<trkpt lat="21.32833" lon="105.80287"></trkpt>
+<trkpt lat="21.32816" lon="105.80311"></trkpt>
+<trkpt lat="21.32799" lon="105.80355"></trkpt>
+<trkpt lat="21.32749" lon="105.80374"></trkpt>
+<trkpt lat="21.32707" lon="105.80382"></trkpt>
+<trkpt lat="21.32690" lon="105.80396"></trkpt>
+<trkpt lat="21.32685" lon="105.80409"></trkpt>
+<trkpt lat="21.32681" lon="105.80529"></trkpt>
+<trkpt lat="21.32670" lon="105.80565"></trkpt>
+<trkpt lat="21.32671" lon="105.80625"></trkpt>
+<trkpt lat="21.32651" lon="105.80686"></trkpt>
+<trkpt lat="21.32652" lon="105.80709"></trkpt>
+<trkpt lat="21.32647" lon="105.80731"></trkpt>
+<trkpt lat="21.32649" lon="105.80767"></trkpt>
+<trkpt lat="21.32641" lon="105.80784"></trkpt>
+<trkpt lat="21.32632" lon="105.80826"></trkpt>
+<trkpt lat="21.32634" lon="105.80831"></trkpt>
+<trkpt lat="21.32642" lon="105.80833"></trkpt>
+<trkpt lat="21.32641" lon="105.80839"></trkpt>
+<trkpt lat="21.32625" lon="105.80855"></trkpt>
+<trkpt lat="21.32609" lon="105.80889"></trkpt>
+<trkpt lat="21.32604" lon="105.80915"></trkpt>
+<trkpt lat="21.32571" lon="105.80972"></trkpt>
+<trkpt lat="21.32552" lon="105.81045"></trkpt>
+<trkpt lat="21.32497" lon="105.81111"></trkpt>
+<trkpt lat="21.32489" lon="105.81129"></trkpt>
+<trkpt lat="21.32477" lon="105.81157"></trkpt>
+<trkpt lat="21.32464" lon="105.81217"></trkpt>
+<trkpt lat="21.32447" lon="105.81238"></trkpt>
+<trkpt lat="21.32388" lon="105.81360"></trkpt>
+<trkpt lat="21.32356" lon="105.81411"></trkpt>
+<trkpt lat="21.32322" lon="105.81485"></trkpt>
+<trkpt lat="21.32288" lon="105.81524"></trkpt>
+<trkpt lat="21.32286" lon="105.81554"></trkpt>
+<trkpt lat="21.32270" lon="105.81603"></trkpt>
+<trkpt lat="21.32238" lon="105.81623"></trkpt>
+<trkpt lat="21.32226" lon="105.81636"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1049563357</name>
+<trkseg>
+<trkpt lat="21.30760" lon="105.77439"></trkpt>
+<trkpt lat="21.30758" lon="105.77442"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1049563365</name>
+<trkseg>
+<trkpt lat="21.30385" lon="105.77000"></trkpt>
+<trkpt lat="21.30376" lon="105.77014"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Dong Do Fire Trail</name>
+<trkseg>
+<trkpt lat="21.30892" lon="105.76602"></trkpt>
+<trkpt lat="21.30895" lon="105.76645"></trkpt>
+<trkpt lat="21.30903" lon="105.76668"></trkpt>
+<trkpt lat="21.30901" lon="105.76718"></trkpt>
+<trkpt lat="21.30926" lon="105.76768"></trkpt>
+<trkpt lat="21.30991" lon="105.76849"></trkpt>
+<trkpt lat="21.31013" lon="105.76893"></trkpt>
+<trkpt lat="21.31043" lon="105.76932"></trkpt>
+<trkpt lat="21.31078" lon="105.77012"></trkpt>
+<trkpt lat="21.31158" lon="105.77098"></trkpt>
+<trkpt lat="21.31162" lon="105.77113"></trkpt>
+<trkpt lat="21.31155" lon="105.77140"></trkpt>
+<trkpt lat="21.31159" lon="105.77149"></trkpt>
+<trkpt lat="21.31166" lon="105.77152"></trkpt>
+<trkpt lat="21.31194" lon="105.77138"></trkpt>
+<trkpt lat="21.31207" lon="105.77139"></trkpt>
+<trkpt lat="21.31234" lon="105.77160"></trkpt>
+<trkpt lat="21.31292" lon="105.77232"></trkpt>
+<trkpt lat="21.31297" lon="105.77243"></trkpt>
+<trkpt lat="21.31302" lon="105.77294"></trkpt>
+<trkpt lat="21.31315" lon="105.77307"></trkpt>
+<trkpt lat="21.31345" lon="105.77317"></trkpt>
+<trkpt lat="21.31390" lon="105.77371"></trkpt>
+<trkpt lat="21.31391" lon="105.77396"></trkpt>
+<trkpt lat="21.31424" lon="105.77408"></trkpt>
+<trkpt lat="21.31547" lon="105.77488"></trkpt>
+<trkpt lat="21.31602" lon="105.77514"></trkpt>
+<trkpt lat="21.31615" lon="105.77536"></trkpt>
+<trkpt lat="21.31618" lon="105.77576"></trkpt>
+<trkpt lat="21.31656" lon="105.77563"></trkpt>
+<trkpt lat="21.31676" lon="105.77566"></trkpt>
+<trkpt lat="21.31689" lon="105.77576"></trkpt>
+<trkpt lat="21.31712" lon="105.77629"></trkpt>
+<trkpt lat="21.31740" lon="105.77628"></trkpt>
+<trkpt lat="21.31773" lon="105.77640"></trkpt>
+<trkpt lat="21.31829" lon="105.77628"></trkpt>
+<trkpt lat="21.31857" lon="105.77639"></trkpt>
+<trkpt lat="21.31899" lon="105.77636"></trkpt>
+<trkpt lat="21.31961" lon="105.77648"></trkpt>
+<trkpt lat="21.31982" lon="105.77660"></trkpt>
+<trkpt lat="21.32011" lon="105.77683"></trkpt>
+<trkpt lat="21.32064" lon="105.77692"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025791150</name>
+<trkseg>
+<trkpt lat="21.30342" lon="105.77504"></trkpt>
+<trkpt lat="21.30410" lon="105.77525"></trkpt>
+<trkpt lat="21.30430" lon="105.77541"></trkpt>
+<trkpt lat="21.30455" lon="105.77590"></trkpt>
+<trkpt lat="21.30487" lon="105.77692"></trkpt>
+<trkpt lat="21.30497" lon="105.77707"></trkpt>
+<trkpt lat="21.30549" lon="105.77765"></trkpt>
+<trkpt lat="21.30561" lon="105.77766"></trkpt>
+<trkpt lat="21.30575" lon="105.77759"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Llum Trail</name>
+<trkseg>
+<trkpt lat="21.30455" lon="105.77590"></trkpt>
+<trkpt lat="21.30469" lon="105.77604"></trkpt>
+<trkpt lat="21.30491" lon="105.77640"></trkpt>
+<trkpt lat="21.30529" lon="105.77674"></trkpt>
+<trkpt lat="21.30559" lon="105.77683"></trkpt>
+<trkpt lat="21.30574" lon="105.77682"></trkpt>
+<trkpt lat="21.30611" lon="105.77665"></trkpt>
+<trkpt lat="21.30616" lon="105.77658"></trkpt>
+<trkpt lat="21.30611" lon="105.77651"></trkpt>
+<trkpt lat="21.30584" lon="105.77659"></trkpt>
+<trkpt lat="21.30564" lon="105.77651"></trkpt>
+<trkpt lat="21.30555" lon="105.77640"></trkpt>
+<trkpt lat="21.30542" lon="105.77607"></trkpt>
+<trkpt lat="21.30540" lon="105.77447"></trkpt>
+<trkpt lat="21.30545" lon="105.77444"></trkpt>
+<trkpt lat="21.30548" lon="105.77450"></trkpt>
+<trkpt lat="21.30552" lon="105.77485"></trkpt>
+<trkpt lat="21.30583" lon="105.77554"></trkpt>
+<trkpt lat="21.30590" lon="105.77556"></trkpt>
+<trkpt lat="21.30605" lon="105.77549"></trkpt>
+<trkpt lat="21.30630" lon="105.77546"></trkpt>
+<trkpt lat="21.30641" lon="105.77535"></trkpt>
+<trkpt lat="21.30690" lon="105.77522"></trkpt>
+<trkpt lat="21.30693" lon="105.77514"></trkpt>
+<trkpt lat="21.30667" lon="105.77507"></trkpt>
+<trkpt lat="21.30654" lon="105.77509"></trkpt>
+<trkpt lat="21.30627" lon="105.77504"></trkpt>
+<trkpt lat="21.30619" lon="105.77497"></trkpt>
+<trkpt lat="21.30613" lon="105.77471"></trkpt>
+<trkpt lat="21.30618" lon="105.77415"></trkpt>
+<trkpt lat="21.30610" lon="105.77376"></trkpt>
+<trkpt lat="21.30612" lon="105.77369"></trkpt>
+<trkpt lat="21.30620" lon="105.77373"></trkpt>
+<trkpt lat="21.30646" lon="105.77448"></trkpt>
+<trkpt lat="21.30652" lon="105.77456"></trkpt>
+<trkpt lat="21.30660" lon="105.77457"></trkpt>
+<trkpt lat="21.30709" lon="105.77434"></trkpt>
+<trkpt lat="21.30726" lon="105.77432"></trkpt>
+<trkpt lat="21.30756" lon="105.77439"></trkpt>
+<trkpt lat="21.30776" lon="105.77467"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Dong Do Fire Trail</name>
+<trkseg>
+<trkpt lat="21.30882" lon="105.76578"></trkpt>
+<trkpt lat="21.30885" lon="105.76603"></trkpt>
+<trkpt lat="21.30877" lon="105.76659"></trkpt>
+<trkpt lat="21.30875" lon="105.76764"></trkpt>
+<trkpt lat="21.30893" lon="105.76832"></trkpt>
+<trkpt lat="21.30923" lon="105.76888"></trkpt>
+<trkpt lat="21.30920" lon="105.76967"></trkpt>
+<trkpt lat="21.30924" lon="105.76977"></trkpt>
+<trkpt lat="21.30935" lon="105.76986"></trkpt>
+<trkpt lat="21.30962" lon="105.76995"></trkpt>
+<trkpt lat="21.30978" lon="105.77005"></trkpt>
+<trkpt lat="21.30989" lon="105.77026"></trkpt>
+<trkpt lat="21.30992" lon="105.77053"></trkpt>
+<trkpt lat="21.30987" lon="105.77096"></trkpt>
+<trkpt lat="21.30955" lon="105.77210"></trkpt>
+<trkpt lat="21.30956" lon="105.77220"></trkpt>
+<trkpt lat="21.30967" lon="105.77231"></trkpt>
+<trkpt lat="21.30992" lon="105.77239"></trkpt>
+<trkpt lat="21.31096" lon="105.77334"></trkpt>
+<trkpt lat="21.31116" lon="105.77343"></trkpt>
+<trkpt lat="21.31158" lon="105.77379"></trkpt>
+<trkpt lat="21.31171" lon="105.77398"></trkpt>
+<trkpt lat="21.31179" lon="105.77424"></trkpt>
+<trkpt lat="21.31205" lon="105.77458"></trkpt>
+<trkpt lat="21.31220" lon="105.77465"></trkpt>
+<trkpt lat="21.31256" lon="105.77457"></trkpt>
+<trkpt lat="21.31268" lon="105.77463"></trkpt>
+<trkpt lat="21.31276" lon="105.77475"></trkpt>
+<trkpt lat="21.31277" lon="105.77483"></trkpt>
+<trkpt lat="21.31270" lon="105.77499"></trkpt>
+<trkpt lat="21.31271" lon="105.77509"></trkpt>
+<trkpt lat="21.31297" lon="105.77537"></trkpt>
+<trkpt lat="21.31307" lon="105.77541"></trkpt>
+<trkpt lat="21.31356" lon="105.77537"></trkpt>
+<trkpt lat="21.31413" lon="105.77556"></trkpt>
+<trkpt lat="21.31417" lon="105.77560"></trkpt>
+<trkpt lat="21.31415" lon="105.77574"></trkpt>
+<trkpt lat="21.31358" lon="105.77616"></trkpt>
+<trkpt lat="21.31335" lon="105.77658"></trkpt>
+<trkpt lat="21.31274" lon="105.77714"></trkpt>
+<trkpt lat="21.31274" lon="105.77754"></trkpt>
+<trkpt lat="21.31252" lon="105.77796"></trkpt>
+<trkpt lat="21.31252" lon="105.77807"></trkpt>
+<trkpt lat="21.31257" lon="105.77828"></trkpt>
+<trkpt lat="21.31275" lon="105.77849"></trkpt>
+<trkpt lat="21.31294" lon="105.77862"></trkpt>
+<trkpt lat="21.31344" lon="105.77866"></trkpt>
+<trkpt lat="21.31363" lon="105.77876"></trkpt>
+<trkpt lat="21.31408" lon="105.77924"></trkpt>
+<trkpt lat="21.31460" lon="105.77960"></trkpt>
+<trkpt lat="21.31485" lon="105.77966"></trkpt>
+<trkpt lat="21.31526" lon="105.77995"></trkpt>
+<trkpt lat="21.31570" lon="105.77999"></trkpt>
+<trkpt lat="21.31586" lon="105.78045"></trkpt>
+<trkpt lat="21.31604" lon="105.78071"></trkpt>
+<trkpt lat="21.31621" lon="105.78079"></trkpt>
+<trkpt lat="21.31633" lon="105.78075"></trkpt>
+<trkpt lat="21.31662" lon="105.78040"></trkpt>
+<trkpt lat="21.31674" lon="105.78006"></trkpt>
+<trkpt lat="21.31682" lon="105.77957"></trkpt>
+<trkpt lat="21.31695" lon="105.77921"></trkpt>
+<trkpt lat="21.31728" lon="105.77889"></trkpt>
+<trkpt lat="21.31731" lon="105.77835"></trkpt>
+<trkpt lat="21.31741" lon="105.77812"></trkpt>
+<trkpt lat="21.31801" lon="105.77801"></trkpt>
+<trkpt lat="21.31832" lon="105.77770"></trkpt>
+<trkpt lat="21.31841" lon="105.77766"></trkpt>
+<trkpt lat="21.31878" lon="105.77767"></trkpt>
+<trkpt lat="21.31914" lon="105.77736"></trkpt>
+<trkpt lat="21.31927" lon="105.77736"></trkpt>
+<trkpt lat="21.31943" lon="105.77755"></trkpt>
+<trkpt lat="21.31961" lon="105.77819"></trkpt>
+<trkpt lat="21.31968" lon="105.77824"></trkpt>
+<trkpt lat="21.32036" lon="105.77838"></trkpt>
+<trkpt lat="21.32042" lon="105.77845"></trkpt>
+<trkpt lat="21.32084" lon="105.77936"></trkpt>
+<trkpt lat="21.32093" lon="105.77943"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Dong Do Lake Trail</name>
+<trkseg>
+<trkpt lat="21.32470" lon="105.77134"></trkpt>
+<trkpt lat="21.32454" lon="105.77150"></trkpt>
+<trkpt lat="21.32451" lon="105.77164"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1569897854</name>
+<trkseg>
+<trkpt lat="21.32470" lon="105.77134"></trkpt>
+<trkpt lat="21.32508" lon="105.77117"></trkpt>
+<trkpt lat="21.32523" lon="105.77115"></trkpt>
+<trkpt lat="21.32624" lon="105.77114"></trkpt>
+<trkpt lat="21.32649" lon="105.77122"></trkpt>
+<trkpt lat="21.32643" lon="105.77092"></trkpt>
+<trkpt lat="21.32633" lon="105.77078"></trkpt>
+<trkpt lat="21.32593" lon="105.77055"></trkpt>
+<trkpt lat="21.32582" lon="105.77044"></trkpt>
+<trkpt lat="21.32585" lon="105.77039"></trkpt>
+<trkpt lat="21.32618" lon="105.77028"></trkpt>
+<trkpt lat="21.32636" lon="105.77014"></trkpt>
+<trkpt lat="21.32663" lon="105.77023"></trkpt>
+<trkpt lat="21.32682" lon="105.77022"></trkpt>
+<trkpt lat="21.32702" lon="105.77054"></trkpt>
+<trkpt lat="21.32711" lon="105.77051"></trkpt>
+<trkpt lat="21.32716" lon="105.77043"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1043634172</name>
+<trkseg>
+<trkpt lat="21.30517" lon="105.77765"></trkpt>
+<trkpt lat="21.30527" lon="105.77769"></trkpt>
+<trkpt lat="21.30569" lon="105.77772"></trkpt>
+<trkpt lat="21.30575" lon="105.77776"></trkpt>
+<trkpt lat="21.30575" lon="105.77788"></trkpt>
+<trkpt lat="21.30555" lon="105.77805"></trkpt>
+<trkpt lat="21.30520" lon="105.77866"></trkpt>
+<trkpt lat="21.30494" lon="105.77887"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1043634173</name>
+<trkseg>
+<trkpt lat="21.30554" lon="105.77767"></trkpt>
+<trkpt lat="21.30554" lon="105.77772"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1166165643</name>
+<trkseg>
+<trkpt lat="21.30284" lon="105.77989"></trkpt>
+<trkpt lat="21.30322" lon="105.77994"></trkpt>
+<trkpt lat="21.30402" lon="105.77978"></trkpt>
+<trkpt lat="21.30405" lon="105.77986"></trkpt>
+<trkpt lat="21.30402" lon="105.78012"></trkpt>
+<trkpt lat="21.30419" lon="105.78129"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1166165645</name>
+<trkseg>
+<trkpt lat="21.30493" lon="105.77938"></trkpt>
+<trkpt lat="21.30421" lon="105.77954"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1253102177</name>
+<trkseg>
+<trkpt lat="21.30333" lon="105.78289"></trkpt>
+<trkpt lat="21.30289" lon="105.78290"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 954117070</name>
+<trkseg>
+<trkpt lat="21.30270" lon="105.77881"></trkpt>
+<trkpt lat="21.30275" lon="105.77952"></trkpt>
+<trkpt lat="21.30298" lon="105.78058"></trkpt>
+<trkpt lat="21.30294" lon="105.78120"></trkpt>
+<trkpt lat="21.30404" lon="105.78125"></trkpt>
+<trkpt lat="21.30419" lon="105.78129"></trkpt>
+<trkpt lat="21.30468" lon="105.78205"></trkpt>
+<trkpt lat="21.30513" lon="105.78160"></trkpt>
+<trkpt lat="21.30530" lon="105.78098"></trkpt>
+<trkpt lat="21.30548" lon="105.78063"></trkpt>
+<trkpt lat="21.30540" lon="105.78042"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 954119879</name>
+<trkseg>
+<trkpt lat="21.30360" lon="105.78123"></trkpt>
+<trkpt lat="21.30343" lon="105.78287"></trkpt>
+<trkpt lat="21.30350" lon="105.78321"></trkpt>
+<trkpt lat="21.30365" lon="105.78335"></trkpt>
+<trkpt lat="21.30369" lon="105.78345"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025821560</name>
+<trkseg>
+<trkpt lat="21.31712" lon="105.77629"></trkpt>
+<trkpt lat="21.31639" lon="105.77650"></trkpt>
+<trkpt lat="21.31628" lon="105.77657"></trkpt>
+<trkpt lat="21.31600" lon="105.77657"></trkpt>
+<trkpt lat="21.31538" lon="105.77692"></trkpt>
+<trkpt lat="21.31498" lon="105.77760"></trkpt>
+<trkpt lat="21.31481" lon="105.77767"></trkpt>
+<trkpt lat="21.31472" lon="105.77760"></trkpt>
+<trkpt lat="21.31465" lon="105.77768"></trkpt>
+<trkpt lat="21.31457" lon="105.77828"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ban Tien Trail</name>
+<trkseg>
+<trkpt lat="21.30838" lon="105.77940"></trkpt>
+<trkpt lat="21.30858" lon="105.77910"></trkpt>
+<trkpt lat="21.30864" lon="105.77910"></trkpt>
+<trkpt lat="21.30875" lon="105.77928"></trkpt>
+<trkpt lat="21.30886" lon="105.77930"></trkpt>
+<trkpt lat="21.30909" lon="105.77920"></trkpt>
+<trkpt lat="21.30940" lon="105.77930"></trkpt>
+<trkpt lat="21.30972" lon="105.77919"></trkpt>
+<trkpt lat="21.30998" lon="105.77928"></trkpt>
+<trkpt lat="21.31122" lon="105.77953"></trkpt>
+<trkpt lat="21.31123" lon="105.77946"></trkpt>
+<trkpt lat="21.31107" lon="105.77913"></trkpt>
+<trkpt lat="21.31105" lon="105.77899"></trkpt>
+<trkpt lat="21.31110" lon="105.77894"></trkpt>
+<trkpt lat="21.31130" lon="105.77923"></trkpt>
+<trkpt lat="21.31156" lon="105.77926"></trkpt>
+<trkpt lat="21.31170" lon="105.77921"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1166165642</name>
+<trkseg>
+<trkpt lat="21.30294" lon="105.78120"></trkpt>
+<trkpt lat="21.30295" lon="105.78211"></trkpt>
+<trkpt lat="21.30289" lon="105.78290"></trkpt>
+<trkpt lat="21.30295" lon="105.78373"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1166165646</name>
+<trkseg>
+<trkpt lat="21.30524" lon="105.78122"></trkpt>
+<trkpt lat="21.30564" lon="105.78107"></trkpt>
+<trkpt lat="21.30587" lon="105.78081"></trkpt>
+<trkpt lat="21.30600" lon="105.78081"></trkpt>
+<trkpt lat="21.30616" lon="105.78097"></trkpt>
+<trkpt lat="21.30625" lon="105.78117"></trkpt>
+<trkpt lat="21.30625" lon="105.78138"></trkpt>
+<trkpt lat="21.30649" lon="105.78185"></trkpt>
+<trkpt lat="21.30668" lon="105.78206"></trkpt>
+<trkpt lat="21.30679" lon="105.78194"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Fire Trail</name>
+<trkseg>
+<trkpt lat="21.31546" lon="105.78079"></trkpt>
+<trkpt lat="21.31562" lon="105.78082"></trkpt>
+<trkpt lat="21.31625" lon="105.78114"></trkpt>
+<trkpt lat="21.31641" lon="105.78113"></trkpt>
+<trkpt lat="21.31649" lon="105.78103"></trkpt>
+<trkpt lat="21.31662" lon="105.78040"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Fire Trail</name>
+<trkseg>
+<trkpt lat="21.31174" lon="105.77933"></trkpt>
+<trkpt lat="21.31213" lon="105.77924"></trkpt>
+<trkpt lat="21.31266" lon="105.77928"></trkpt>
+<trkpt lat="21.31319" lon="105.77934"></trkpt>
+<trkpt lat="21.31363" lon="105.77953"></trkpt>
+<trkpt lat="21.31406" lon="105.77999"></trkpt>
+<trkpt lat="21.31427" lon="105.78014"></trkpt>
+<trkpt lat="21.31462" lon="105.78021"></trkpt>
+<trkpt lat="21.31473" lon="105.78030"></trkpt>
+<trkpt lat="21.31490" lon="105.78056"></trkpt>
+<trkpt lat="21.31546" lon="105.78079"></trkpt>
+<trkpt lat="21.31618" lon="105.78144"></trkpt>
+<trkpt lat="21.31740" lon="105.78172"></trkpt>
+<trkpt lat="21.31754" lon="105.78180"></trkpt>
+<trkpt lat="21.31774" lon="105.78207"></trkpt>
+<trkpt lat="21.31779" lon="105.78226"></trkpt>
+<trkpt lat="21.31763" lon="105.78290"></trkpt>
+<trkpt lat="21.31777" lon="105.78322"></trkpt>
+<trkpt lat="21.31780" lon="105.78359"></trkpt>
+<trkpt lat="21.31825" lon="105.78414"></trkpt>
+<trkpt lat="21.31875" lon="105.78428"></trkpt>
+<trkpt lat="21.31888" lon="105.78446"></trkpt>
+<trkpt lat="21.31887" lon="105.78472"></trkpt>
+<trkpt lat="21.31875" lon="105.78491"></trkpt>
+<trkpt lat="21.31869" lon="105.78519"></trkpt>
+<trkpt lat="21.31877" lon="105.78544"></trkpt>
+<trkpt lat="21.31893" lon="105.78559"></trkpt>
+<trkpt lat="21.31906" lon="105.78586"></trkpt>
+<trkpt lat="21.31917" lon="105.78596"></trkpt>
+<trkpt lat="21.31937" lon="105.78601"></trkpt>
+<trkpt lat="21.31971" lon="105.78598"></trkpt>
+<trkpt lat="21.32003" lon="105.78601"></trkpt>
+<trkpt lat="21.32036" lon="105.78543"></trkpt>
+<trkpt lat="21.32052" lon="105.78529"></trkpt>
+<trkpt lat="21.32064" lon="105.78527"></trkpt>
+<trkpt lat="21.32086" lon="105.78529"></trkpt>
+<trkpt lat="21.32118" lon="105.78555"></trkpt>
+<trkpt lat="21.32133" lon="105.78554"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Fire Trail</name>
+<trkseg>
+<trkpt lat="21.31239" lon="105.78475"></trkpt>
+<trkpt lat="21.31240" lon="105.78421"></trkpt>
+<trkpt lat="21.31229" lon="105.78377"></trkpt>
+<trkpt lat="21.31230" lon="105.78321"></trkpt>
+<trkpt lat="21.31214" lon="105.78274"></trkpt>
+<trkpt lat="21.31210" lon="105.78223"></trkpt>
+<trkpt lat="21.31188" lon="105.78126"></trkpt>
+<trkpt lat="21.31177" lon="105.78101"></trkpt>
+<trkpt lat="21.31134" lon="105.78041"></trkpt>
+<trkpt lat="21.31135" lon="105.78015"></trkpt>
+<trkpt lat="21.31174" lon="105.77933"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1478732293</name>
+<trkseg>
+<trkpt lat="21.30909" lon="105.78379"></trkpt>
+<trkpt lat="21.30902" lon="105.78370"></trkpt>
+<trkpt lat="21.30906" lon="105.78332"></trkpt>
+<trkpt lat="21.30898" lon="105.78320"></trkpt>
+<trkpt lat="21.30889" lon="105.78321"></trkpt>
+<trkpt lat="21.30828" lon="105.78445"></trkpt>
+<trkpt lat="21.30810" lon="105.78465"></trkpt>
+<trkpt lat="21.30797" lon="105.78460"></trkpt>
+<trkpt lat="21.30777" lon="105.78379"></trkpt>
+<trkpt lat="21.30752" lon="105.78315"></trkpt>
+<trkpt lat="21.30751" lon="105.78304"></trkpt>
+<trkpt lat="21.30762" lon="105.78275"></trkpt>
+<trkpt lat="21.30769" lon="105.78234"></trkpt>
+<trkpt lat="21.30749" lon="105.78204"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Roche's Trail</name>
+<trkseg>
+<trkpt lat="21.31239" lon="105.78475"></trkpt>
+<trkpt lat="21.31235" lon="105.78500"></trkpt>
+<trkpt lat="21.31238" lon="105.78513"></trkpt>
+<trkpt lat="21.31234" lon="105.78519"></trkpt>
+<trkpt lat="21.31183" lon="105.78505"></trkpt>
+<trkpt lat="21.31169" lon="105.78489"></trkpt>
+<trkpt lat="21.31136" lon="105.78484"></trkpt>
+<trkpt lat="21.31130" lon="105.78487"></trkpt>
+<trkpt lat="21.31122" lon="105.78513"></trkpt>
+<trkpt lat="21.31103" lon="105.78539"></trkpt>
+<trkpt lat="21.31071" lon="105.78547"></trkpt>
+<trkpt lat="21.31059" lon="105.78555"></trkpt>
+<trkpt lat="21.31065" lon="105.78580"></trkpt>
+<trkpt lat="21.31086" lon="105.78604"></trkpt>
+<trkpt lat="21.31070" lon="105.78637"></trkpt>
+<trkpt lat="21.31059" lon="105.78675"></trkpt>
+<trkpt lat="21.31062" lon="105.78693"></trkpt>
+<trkpt lat="21.31087" lon="105.78748"></trkpt>
+<trkpt lat="21.31112" lon="105.78772"></trkpt>
+<trkpt lat="21.31119" lon="105.78797"></trkpt>
+<trkpt lat="21.31131" lon="105.78808"></trkpt>
+<trkpt lat="21.31134" lon="105.78826"></trkpt>
+<trkpt lat="21.31153" lon="105.78865"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Lonely Tree Trail</name>
+<trkseg>
+<trkpt lat="21.31403" lon="105.78874"></trkpt>
+<trkpt lat="21.31418" lon="105.78824"></trkpt>
+<trkpt lat="21.31428" lon="105.78811"></trkpt>
+<trkpt lat="21.31425" lon="105.78784"></trkpt>
+<trkpt lat="21.31439" lon="105.78762"></trkpt>
+<trkpt lat="21.31439" lon="105.78734"></trkpt>
+<trkpt lat="21.31444" lon="105.78721"></trkpt>
+<trkpt lat="21.31450" lon="105.78716"></trkpt>
+<trkpt lat="21.31484" lon="105.78716"></trkpt>
+<trkpt lat="21.31500" lon="105.78696"></trkpt>
+<trkpt lat="21.31498" lon="105.78672"></trkpt>
+<trkpt lat="21.31487" lon="105.78654"></trkpt>
+<trkpt lat="21.31486" lon="105.78637"></trkpt>
+<trkpt lat="21.31466" lon="105.78609"></trkpt>
+<trkpt lat="21.31465" lon="105.78599"></trkpt>
+<trkpt lat="21.31476" lon="105.78583"></trkpt>
+<trkpt lat="21.31483" lon="105.78548"></trkpt>
+<trkpt lat="21.31505" lon="105.78520"></trkpt>
+<trkpt lat="21.31524" lon="105.78463"></trkpt>
+<trkpt lat="21.31507" lon="105.78437"></trkpt>
+<trkpt lat="21.31444" lon="105.78401"></trkpt>
+<trkpt lat="21.31403" lon="105.78340"></trkpt>
+<trkpt lat="21.31389" lon="105.78313"></trkpt>
+<trkpt lat="21.31358" lon="105.78280"></trkpt>
+<trkpt lat="21.31334" lon="105.78231"></trkpt>
+<trkpt lat="21.31326" lon="105.78195"></trkpt>
+<trkpt lat="21.31307" lon="105.78161"></trkpt>
+<trkpt lat="21.31294" lon="105.78113"></trkpt>
+<trkpt lat="21.31280" lon="105.78082"></trkpt>
+<trkpt lat="21.31263" lon="105.78070"></trkpt>
+<trkpt lat="21.31230" lon="105.78035"></trkpt>
+<trkpt lat="21.31212" lon="105.77996"></trkpt>
+<trkpt lat="21.31208" lon="105.77978"></trkpt>
+<trkpt lat="21.31174" lon="105.77933"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Llum Peak Trail</name>
+<trkseg>
+<trkpt lat="21.31000" lon="105.77577"></trkpt>
+<trkpt lat="21.31005" lon="105.77585"></trkpt>
+<trkpt lat="21.31017" lon="105.77589"></trkpt>
+<trkpt lat="21.31026" lon="105.77601"></trkpt>
+<trkpt lat="21.31066" lon="105.77730"></trkpt>
+<trkpt lat="21.31115" lon="105.77785"></trkpt>
+<trkpt lat="21.31137" lon="105.77824"></trkpt>
+<trkpt lat="21.31174" lon="105.77933"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1043634167</name>
+<trkseg>
+<trkpt lat="21.31066" lon="105.77730"></trkpt>
+<trkpt lat="21.31036" lon="105.77741"></trkpt>
+<trkpt lat="21.31025" lon="105.77721"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1043634168</name>
+<trkseg>
+<trkpt lat="21.31059" lon="105.77710"></trkpt>
+<trkpt lat="21.31039" lon="105.77707"></trkpt>
+<trkpt lat="21.31024" lon="105.77700"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Llum Trail</name>
+<trkseg>
+<trkpt lat="21.31301" lon="105.77539"></trkpt>
+<trkpt lat="21.31301" lon="105.77566"></trkpt>
+<trkpt lat="21.31294" lon="105.77600"></trkpt>
+<trkpt lat="21.31283" lon="105.77613"></trkpt>
+<trkpt lat="21.31222" lon="105.77608"></trkpt>
+<trkpt lat="21.31187" lon="105.77598"></trkpt>
+<trkpt lat="21.31167" lon="105.77600"></trkpt>
+<trkpt lat="21.31133" lon="105.77584"></trkpt>
+<trkpt lat="21.31123" lon="105.77585"></trkpt>
+<trkpt lat="21.31095" lon="105.77599"></trkpt>
+<trkpt lat="21.31064" lon="105.77586"></trkpt>
+<trkpt lat="21.31023" lon="105.77597"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1226881383</name>
+<trkseg>
+<trkpt lat="21.31472" lon="105.77760"></trkpt>
+<trkpt lat="21.31447" lon="105.77723"></trkpt>
+<trkpt lat="21.31411" lon="105.77769"></trkpt>
+<trkpt lat="21.31399" lon="105.77777"></trkpt>
+<trkpt lat="21.31367" lon="105.77787"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1268059726</name>
+<trkseg>
+<trkpt lat="21.31467" lon="105.77749"></trkpt>
+<trkpt lat="21.31448" lon="105.77757"></trkpt>
+<trkpt lat="21.31436" lon="105.77769"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Dốc Ông Hiếu</name>
+<trkseg>
+<trkpt lat="21.30714" lon="105.79853"></trkpt>
+<trkpt lat="21.30666" lon="105.79858"></trkpt>
+<trkpt lat="21.30615" lon="105.79858"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025754165</name>
+<trkseg>
+<trkpt lat="21.30406" lon="105.79838"></trkpt>
+<trkpt lat="21.30399" lon="105.79733"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1042806668</name>
+<trkseg>
+<trkpt lat="21.30619" lon="105.79858"></trkpt>
+<trkpt lat="21.30662" lon="105.79884"></trkpt>
+<trkpt lat="21.30678" lon="105.79904"></trkpt>
+<trkpt lat="21.30682" lon="105.79949"></trkpt>
+<trkpt lat="21.30667" lon="105.79981"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1042806669</name>
+<trkseg>
+<trkpt lat="21.30615" lon="105.79858"></trkpt>
+<trkpt lat="21.30682" lon="105.79775"></trkpt>
+<trkpt lat="21.30724" lon="105.79708"></trkpt>
+<trkpt lat="21.30767" lon="105.79662"></trkpt>
+<trkpt lat="21.30791" lon="105.79649"></trkpt>
+<trkpt lat="21.30846" lon="105.79644"></trkpt>
+<trkpt lat="21.30866" lon="105.79627"></trkpt>
+<trkpt lat="21.30881" lon="105.79604"></trkpt>
+<trkpt lat="21.30882" lon="105.79598"></trkpt>
+<trkpt lat="21.30870" lon="105.79589"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1165577114</name>
+<trkseg>
+<trkpt lat="21.30667" lon="105.79981"></trkpt>
+<trkpt lat="21.30726" lon="105.79958"></trkpt>
+<trkpt lat="21.30771" lon="105.79970"></trkpt>
+<trkpt lat="21.30791" lon="105.79986"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1167493537</name>
+<trkseg>
+<trkpt lat="21.30681" lon="105.79857"></trkpt>
+<trkpt lat="21.30691" lon="105.79876"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1167493538</name>
+<trkseg>
+<trkpt lat="21.30666" lon="105.79858"></trkpt>
+<trkpt lat="21.30677" lon="105.79879"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1230515700</name>
+<trkseg>
+<trkpt lat="21.30404" lon="105.79946"></trkpt>
+<trkpt lat="21.30430" lon="105.79956"></trkpt>
+<trkpt lat="21.30442" lon="105.79979"></trkpt>
+<trkpt lat="21.30455" lon="105.79989"></trkpt>
+<trkpt lat="21.30479" lon="105.79975"></trkpt>
+<trkpt lat="21.30506" lon="105.79975"></trkpt>
+</trkseg>
+</trk>
+<trk><name>MegaWatt Trail</name>
+<trkseg>
+<trkpt lat="21.30719" lon="105.79494"></trkpt>
+<trkpt lat="21.30709" lon="105.79523"></trkpt>
+<trkpt lat="21.30716" lon="105.79550"></trkpt>
+<trkpt lat="21.30725" lon="105.79557"></trkpt>
+<trkpt lat="21.30732" lon="105.79575"></trkpt>
+<trkpt lat="21.30725" lon="105.79644"></trkpt>
+<trkpt lat="21.30716" lon="105.79651"></trkpt>
+<trkpt lat="21.30701" lon="105.79680"></trkpt>
+<trkpt lat="21.30688" lon="105.79691"></trkpt>
+<trkpt lat="21.30681" lon="105.79704"></trkpt>
+<trkpt lat="21.30669" lon="105.79709"></trkpt>
+<trkpt lat="21.30650" lon="105.79744"></trkpt>
+<trkpt lat="21.30616" lon="105.79776"></trkpt>
+<trkpt lat="21.30606" lon="105.79805"></trkpt>
+<trkpt lat="21.30597" lon="105.79818"></trkpt>
+<trkpt lat="21.30591" lon="105.79842"></trkpt>
+<trkpt lat="21.30597" lon="105.79852"></trkpt>
+<trkpt lat="21.30615" lon="105.79858"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1266416140</name>
+<trkseg>
+<trkpt lat="21.30725" lon="105.79644"></trkpt>
+<trkpt lat="21.30754" lon="105.79620"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1266504166</name>
+<trkseg>
+<trkpt lat="21.30305" lon="105.79821"></trkpt>
+<trkpt lat="21.30293" lon="105.79786"></trkpt>
+<trkpt lat="21.30291" lon="105.79767"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1370249009</name>
+<trkseg>
+<trkpt lat="21.30575" lon="105.80064"></trkpt>
+<trkpt lat="21.30598" lon="105.80061"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1381036002</name>
+<trkseg>
+<trkpt lat="21.30667" lon="105.79981"></trkpt>
+<trkpt lat="21.30653" lon="105.80009"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Silverstone Trail</name>
+<trkseg>
+<trkpt lat="21.30858" lon="105.79781"></trkpt>
+<trkpt lat="21.30856" lon="105.79801"></trkpt>
+<trkpt lat="21.30849" lon="105.79813"></trkpt>
+<trkpt lat="21.30830" lon="105.79835"></trkpt>
+<trkpt lat="21.30813" lon="105.79844"></trkpt>
+<trkpt lat="21.30809" lon="105.79855"></trkpt>
+<trkpt lat="21.30811" lon="105.79863"></trkpt>
+<trkpt lat="21.30834" lon="105.79882"></trkpt>
+<trkpt lat="21.30836" lon="105.79904"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Stream Trail</name>
+<trkseg>
+<trkpt lat="21.30670" lon="105.79997"></trkpt>
+<trkpt lat="21.30653" lon="105.80009"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1462756247</name>
+<trkseg>
+<trkpt lat="21.30578" lon="105.79898"></trkpt>
+<trkpt lat="21.30601" lon="105.79909"></trkpt>
+<trkpt lat="21.30619" lon="105.79926"></trkpt>
+<trkpt lat="21.30607" lon="105.79945"></trkpt>
+<trkpt lat="21.30593" lon="105.79955"></trkpt>
+<trkpt lat="21.30584" lon="105.79947"></trkpt>
+<trkpt lat="21.30588" lon="105.79905"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Mosquito Trail</name>
+<trkseg>
+<trkpt lat="21.31286" lon="105.79835"></trkpt>
+<trkpt lat="21.31290" lon="105.79794"></trkpt>
+<trkpt lat="21.31306" lon="105.79771"></trkpt>
+<trkpt lat="21.31343" lon="105.79764"></trkpt>
+<trkpt lat="21.31379" lon="105.79766"></trkpt>
+<trkpt lat="21.31396" lon="105.79759"></trkpt>
+<trkpt lat="21.31454" lon="105.79755"></trkpt>
+<trkpt lat="21.31466" lon="105.79750"></trkpt>
+<trkpt lat="21.31516" lon="105.79720"></trkpt>
+<trkpt lat="21.31524" lon="105.79658"></trkpt>
+<trkpt lat="21.31529" lon="105.79651"></trkpt>
+<trkpt lat="21.31587" lon="105.79629"></trkpt>
+<trkpt lat="21.31600" lon="105.79613"></trkpt>
+<trkpt lat="21.31665" lon="105.79569"></trkpt>
+<trkpt lat="21.31749" lon="105.79536"></trkpt>
+<trkpt lat="21.31805" lon="105.79540"></trkpt>
+<trkpt lat="21.31826" lon="105.79536"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.31403" lon="105.78874"></trkpt>
+<trkpt lat="21.31352" lon="105.78875"></trkpt>
+<trkpt lat="21.31326" lon="105.78891"></trkpt>
+<trkpt lat="21.31289" lon="105.78898"></trkpt>
+<trkpt lat="21.31236" lon="105.78878"></trkpt>
+<trkpt lat="21.31153" lon="105.78865"></trkpt>
+<trkpt lat="21.31121" lon="105.78880"></trkpt>
+<trkpt lat="21.31061" lon="105.78890"></trkpt>
+<trkpt lat="21.31031" lon="105.78881"></trkpt>
+<trkpt lat="21.31003" lon="105.78848"></trkpt>
+<trkpt lat="21.30993" lon="105.78844"></trkpt>
+<trkpt lat="21.30918" lon="105.78838"></trkpt>
+<trkpt lat="21.30886" lon="105.78852"></trkpt>
+<trkpt lat="21.30871" lon="105.78848"></trkpt>
+<trkpt lat="21.30849" lon="105.78836"></trkpt>
+<trkpt lat="21.30836" lon="105.78835"></trkpt>
+<trkpt lat="21.30819" lon="105.78840"></trkpt>
+<trkpt lat="21.30802" lon="105.78874"></trkpt>
+<trkpt lat="21.30789" lon="105.78876"></trkpt>
+<trkpt lat="21.30761" lon="105.78869"></trkpt>
+<trkpt lat="21.30693" lon="105.78875"></trkpt>
+<trkpt lat="21.30633" lon="105.78868"></trkpt>
+<trkpt lat="21.30600" lon="105.78871"></trkpt>
+<trkpt lat="21.30558" lon="105.78862"></trkpt>
+<trkpt lat="21.30538" lon="105.78870"></trkpt>
+<trkpt lat="21.30502" lon="105.78862"></trkpt>
+<trkpt lat="21.30439" lon="105.78867"></trkpt>
+<trkpt lat="21.30402" lon="105.78859"></trkpt>
+<trkpt lat="21.30344" lon="105.78877"></trkpt>
+<trkpt lat="21.30331" lon="105.78876"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Stream Trail</name>
+<trkseg>
+<trkpt lat="21.30670" lon="105.79997"></trkpt>
+<trkpt lat="21.30696" lon="105.79993"></trkpt>
+<trkpt lat="21.30809" lon="105.80016"></trkpt>
+<trkpt lat="21.30899" lon="105.80021"></trkpt>
+<trkpt lat="21.30954" lon="105.79993"></trkpt>
+<trkpt lat="21.31009" lon="105.79977"></trkpt>
+<trkpt lat="21.31033" lon="105.79964"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1025745303</name>
+<trkseg>
+<trkpt lat="21.30462" lon="105.80252"></trkpt>
+<trkpt lat="21.30470" lon="105.80235"></trkpt>
+<trkpt lat="21.30468" lon="105.80223"></trkpt>
+<trkpt lat="21.30473" lon="105.80208"></trkpt>
+<trkpt lat="21.30519" lon="105.80116"></trkpt>
+<trkpt lat="21.30650" lon="105.79992"></trkpt>
+<trkpt lat="21.30667" lon="105.79981"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1025745304</name>
+<trkseg>
+<trkpt lat="21.30771" lon="105.80010"></trkpt>
+<trkpt lat="21.30804" lon="105.80049"></trkpt>
+<trkpt lat="21.30797" lon="105.80109"></trkpt>
+<trkpt lat="21.30783" lon="105.80113"></trkpt>
+<trkpt lat="21.30734" lon="105.80086"></trkpt>
+<trkpt lat="21.30709" lon="105.80084"></trkpt>
+<trkpt lat="21.30691" lon="105.80090"></trkpt>
+<trkpt lat="21.30675" lon="105.80106"></trkpt>
+<trkpt lat="21.30667" lon="105.80123"></trkpt>
+<trkpt lat="21.30665" lon="105.80144"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Silverstone Trail</name>
+<trkseg>
+<trkpt lat="21.31527" lon="105.78987"></trkpt>
+<trkpt lat="21.31489" lon="105.79079"></trkpt>
+<trkpt lat="21.31491" lon="105.79153"></trkpt>
+<trkpt lat="21.31471" lon="105.79220"></trkpt>
+<trkpt lat="21.31453" lon="105.79233"></trkpt>
+<trkpt lat="21.31437" lon="105.79274"></trkpt>
+<trkpt lat="21.31418" lon="105.79302"></trkpt>
+<trkpt lat="21.31390" lon="105.79313"></trkpt>
+<trkpt lat="21.31374" lon="105.79346"></trkpt>
+<trkpt lat="21.31341" lon="105.79380"></trkpt>
+<trkpt lat="21.31343" lon="105.79422"></trkpt>
+<trkpt lat="21.31336" lon="105.79444"></trkpt>
+<trkpt lat="21.31286" lon="105.79525"></trkpt>
+<trkpt lat="21.31274" lon="105.79533"></trkpt>
+<trkpt lat="21.31263" lon="105.79555"></trkpt>
+<trkpt lat="21.31234" lon="105.79586"></trkpt>
+<trkpt lat="21.31212" lon="105.79602"></trkpt>
+<trkpt lat="21.31209" lon="105.79621"></trkpt>
+<trkpt lat="21.31174" lon="105.79673"></trkpt>
+<trkpt lat="21.31153" lon="105.79689"></trkpt>
+<trkpt lat="21.31124" lon="105.79695"></trkpt>
+<trkpt lat="21.31106" lon="105.79706"></trkpt>
+<trkpt lat="21.31055" lon="105.79702"></trkpt>
+<trkpt lat="21.30984" lon="105.79725"></trkpt>
+<trkpt lat="21.30897" lon="105.79771"></trkpt>
+<trkpt lat="21.30702" lon="105.79833"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Silverstone Trail</name>
+<trkseg>
+<trkpt lat="21.31693" lon="105.79183"></trkpt>
+<trkpt lat="21.31645" lon="105.79208"></trkpt>
+<trkpt lat="21.31602" lon="105.79195"></trkpt>
+<trkpt lat="21.31529" lon="105.79218"></trkpt>
+<trkpt lat="21.31507" lon="105.79229"></trkpt>
+<trkpt lat="21.31467" lon="105.79224"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1105438965</name>
+<trkseg>
+<trkpt lat="21.31087" lon="105.79957"></trkpt>
+<trkpt lat="21.31027" lon="105.79958"></trkpt>
+<trkpt lat="21.30961" lon="105.79942"></trkpt>
+<trkpt lat="21.30937" lon="105.79945"></trkpt>
+<trkpt lat="21.30912" lon="105.79963"></trkpt>
+<trkpt lat="21.30878" lon="105.79977"></trkpt>
+<trkpt lat="21.30849" lon="105.79995"></trkpt>
+<trkpt lat="21.30810" lon="105.79994"></trkpt>
+<trkpt lat="21.30791" lon="105.79986"></trkpt>
+<trkpt lat="21.30771" lon="105.80010"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Stream Trail</name>
+<trkseg>
+<trkpt lat="21.31601" lon="105.79211"></trkpt>
+<trkpt lat="21.31592" lon="105.79221"></trkpt>
+<trkpt lat="21.31561" lon="105.79232"></trkpt>
+<trkpt lat="21.31555" lon="105.79239"></trkpt>
+<trkpt lat="21.31523" lon="105.79307"></trkpt>
+<trkpt lat="21.31447" lon="105.79501"></trkpt>
+<trkpt lat="21.31417" lon="105.79549"></trkpt>
+<trkpt lat="21.31398" lon="105.79569"></trkpt>
+<trkpt lat="21.31358" lon="105.79598"></trkpt>
+<trkpt lat="21.31291" lon="105.79627"></trkpt>
+<trkpt lat="21.31269" lon="105.79674"></trkpt>
+<trkpt lat="21.31253" lon="105.79748"></trkpt>
+<trkpt lat="21.31239" lon="105.79779"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Speed Trail</name>
+<trkseg>
+<trkpt lat="21.31499" lon="105.79055"></trkpt>
+<trkpt lat="21.31522" lon="105.79066"></trkpt>
+<trkpt lat="21.31557" lon="105.79068"></trkpt>
+<trkpt lat="21.31580" lon="105.79079"></trkpt>
+<trkpt lat="21.31596" lon="105.79089"></trkpt>
+<trkpt lat="21.31610" lon="105.79118"></trkpt>
+<trkpt lat="21.31616" lon="105.79165"></trkpt>
+<trkpt lat="21.31612" lon="105.79190"></trkpt>
+<trkpt lat="21.31601" lon="105.79211"></trkpt>
+<trkpt lat="21.31613" lon="105.79229"></trkpt>
+<trkpt lat="21.31616" lon="105.79270"></trkpt>
+<trkpt lat="21.31611" lon="105.79301"></trkpt>
+<trkpt lat="21.31600" lon="105.79318"></trkpt>
+<trkpt lat="21.31600" lon="105.79327"></trkpt>
+<trkpt lat="21.31606" lon="105.79344"></trkpt>
+<trkpt lat="21.31621" lon="105.79359"></trkpt>
+<trkpt lat="21.31627" lon="105.79386"></trkpt>
+<trkpt lat="21.31652" lon="105.79423"></trkpt>
+<trkpt lat="21.31655" lon="105.79439"></trkpt>
+<trkpt lat="21.31646" lon="105.79462"></trkpt>
+<trkpt lat="21.31645" lon="105.79483"></trkpt>
+<trkpt lat="21.31684" lon="105.79561"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1254586989</name>
+<trkseg>
+<trkpt lat="21.30876" lon="105.80187"></trkpt>
+<trkpt lat="21.30856" lon="105.80153"></trkpt>
+<trkpt lat="21.30801" lon="105.80100"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1254814463</name>
+<trkseg>
+<trkpt lat="21.30653" lon="105.80009"></trkpt>
+<trkpt lat="21.30532" lon="105.80127"></trkpt>
+<trkpt lat="21.30526" lon="105.80134"></trkpt>
+<trkpt lat="21.30524" lon="105.80153"></trkpt>
+<trkpt lat="21.30482" lon="105.80205"></trkpt>
+<trkpt lat="21.30470" lon="105.80235"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.31881" lon="105.79694"></trkpt>
+<trkpt lat="21.31884" lon="105.79713"></trkpt>
+<trkpt lat="21.31897" lon="105.79740"></trkpt>
+<trkpt lat="21.31909" lon="105.79750"></trkpt>
+<trkpt lat="21.31913" lon="105.79771"></trkpt>
+<trkpt lat="21.31907" lon="105.79794"></trkpt>
+<trkpt lat="21.31899" lon="105.79803"></trkpt>
+<trkpt lat="21.31901" lon="105.79816"></trkpt>
+<trkpt lat="21.31880" lon="105.79835"></trkpt>
+<trkpt lat="21.31887" lon="105.79857"></trkpt>
+<trkpt lat="21.31882" lon="105.79880"></trkpt>
+<trkpt lat="21.31871" lon="105.79898"></trkpt>
+<trkpt lat="21.31841" lon="105.79912"></trkpt>
+<trkpt lat="21.31813" lon="105.79912"></trkpt>
+<trkpt lat="21.31797" lon="105.79923"></trkpt>
+<trkpt lat="21.31784" lon="105.79939"></trkpt>
+<trkpt lat="21.31703" lon="105.79983"></trkpt>
+<trkpt lat="21.31615" lon="105.80014"></trkpt>
+<trkpt lat="21.31593" lon="105.80030"></trkpt>
+<trkpt lat="21.31576" lon="105.80052"></trkpt>
+<trkpt lat="21.31555" lon="105.80066"></trkpt>
+<trkpt lat="21.31521" lon="105.80072"></trkpt>
+<trkpt lat="21.31485" lon="105.80092"></trkpt>
+<trkpt lat="21.31433" lon="105.80108"></trkpt>
+<trkpt lat="21.31410" lon="105.80124"></trkpt>
+<trkpt lat="21.31393" lon="105.80152"></trkpt>
+<trkpt lat="21.31359" lon="105.80158"></trkpt>
+<trkpt lat="21.31323" lon="105.80197"></trkpt>
+<trkpt lat="21.31304" lon="105.80211"></trkpt>
+<trkpt lat="21.31281" lon="105.80239"></trkpt>
+<trkpt lat="21.31258" lon="105.80303"></trkpt>
+<trkpt lat="21.31222" lon="105.80369"></trkpt>
+<trkpt lat="21.31211" lon="105.80403"></trkpt>
+<trkpt lat="21.31181" lon="105.80429"></trkpt>
+<trkpt lat="21.31162" lon="105.80438"></trkpt>
+<trkpt lat="21.31144" lon="105.80457"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.31612" lon="105.79016"></trkpt>
+<trkpt lat="21.31584" lon="105.78982"></trkpt>
+<trkpt lat="21.31527" lon="105.78987"></trkpt>
+</trkseg>
+</trk>
+<trk><name>MegaWatt Trail</name>
+<trkseg>
+<trkpt lat="21.30719" lon="105.79494"></trkpt>
+<trkpt lat="21.30738" lon="105.79469"></trkpt>
+<trkpt lat="21.30742" lon="105.79447"></trkpt>
+<trkpt lat="21.30771" lon="105.79399"></trkpt>
+<trkpt lat="21.30784" lon="105.79338"></trkpt>
+<trkpt lat="21.30775" lon="105.79293"></trkpt>
+<trkpt lat="21.30780" lon="105.79255"></trkpt>
+<trkpt lat="21.30776" lon="105.79224"></trkpt>
+<trkpt lat="21.30763" lon="105.79212"></trkpt>
+<trkpt lat="21.30717" lon="105.79142"></trkpt>
+<trkpt lat="21.30716" lon="105.79116"></trkpt>
+<trkpt lat="21.30705" lon="105.79072"></trkpt>
+<trkpt lat="21.30709" lon="105.79060"></trkpt>
+<trkpt lat="21.30729" lon="105.79054"></trkpt>
+<trkpt lat="21.30740" lon="105.79041"></trkpt>
+<trkpt lat="21.30754" lon="105.79038"></trkpt>
+<trkpt lat="21.30770" lon="105.79026"></trkpt>
+<trkpt lat="21.30782" lon="105.79033"></trkpt>
+<trkpt lat="21.30791" lon="105.79031"></trkpt>
+<trkpt lat="21.30811" lon="105.79000"></trkpt>
+<trkpt lat="21.30809" lon="105.78979"></trkpt>
+<trkpt lat="21.30816" lon="105.78957"></trkpt>
+<trkpt lat="21.30817" lon="105.78935"></trkpt>
+<trkpt lat="21.30827" lon="105.78909"></trkpt>
+<trkpt lat="21.30826" lon="105.78838"></trkpt>
+</trkseg>
+</trk>
+<trk><name>White Rock Trail</name>
+<trkseg>
+<trkpt lat="21.30916" lon="105.79457"></trkpt>
+<trkpt lat="21.30925" lon="105.79395"></trkpt>
+<trkpt lat="21.30943" lon="105.79345"></trkpt>
+<trkpt lat="21.30952" lon="105.79270"></trkpt>
+<trkpt lat="21.30967" lon="105.79215"></trkpt>
+<trkpt lat="21.30992" lon="105.79173"></trkpt>
+<trkpt lat="21.30991" lon="105.79161"></trkpt>
+<trkpt lat="21.30997" lon="105.79142"></trkpt>
+<trkpt lat="21.30994" lon="105.79117"></trkpt>
+<trkpt lat="21.31004" lon="105.79097"></trkpt>
+<trkpt lat="21.31017" lon="105.78998"></trkpt>
+<trkpt lat="21.31013" lon="105.78945"></trkpt>
+<trkpt lat="21.31023" lon="105.78904"></trkpt>
+<trkpt lat="21.31038" lon="105.78883"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Stream Trail</name>
+<trkseg>
+<trkpt lat="21.31033" lon="105.79964"></trkpt>
+<trkpt lat="21.31027" lon="105.79963"></trkpt>
+<trkpt lat="21.31027" lon="105.79958"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1365210708</name>
+<trkseg>
+<trkpt lat="21.31088" lon="105.79962"></trkpt>
+<trkpt lat="21.31087" lon="105.79957"></trkpt>
+<trkpt lat="21.31099" lon="105.79943"></trkpt>
+<trkpt lat="21.31097" lon="105.79915"></trkpt>
+<trkpt lat="21.31106" lon="105.79888"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Stream Trail</name>
+<trkseg>
+<trkpt lat="21.31088" lon="105.79962"></trkpt>
+<trkpt lat="21.31117" lon="105.79951"></trkpt>
+<trkpt lat="21.31134" lon="105.79936"></trkpt>
+<trkpt lat="21.31160" lon="105.79927"></trkpt>
+<trkpt lat="21.31170" lon="105.79919"></trkpt>
+<trkpt lat="21.31186" lon="105.79924"></trkpt>
+<trkpt lat="21.31214" lon="105.79908"></trkpt>
+<trkpt lat="21.31233" lon="105.79883"></trkpt>
+<trkpt lat="21.31235" lon="105.79869"></trkpt>
+<trkpt lat="21.31231" lon="105.79854"></trkpt>
+<trkpt lat="21.31211" lon="105.79828"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Stream Trail</name>
+<trkseg>
+<trkpt lat="21.31033" lon="105.79964"></trkpt>
+<trkpt lat="21.31071" lon="105.79970"></trkpt>
+<trkpt lat="21.31088" lon="105.79962"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1113615673</name>
+<trkseg>
+<trkpt lat="21.31767" lon="105.78051"></trkpt>
+<trkpt lat="21.31777" lon="105.78035"></trkpt>
+<trkpt lat="21.31795" lon="105.78020"></trkpt>
+<trkpt lat="21.31770" lon="105.77998"></trkpt>
+<trkpt lat="21.31780" lon="105.77965"></trkpt>
+<trkpt lat="21.31795" lon="105.77951"></trkpt>
+<trkpt lat="21.31825" lon="105.77963"></trkpt>
+<trkpt lat="21.31910" lon="105.78035"></trkpt>
+<trkpt lat="21.31912" lon="105.78042"></trkpt>
+<trkpt lat="21.31915" lon="105.78056"></trkpt>
+<trkpt lat="21.31909" lon="105.78083"></trkpt>
+<trkpt lat="21.31887" lon="105.78090"></trkpt>
+<trkpt lat="21.31862" lon="105.78114"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1113615674</name>
+<trkseg>
+<trkpt lat="21.31780" lon="105.77965"></trkpt>
+<trkpt lat="21.31741" lon="105.77989"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1113615675</name>
+<trkseg>
+<trkpt lat="21.31795" lon="105.77951"></trkpt>
+<trkpt lat="21.31801" lon="105.77922"></trkpt>
+<trkpt lat="21.31809" lon="105.77912"></trkpt>
+<trkpt lat="21.31819" lon="105.77908"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1113615676</name>
+<trkseg>
+<trkpt lat="21.31901" lon="105.78027"></trkpt>
+<trkpt lat="21.31901" lon="105.77977"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1113615677</name>
+<trkseg>
+<trkpt lat="21.31901" lon="105.78027"></trkpt>
+<trkpt lat="21.31917" lon="105.78022"></trkpt>
+<trkpt lat="21.31944" lon="105.78023"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1113615678</name>
+<trkseg>
+<trkpt lat="21.31901" lon="105.78027"></trkpt>
+<trkpt lat="21.31913" lon="105.78031"></trkpt>
+<trkpt lat="21.31935" lon="105.78048"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1113615679</name>
+<trkseg>
+<trkpt lat="21.31862" lon="105.78136"></trkpt>
+<trkpt lat="21.31874" lon="105.78149"></trkpt>
+<trkpt lat="21.31895" lon="105.78149"></trkpt>
+<trkpt lat="21.31911" lon="105.78158"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1226881384</name>
+<trkseg>
+<trkpt lat="21.31618" lon="105.77576"></trkpt>
+<trkpt lat="21.31619" lon="105.77621"></trkpt>
+<trkpt lat="21.31598" lon="105.77646"></trkpt>
+<trkpt lat="21.31600" lon="105.77657"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1226881385</name>
+<trkseg>
+<trkpt lat="21.31795" lon="105.77636"></trkpt>
+<trkpt lat="21.31793" lon="105.77671"></trkpt>
+<trkpt lat="21.31797" lon="105.77702"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1230509297</name>
+<trkseg>
+<trkpt lat="21.31649" lon="105.78103"></trkpt>
+<trkpt lat="21.31671" lon="105.78094"></trkpt>
+<trkpt lat="21.31689" lon="105.78076"></trkpt>
+<trkpt lat="21.31733" lon="105.78051"></trkpt>
+<trkpt lat="21.31759" lon="105.78049"></trkpt>
+<trkpt lat="21.31824" lon="105.78061"></trkpt>
+<trkpt lat="21.31843" lon="105.78055"></trkpt>
+<trkpt lat="21.31875" lon="105.78030"></trkpt>
+<trkpt lat="21.31901" lon="105.78027"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 954120548</name>
+<trkseg>
+<trkpt lat="21.31984" lon="105.78393"></trkpt>
+<trkpt lat="21.31952" lon="105.78465"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1103718461</name>
+<trkseg>
+<trkpt lat="21.32003" lon="105.78601"></trkpt>
+<trkpt lat="21.32030" lon="105.78642"></trkpt>
+<trkpt lat="21.32053" lon="105.78658"></trkpt>
+<trkpt lat="21.32079" lon="105.78671"></trkpt>
+<trkpt lat="21.32104" lon="105.78673"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1113615680</name>
+<trkseg>
+<trkpt lat="21.31806" lon="105.78212"></trkpt>
+<trkpt lat="21.31814" lon="105.78233"></trkpt>
+<trkpt lat="21.31798" lon="105.78289"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1230509298</name>
+<trkseg>
+<trkpt lat="21.31912" lon="105.78327"></trkpt>
+<trkpt lat="21.31927" lon="105.78343"></trkpt>
+<trkpt lat="21.31930" lon="105.78361"></trkpt>
+<trkpt lat="21.31929" lon="105.78370"></trkpt>
+<trkpt lat="21.31902" lon="105.78413"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1254816956</name>
+<trkseg>
+<trkpt lat="21.31989" lon="105.78283"></trkpt>
+<trkpt lat="21.31964" lon="105.78288"></trkpt>
+<trkpt lat="21.31944" lon="105.78303"></trkpt>
+<trkpt lat="21.31924" lon="105.78311"></trkpt>
+<trkpt lat="21.31880" lon="105.78364"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1349555495</name>
+<trkseg>
+<trkpt lat="21.32060" lon="105.78661"></trkpt>
+<trkpt lat="21.32048" lon="105.78725"></trkpt>
+<trkpt lat="21.32050" lon="105.78747"></trkpt>
+<trkpt lat="21.32046" lon="105.78765"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Fire Trail</name>
+<trkseg>
+<trkpt lat="21.31858" lon="105.78739"></trkpt>
+<trkpt lat="21.31875" lon="105.78751"></trkpt>
+<trkpt lat="21.31930" lon="105.78748"></trkpt>
+<trkpt lat="21.31939" lon="105.78753"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1569959789</name>
+<trkseg>
+<trkpt lat="21.32003" lon="105.78601"></trkpt>
+<trkpt lat="21.32001" lon="105.78621"></trkpt>
+<trkpt lat="21.32004" lon="105.78633"></trkpt>
+<trkpt lat="21.32000" lon="105.78649"></trkpt>
+<trkpt lat="21.31973" lon="105.78674"></trkpt>
+<trkpt lat="21.31956" lon="105.78721"></trkpt>
+<trkpt lat="21.31939" lon="105.78753"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Dong Do Fire Trail</name>
+<trkseg>
+<trkpt lat="21.32385" lon="105.77971"></trkpt>
+<trkpt lat="21.32464" lon="105.78007"></trkpt>
+<trkpt lat="21.32499" lon="105.78031"></trkpt>
+<trkpt lat="21.32513" lon="105.78021"></trkpt>
+<trkpt lat="21.32533" lon="105.77961"></trkpt>
+<trkpt lat="21.32545" lon="105.77941"></trkpt>
+<trkpt lat="21.32553" lon="105.77936"></trkpt>
+<trkpt lat="21.32600" lon="105.77919"></trkpt>
+<trkpt lat="21.32623" lon="105.77917"></trkpt>
+<trkpt lat="21.32656" lon="105.77926"></trkpt>
+<trkpt lat="21.32681" lon="105.77928"></trkpt>
+<trkpt lat="21.32692" lon="105.77935"></trkpt>
+<trkpt lat="21.32746" lon="105.78014"></trkpt>
+<trkpt lat="21.32755" lon="105.78046"></trkpt>
+<trkpt lat="21.32817" lon="105.78145"></trkpt>
+<trkpt lat="21.32846" lon="105.78170"></trkpt>
+<trkpt lat="21.32881" lon="105.78255"></trkpt>
+<trkpt lat="21.32884" lon="105.78280"></trkpt>
+<trkpt lat="21.32923" lon="105.78288"></trkpt>
+<trkpt lat="21.32945" lon="105.78301"></trkpt>
+<trkpt lat="21.32961" lon="105.78388"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 897798175</name>
+<trkseg>
+<trkpt lat="21.32385" lon="105.77971"></trkpt>
+<trkpt lat="21.32451" lon="105.78021"></trkpt>
+<trkpt lat="21.32493" lon="105.78083"></trkpt>
+<trkpt lat="21.32510" lon="105.78135"></trkpt>
+<trkpt lat="21.32500" lon="105.78152"></trkpt>
+<trkpt lat="21.32481" lon="105.78215"></trkpt>
+<trkpt lat="21.32491" lon="105.78289"></trkpt>
+<trkpt lat="21.32480" lon="105.78340"></trkpt>
+<trkpt lat="21.32442" lon="105.78335"></trkpt>
+<trkpt lat="21.32399" lon="105.78323"></trkpt>
+<trkpt lat="21.32361" lon="105.78306"></trkpt>
+<trkpt lat="21.32335" lon="105.78304"></trkpt>
+<trkpt lat="21.32320" lon="105.78315"></trkpt>
+<trkpt lat="21.32322" lon="105.78328"></trkpt>
+<trkpt lat="21.32347" lon="105.78382"></trkpt>
+<trkpt lat="21.32372" lon="105.78501"></trkpt>
+<trkpt lat="21.32378" lon="105.78516"></trkpt>
+<trkpt lat="21.32424" lon="105.78558"></trkpt>
+<trkpt lat="21.32448" lon="105.78557"></trkpt>
+<trkpt lat="21.32475" lon="105.78537"></trkpt>
+<trkpt lat="21.32512" lon="105.78529"></trkpt>
+<trkpt lat="21.32543" lon="105.78536"></trkpt>
+<trkpt lat="21.32593" lon="105.78533"></trkpt>
+<trkpt lat="21.32582" lon="105.78492"></trkpt>
+<trkpt lat="21.32544" lon="105.78416"></trkpt>
+<trkpt lat="21.32500" lon="105.78377"></trkpt>
+<trkpt lat="21.32480" lon="105.78340"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 954155354</name>
+<trkseg>
+<trkpt lat="21.32160" lon="105.78311"></trkpt>
+<trkpt lat="21.32187" lon="105.78269"></trkpt>
+<trkpt lat="21.32202" lon="105.78253"></trkpt>
+<trkpt lat="21.32270" lon="105.78233"></trkpt>
+<trkpt lat="21.32272" lon="105.78186"></trkpt>
+<trkpt lat="21.32245" lon="105.78133"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Dong Do Fire Trail</name>
+<trkseg>
+<trkpt lat="21.32143" lon="105.77938"></trkpt>
+<trkpt lat="21.32178" lon="105.77887"></trkpt>
+<trkpt lat="21.32201" lon="105.77869"></trkpt>
+<trkpt lat="21.32232" lon="105.77858"></trkpt>
+<trkpt lat="21.32264" lon="105.77865"></trkpt>
+<trkpt lat="21.32324" lon="105.77911"></trkpt>
+<trkpt lat="21.32345" lon="105.77949"></trkpt>
+<trkpt lat="21.32357" lon="105.77960"></trkpt>
+<trkpt lat="21.32385" lon="105.77971"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1103718462</name>
+<trkseg>
+<trkpt lat="21.32020" lon="105.78627"></trkpt>
+<trkpt lat="21.32025" lon="105.78644"></trkpt>
+<trkpt lat="21.32022" lon="105.78688"></trkpt>
+<trkpt lat="21.32028" lon="105.78728"></trkpt>
+<trkpt lat="21.32014" lon="105.78760"></trkpt>
+<trkpt lat="21.32008" lon="105.78814"></trkpt>
+<trkpt lat="21.31975" lon="105.78873"></trkpt>
+<trkpt lat="21.31979" lon="105.78890"></trkpt>
+<trkpt lat="21.31996" lon="105.78898"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1103720792</name>
+<trkseg>
+<trkpt lat="21.31779" lon="105.78226"></trkpt>
+<trkpt lat="21.31798" lon="105.78224"></trkpt>
+<trkpt lat="21.31814" lon="105.78203"></trkpt>
+<trkpt lat="21.31835" lon="105.78156"></trkpt>
+<trkpt lat="21.31862" lon="105.78136"></trkpt>
+<trkpt lat="21.31862" lon="105.78114"></trkpt>
+<trkpt lat="21.31952" lon="105.78098"></trkpt>
+<trkpt lat="21.31999" lon="105.78099"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Fire Trail</name>
+<trkseg>
+<trkpt lat="21.31939" lon="105.78753"></trkpt>
+<trkpt lat="21.31939" lon="105.78767"></trkpt>
+<trkpt lat="21.31934" lon="105.78777"></trkpt>
+<trkpt lat="21.31914" lon="105.78793"></trkpt>
+<trkpt lat="21.31914" lon="105.78821"></trkpt>
+<trkpt lat="21.31909" lon="105.78836"></trkpt>
+<trkpt lat="21.31876" lon="105.78873"></trkpt>
+<trkpt lat="21.31869" lon="105.78886"></trkpt>
+<trkpt lat="21.31868" lon="105.78897"></trkpt>
+<trkpt lat="21.31877" lon="105.78910"></trkpt>
+<trkpt lat="21.31893" lon="105.78961"></trkpt>
+<trkpt lat="21.31929" lon="105.79024"></trkpt>
+<trkpt lat="21.32004" lon="105.79036"></trkpt>
+<trkpt lat="21.32099" lon="105.79077"></trkpt>
+<trkpt lat="21.32113" lon="105.79113"></trkpt>
+<trkpt lat="21.32110" lon="105.79137"></trkpt>
+<trkpt lat="21.32151" lon="105.79252"></trkpt>
+<trkpt lat="21.32163" lon="105.79322"></trkpt>
+<trkpt lat="21.32160" lon="105.79349"></trkpt>
+<trkpt lat="21.32151" lon="105.79367"></trkpt>
+<trkpt lat="21.32144" lon="105.79406"></trkpt>
+<trkpt lat="21.32166" lon="105.79412"></trkpt>
+<trkpt lat="21.32178" lon="105.79424"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Windy Hill Trail</name>
+<trkseg>
+<trkpt lat="21.32432" lon="105.79044"></trkpt>
+<trkpt lat="21.32450" lon="105.79041"></trkpt>
+<trkpt lat="21.32474" lon="105.79023"></trkpt>
+<trkpt lat="21.32480" lon="105.79002"></trkpt>
+<trkpt lat="21.32499" lon="105.78973"></trkpt>
+<trkpt lat="21.32517" lon="105.78921"></trkpt>
+<trkpt lat="21.32515" lon="105.78907"></trkpt>
+<trkpt lat="21.32519" lon="105.78893"></trkpt>
+<trkpt lat="21.32540" lon="105.78858"></trkpt>
+<trkpt lat="21.32543" lon="105.78830"></trkpt>
+<trkpt lat="21.32547" lon="105.78823"></trkpt>
+<trkpt lat="21.32545" lon="105.78798"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1125530513</name>
+<trkseg>
+<trkpt lat="21.32481" lon="105.78215"></trkpt>
+<trkpt lat="21.32419" lon="105.78216"></trkpt>
+<trkpt lat="21.32409" lon="105.78213"></trkpt>
+<trkpt lat="21.32401" lon="105.78200"></trkpt>
+<trkpt lat="21.32405" lon="105.78173"></trkpt>
+<trkpt lat="21.32441" lon="105.78136"></trkpt>
+<trkpt lat="21.32449" lon="105.78133"></trkpt>
+<trkpt lat="21.32486" lon="105.78138"></trkpt>
+<trkpt lat="21.32500" lon="105.78152"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1125530514</name>
+<trkseg>
+<trkpt lat="21.32437" lon="105.78141"></trkpt>
+<trkpt lat="21.32443" lon="105.78155"></trkpt>
+<trkpt lat="21.32446" lon="105.78176"></trkpt>
+<trkpt lat="21.32409" lon="105.78168"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1125530515</name>
+<trkseg>
+<trkpt lat="21.32405" lon="105.78173"></trkpt>
+<trkpt lat="21.32407" lon="105.78148"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1147268090</name>
+<trkseg>
+<trkpt lat="21.32004" lon="105.78128"></trkpt>
+<trkpt lat="21.32012" lon="105.78126"></trkpt>
+<trkpt lat="21.32024" lon="105.78109"></trkpt>
+<trkpt lat="21.32037" lon="105.78104"></trkpt>
+<trkpt lat="21.32113" lon="105.78113"></trkpt>
+<trkpt lat="21.32130" lon="105.78120"></trkpt>
+<trkpt lat="21.32143" lon="105.78137"></trkpt>
+<trkpt lat="21.32144" lon="105.78151"></trkpt>
+<trkpt lat="21.32140" lon="105.78166"></trkpt>
+<trkpt lat="21.32128" lon="105.78182"></trkpt>
+<trkpt lat="21.32087" lon="105.78199"></trkpt>
+<trkpt lat="21.32079" lon="105.78207"></trkpt>
+<trkpt lat="21.32076" lon="105.78248"></trkpt>
+<trkpt lat="21.32073" lon="105.78261"></trkpt>
+<trkpt lat="21.32065" lon="105.78272"></trkpt>
+<trkpt lat="21.32034" lon="105.78295"></trkpt>
+<trkpt lat="21.31988" lon="105.78294"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1202235524</name>
+<trkseg>
+<trkpt lat="21.31976" lon="105.78870"></trkpt>
+<trkpt lat="21.31993" lon="105.78880"></trkpt>
+<trkpt lat="21.32043" lon="105.78877"></trkpt>
+<trkpt lat="21.32060" lon="105.78890"></trkpt>
+<trkpt lat="21.32076" lon="105.78888"></trkpt>
+<trkpt lat="21.32121" lon="105.78844"></trkpt>
+<trkpt lat="21.32131" lon="105.78804"></trkpt>
+<trkpt lat="21.32159" lon="105.78763"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1421746934</name>
+<trkseg>
+<trkpt lat="21.32150" lon="105.78650"></trkpt>
+<trkpt lat="21.32164" lon="105.78646"></trkpt>
+<trkpt lat="21.32198" lon="105.78647"></trkpt>
+<trkpt lat="21.32230" lon="105.78657"></trkpt>
+<trkpt lat="21.32245" lon="105.78656"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1421746935</name>
+<trkseg>
+<trkpt lat="21.32432" lon="105.78798"></trkpt>
+<trkpt lat="21.32432" lon="105.78845"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Thai's Trail</name>
+<trkseg>
+<trkpt lat="21.32115" lon="105.79104"></trkpt>
+<trkpt lat="21.32132" lon="105.79114"></trkpt>
+<trkpt lat="21.32143" lon="105.79101"></trkpt>
+<trkpt lat="21.32195" lon="105.79063"></trkpt>
+<trkpt lat="21.32208" lon="105.79050"></trkpt>
+<trkpt lat="21.32219" lon="105.79018"></trkpt>
+<trkpt lat="21.32262" lon="105.78970"></trkpt>
+<trkpt lat="21.32284" lon="105.78955"></trkpt>
+<trkpt lat="21.32317" lon="105.78891"></trkpt>
+<trkpt lat="21.32316" lon="105.78867"></trkpt>
+<trkpt lat="21.32309" lon="105.78858"></trkpt>
+<trkpt lat="21.32301" lon="105.78825"></trkpt>
+<trkpt lat="21.32318" lon="105.78790"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1481785203</name>
+<trkseg>
+<trkpt lat="21.32337" lon="105.79130"></trkpt>
+<trkpt lat="21.32402" lon="105.79083"></trkpt>
+<trkpt lat="21.32435" lon="105.79040"></trkpt>
+<trkpt lat="21.32454" lon="105.79001"></trkpt>
+<trkpt lat="21.32482" lon="105.78898"></trkpt>
+<trkpt lat="21.32510" lon="105.78847"></trkpt>
+<trkpt lat="21.32523" lon="105.78809"></trkpt>
+<trkpt lat="21.32542" lon="105.78796"></trkpt>
+<trkpt lat="21.32545" lon="105.78798"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 954119873</name>
+<trkseg>
+<trkpt lat="21.32245" lon="105.78656"></trkpt>
+<trkpt lat="21.32285" lon="105.78617"></trkpt>
+<trkpt lat="21.32318" lon="105.78595"></trkpt>
+<trkpt lat="21.32347" lon="105.78553"></trkpt>
+<trkpt lat="21.32364" lon="105.78540"></trkpt>
+<trkpt lat="21.32385" lon="105.78545"></trkpt>
+<trkpt lat="21.32408" lon="105.78576"></trkpt>
+<trkpt lat="21.32438" lon="105.78581"></trkpt>
+<trkpt lat="21.32449" lon="105.78579"></trkpt>
+<trkpt lat="21.32491" lon="105.78545"></trkpt>
+<trkpt lat="21.32508" lon="105.78545"></trkpt>
+<trkpt lat="21.32515" lon="105.78560"></trkpt>
+<trkpt lat="21.32525" lon="105.78621"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1109965904</name>
+<trkseg>
+<trkpt lat="21.32525" lon="105.78621"></trkpt>
+<trkpt lat="21.32495" lon="105.78631"></trkpt>
+<trkpt lat="21.32426" lon="105.78673"></trkpt>
+<trkpt lat="21.32403" lon="105.78681"></trkpt>
+<trkpt lat="21.32339" lon="105.78622"></trkpt>
+<trkpt lat="21.32328" lon="105.78618"></trkpt>
+<trkpt lat="21.32317" lon="105.78630"></trkpt>
+<trkpt lat="21.32306" lon="105.78664"></trkpt>
+<trkpt lat="21.32282" lon="105.78687"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1125530510</name>
+<trkseg>
+<trkpt lat="21.32399" lon="105.78323"></trkpt>
+<trkpt lat="21.32374" lon="105.78359"></trkpt>
+<trkpt lat="21.32361" lon="105.78356"></trkpt>
+<trkpt lat="21.32361" lon="105.78339"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1125530511</name>
+<trkseg>
+<trkpt lat="21.32380" lon="105.78315"></trkpt>
+<trkpt lat="21.32447" lon="105.78278"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1125530512</name>
+<trkseg>
+<trkpt lat="21.32378" lon="105.78314"></trkpt>
+<trkpt lat="21.32402" lon="105.78249"></trkpt>
+<trkpt lat="21.32412" lon="105.78232"></trkpt>
+<trkpt lat="21.32419" lon="105.78228"></trkpt>
+<trkpt lat="21.32481" lon="105.78227"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1368991590</name>
+<trkseg>
+<trkpt lat="21.32282" lon="105.78687"></trkpt>
+<trkpt lat="21.32245" lon="105.78656"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1493009384</name>
+<trkseg>
+<trkpt lat="21.32328" lon="105.78618"></trkpt>
+<trkpt lat="21.32317" lon="105.78608"></trkpt>
+<trkpt lat="21.32280" lon="105.78622"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Thai's Trail</name>
+<trkseg>
+<trkpt lat="21.31813" lon="105.79406"></trkpt>
+<trkpt lat="21.31841" lon="105.79392"></trkpt>
+<trkpt lat="21.31860" lon="105.79372"></trkpt>
+<trkpt lat="21.31886" lon="105.79357"></trkpt>
+<trkpt lat="21.31902" lon="105.79341"></trkpt>
+<trkpt lat="21.31935" lon="105.79284"></trkpt>
+<trkpt lat="21.31961" lon="105.79249"></trkpt>
+<trkpt lat="21.31989" lon="105.79226"></trkpt>
+<trkpt lat="21.32018" lon="105.79189"></trkpt>
+<trkpt lat="21.32050" lon="105.79169"></trkpt>
+<trkpt lat="21.32087" lon="105.79130"></trkpt>
+<trkpt lat="21.32098" lon="105.79127"></trkpt>
+<trkpt lat="21.32111" lon="105.79107"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1103718464</name>
+<trkseg>
+<trkpt lat="21.31979" lon="105.78890"></trkpt>
+<trkpt lat="21.31963" lon="105.78886"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1113615670</name>
+<trkseg>
+<trkpt lat="21.31645" lon="105.79208"></trkpt>
+<trkpt lat="21.31633" lon="105.79219"></trkpt>
+<trkpt lat="21.31617" lon="105.79290"></trkpt>
+<trkpt lat="21.31611" lon="105.79301"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Fire Trail</name>
+<trkseg>
+<trkpt lat="21.32097" lon="105.79075"></trkpt>
+<trkpt lat="21.32104" lon="105.79069"></trkpt>
+<trkpt lat="21.32122" lon="105.79036"></trkpt>
+<trkpt lat="21.32133" lon="105.79028"></trkpt>
+<trkpt lat="21.32190" lon="105.79023"></trkpt>
+<trkpt lat="21.32197" lon="105.79030"></trkpt>
+<trkpt lat="21.32196" lon="105.79040"></trkpt>
+<trkpt lat="21.32176" lon="105.79064"></trkpt>
+<trkpt lat="21.32115" lon="105.79104"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1489133415</name>
+<trkseg>
+<trkpt lat="21.31837" lon="105.79394"></trkpt>
+<trkpt lat="21.31841" lon="105.79403"></trkpt>
+<trkpt lat="21.31856" lon="105.79410"></trkpt>
+<trkpt lat="21.31880" lon="105.79436"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Fire Trail</name>
+<trkseg>
+<trkpt lat="21.32111" lon="105.79107"></trkpt>
+<trkpt lat="21.32115" lon="105.79104"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1569959788</name>
+<trkseg>
+<trkpt lat="21.31841" lon="105.79403"></trkpt>
+<trkpt lat="21.31833" lon="105.79420"></trkpt>
+<trkpt lat="21.31816" lon="105.79422"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1051855653</name>
+<trkseg>
+<trkpt lat="21.32024" lon="105.79747"></trkpt>
+<trkpt lat="21.32032" lon="105.79772"></trkpt>
+<trkpt lat="21.32046" lon="105.79783"></trkpt>
+<trkpt lat="21.32051" lon="105.79793"></trkpt>
+<trkpt lat="21.32053" lon="105.79832"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Trail</name>
+<trkseg>
+<trkpt lat="21.32145" lon="105.79804"></trkpt>
+<trkpt lat="21.32070" lon="105.79777"></trkpt>
+<trkpt lat="21.31964" lon="105.79705"></trkpt>
+<trkpt lat="21.31881" lon="105.79694"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1174505624</name>
+<trkseg>
+<trkpt lat="21.31881" lon="105.79694"></trkpt>
+<trkpt lat="21.31855" lon="105.79687"></trkpt>
+<trkpt lat="21.31799" lon="105.79690"></trkpt>
+<trkpt lat="21.31788" lon="105.79678"></trkpt>
+<trkpt lat="21.31766" lon="105.79664"></trkpt>
+<trkpt lat="21.31747" lon="105.79630"></trkpt>
+<trkpt lat="21.31729" lon="105.79544"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Trail</name>
+<trkseg>
+<trkpt lat="21.31873" lon="105.79895"></trkpt>
+<trkpt lat="21.31909" lon="105.79897"></trkpt>
+<trkpt lat="21.31923" lon="105.79872"></trkpt>
+<trkpt lat="21.31936" lon="105.79861"></trkpt>
+<trkpt lat="21.31944" lon="105.79861"></trkpt>
+<trkpt lat="21.31957" lon="105.79873"></trkpt>
+<trkpt lat="21.31987" lon="105.79880"></trkpt>
+<trkpt lat="21.31998" lon="105.79871"></trkpt>
+<trkpt lat="21.32020" lon="105.79869"></trkpt>
+<trkpt lat="21.32053" lon="105.79832"></trkpt>
+<trkpt lat="21.32066" lon="105.79840"></trkpt>
+<trkpt lat="21.32092" lon="105.79840"></trkpt>
+<trkpt lat="21.32136" lon="105.79814"></trkpt>
+<trkpt lat="21.32145" lon="105.79804"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.31826" lon="105.79536"></trkpt>
+<trkpt lat="21.31812" lon="105.79574"></trkpt>
+<trkpt lat="21.31818" lon="105.79614"></trkpt>
+<trkpt lat="21.31848" lon="105.79658"></trkpt>
+<trkpt lat="21.31881" lon="105.79694"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1421746893</name>
+<trkseg>
+<trkpt lat="21.31816" lon="105.79559"></trkpt>
+<trkpt lat="21.31802" lon="105.79577"></trkpt>
+<trkpt lat="21.31792" lon="105.79583"></trkpt>
+<trkpt lat="21.31788" lon="105.79603"></trkpt>
+<trkpt lat="21.31808" lon="105.79663"></trkpt>
+<trkpt lat="21.31822" lon="105.79675"></trkpt>
+<trkpt lat="21.31855" lon="105.79687"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1047779178</name>
+<trkseg>
+<trkpt lat="21.32370" lon="105.79421"></trkpt>
+<trkpt lat="21.32360" lon="105.79455"></trkpt>
+<trkpt lat="21.32324" lon="105.79526"></trkpt>
+<trkpt lat="21.32318" lon="105.79563"></trkpt>
+<trkpt lat="21.32323" lon="105.79625"></trkpt>
+<trkpt lat="21.32353" lon="105.79698"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Hoa Son Trail</name>
+<trkseg>
+<trkpt lat="21.32440" lon="105.79791"></trkpt>
+<trkpt lat="21.32440" lon="105.79833"></trkpt>
+<trkpt lat="21.32423" lon="105.79889"></trkpt>
+<trkpt lat="21.32426" lon="105.79943"></trkpt>
+<trkpt lat="21.32412" lon="105.79971"></trkpt>
+<trkpt lat="21.32404" lon="105.80014"></trkpt>
+<trkpt lat="21.32405" lon="105.80042"></trkpt>
+<trkpt lat="21.32384" lon="105.80091"></trkpt>
+<trkpt lat="21.32379" lon="105.80128"></trkpt>
+<trkpt lat="21.32361" lon="105.80149"></trkpt>
+<trkpt lat="21.32360" lon="105.80164"></trkpt>
+<trkpt lat="21.32350" lon="105.80172"></trkpt>
+<trkpt lat="21.32336" lon="105.80198"></trkpt>
+<trkpt lat="21.32326" lon="105.80236"></trkpt>
+<trkpt lat="21.32309" lon="105.80268"></trkpt>
+<trkpt lat="21.32296" lon="105.80311"></trkpt>
+<trkpt lat="21.32286" lon="105.80332"></trkpt>
+<trkpt lat="21.32266" lon="105.80354"></trkpt>
+<trkpt lat="21.32252" lon="105.80387"></trkpt>
+<trkpt lat="21.32252" lon="105.80415"></trkpt>
+<trkpt lat="21.32255" lon="105.80425"></trkpt>
+<trkpt lat="21.32270" lon="105.80439"></trkpt>
+<trkpt lat="21.32273" lon="105.80462"></trkpt>
+<trkpt lat="21.32257" lon="105.80492"></trkpt>
+<trkpt lat="21.32256" lon="105.80528"></trkpt>
+<trkpt lat="21.32246" lon="105.80578"></trkpt>
+<trkpt lat="21.32242" lon="105.80649"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Minh Tri Trail</name>
+<trkseg>
+<trkpt lat="21.32432" lon="105.78845"></trkpt>
+<trkpt lat="21.32438" lon="105.78857"></trkpt>
+<trkpt lat="21.32421" lon="105.78900"></trkpt>
+<trkpt lat="21.32431" lon="105.78905"></trkpt>
+<trkpt lat="21.32439" lon="105.78919"></trkpt>
+<trkpt lat="21.32434" lon="105.78970"></trkpt>
+<trkpt lat="21.32421" lon="105.79003"></trkpt>
+<trkpt lat="21.32344" lon="105.79113"></trkpt>
+<trkpt lat="21.32332" lon="105.79144"></trkpt>
+<trkpt lat="21.32315" lon="105.79169"></trkpt>
+<trkpt lat="21.32297" lon="105.79218"></trkpt>
+<trkpt lat="21.32306" lon="105.79280"></trkpt>
+<trkpt lat="21.32303" lon="105.79299"></trkpt>
+<trkpt lat="21.32290" lon="105.79313"></trkpt>
+<trkpt lat="21.32260" lon="105.79363"></trkpt>
+<trkpt lat="21.32233" lon="105.79389"></trkpt>
+<trkpt lat="21.32178" lon="105.79424"></trkpt>
+<trkpt lat="21.32123" lon="105.79441"></trkpt>
+<trkpt lat="21.32076" lon="105.79470"></trkpt>
+<trkpt lat="21.32041" lon="105.79500"></trkpt>
+<trkpt lat="21.32019" lon="105.79531"></trkpt>
+<trkpt lat="21.32001" lon="105.79544"></trkpt>
+<trkpt lat="21.31953" lon="105.79597"></trkpt>
+<trkpt lat="21.31916" lon="105.79662"></trkpt>
+<trkpt lat="21.31881" lon="105.79694"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1108945317</name>
+<trkseg>
+<trkpt lat="21.32287" lon="105.79671"></trkpt>
+<trkpt lat="21.32257" lon="105.79673"></trkpt>
+<trkpt lat="21.32220" lon="105.79657"></trkpt>
+<trkpt lat="21.32200" lon="105.79635"></trkpt>
+<trkpt lat="21.32181" lon="105.79602"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1113615684</name>
+<trkseg>
+<trkpt lat="21.32290" lon="105.79313"></trkpt>
+<trkpt lat="21.32255" lon="105.79326"></trkpt>
+<trkpt lat="21.32205" lon="105.79362"></trkpt>
+<trkpt lat="21.32178" lon="105.79402"></trkpt>
+<trkpt lat="21.32164" lon="105.79406"></trkpt>
+<trkpt lat="21.32162" lon="105.79411"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1125534509</name>
+<trkseg>
+<trkpt lat="21.32178" lon="105.79424"></trkpt>
+<trkpt lat="21.32174" lon="105.79486"></trkpt>
+<trkpt lat="21.32179" lon="105.79555"></trkpt>
+<trkpt lat="21.32183" lon="105.79564"></trkpt>
+<trkpt lat="21.32287" lon="105.79671"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Hoa Son Trail</name>
+<trkseg>
+<trkpt lat="21.32888" lon="105.80119"></trkpt>
+<trkpt lat="21.32847" lon="105.80132"></trkpt>
+<trkpt lat="21.32768" lon="105.80206"></trkpt>
+<trkpt lat="21.32747" lon="105.80219"></trkpt>
+<trkpt lat="21.32723" lon="105.80217"></trkpt>
+<trkpt lat="21.32684" lon="105.80246"></trkpt>
+<trkpt lat="21.32631" lon="105.80260"></trkpt>
+<trkpt lat="21.32600" lon="105.80306"></trkpt>
+<trkpt lat="21.32566" lon="105.80338"></trkpt>
+<trkpt lat="21.32554" lon="105.80360"></trkpt>
+<trkpt lat="21.32530" lon="105.80381"></trkpt>
+<trkpt lat="21.32469" lon="105.80424"></trkpt>
+<trkpt lat="21.32367" lon="105.80480"></trkpt>
+<trkpt lat="21.32355" lon="105.80504"></trkpt>
+<trkpt lat="21.32322" lon="105.80544"></trkpt>
+<trkpt lat="21.32319" lon="105.80553"></trkpt>
+<trkpt lat="21.32299" lon="105.80565"></trkpt>
+<trkpt lat="21.32273" lon="105.80602"></trkpt>
+<trkpt lat="21.32247" lon="105.80652"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.31612" lon="105.79016"></trkpt>
+<trkpt lat="21.31652" lon="105.79090"></trkpt>
+<trkpt lat="21.31664" lon="105.79144"></trkpt>
+<trkpt lat="21.31716" lon="105.79213"></trkpt>
+<trkpt lat="21.31722" lon="105.79230"></trkpt>
+<trkpt lat="21.31726" lon="105.79282"></trkpt>
+<trkpt lat="21.31735" lon="105.79326"></trkpt>
+<trkpt lat="21.31746" lon="105.79358"></trkpt>
+<trkpt lat="21.31761" lon="105.79379"></trkpt>
+<trkpt lat="21.31787" lon="105.79387"></trkpt>
+<trkpt lat="21.31813" lon="105.79406"></trkpt>
+<trkpt lat="21.31818" lon="105.79442"></trkpt>
+<trkpt lat="21.31830" lon="105.79475"></trkpt>
+<trkpt lat="21.31826" lon="105.79536"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Trail</name>
+<trkseg>
+<trkpt lat="21.32353" lon="105.79785"></trkpt>
+<trkpt lat="21.32263" lon="105.79790"></trkpt>
+<trkpt lat="21.32190" lon="105.79808"></trkpt>
+<trkpt lat="21.32145" lon="105.79804"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1103718467</name>
+<trkseg>
+<trkpt lat="21.32432" lon="105.78845"></trkpt>
+<trkpt lat="21.32424" lon="105.78865"></trkpt>
+<trkpt lat="21.32399" lon="105.78888"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1103718469</name>
+<trkseg>
+<trkpt lat="21.32432" lon="105.78837"></trkpt>
+<trkpt lat="21.32419" lon="105.78850"></trkpt>
+<trkpt lat="21.32412" lon="105.78865"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1421746931</name>
+<trkseg>
+<trkpt lat="21.32341" lon="105.79240"></trkpt>
+<trkpt lat="21.32330" lon="105.79266"></trkpt>
+<trkpt lat="21.32306" lon="105.79295"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Trail</name>
+<trkseg>
+<trkpt lat="21.32440" lon="105.79791"></trkpt>
+<trkpt lat="21.32459" lon="105.79782"></trkpt>
+<trkpt lat="21.32550" lon="105.79783"></trkpt>
+<trkpt lat="21.32584" lon="105.79771"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1108945318</name>
+<trkseg>
+<trkpt lat="21.32287" lon="105.79671"></trkpt>
+<trkpt lat="21.32302" lon="105.79668"></trkpt>
+<trkpt lat="21.32334" lon="105.79651"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1421746928</name>
+<trkseg>
+<trkpt lat="21.32353" lon="105.79698"></trkpt>
+<trkpt lat="21.32319" lon="105.79680"></trkpt>
+<trkpt lat="21.32287" lon="105.79671"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1421746938</name>
+<trkseg>
+<trkpt lat="21.32353" lon="105.79698"></trkpt>
+<trkpt lat="21.32357" lon="105.79726"></trkpt>
+<trkpt lat="21.32353" lon="105.79785"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Trail</name>
+<trkseg>
+<trkpt lat="21.32353" lon="105.79785"></trkpt>
+<trkpt lat="21.32427" lon="105.79794"></trkpt>
+<trkpt lat="21.32440" lon="105.79791"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Fire Trail</name>
+<trkseg>
+<trkpt lat="21.32584" lon="105.79771"></trkpt>
+<trkpt lat="21.32570" lon="105.79768"></trkpt>
+<trkpt lat="21.32534" lon="105.79736"></trkpt>
+<trkpt lat="21.32511" lon="105.79721"></trkpt>
+<trkpt lat="21.32448" lon="105.79708"></trkpt>
+<trkpt lat="21.32430" lon="105.79692"></trkpt>
+<trkpt lat="21.32416" lon="105.79692"></trkpt>
+<trkpt lat="21.32405" lon="105.79699"></trkpt>
+<trkpt lat="21.32388" lon="105.79745"></trkpt>
+<trkpt lat="21.32353" lon="105.79785"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 310080693</name>
+<trkseg>
+<trkpt lat="21.30426" lon="105.80433"></trkpt>
+<trkpt lat="21.30536" lon="105.80398"></trkpt>
+<trkpt lat="21.30604" lon="105.80388"></trkpt>
+<trkpt lat="21.30633" lon="105.80385"></trkpt>
+<trkpt lat="21.30739" lon="105.80396"></trkpt>
+<trkpt lat="21.30811" lon="105.80391"></trkpt>
+<trkpt lat="21.30829" lon="105.80380"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.30665" lon="105.80144"></trkpt>
+<trkpt lat="21.30684" lon="105.80137"></trkpt>
+<trkpt lat="21.30709" lon="105.80142"></trkpt>
+<trkpt lat="21.30744" lon="105.80190"></trkpt>
+<trkpt lat="21.30757" lon="105.80198"></trkpt>
+<trkpt lat="21.30778" lon="105.80203"></trkpt>
+<trkpt lat="21.30811" lon="105.80204"></trkpt>
+<trkpt lat="21.30892" lon="105.80180"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1025745302</name>
+<trkseg>
+<trkpt lat="21.30383" lon="105.80347"></trkpt>
+<trkpt lat="21.30389" lon="105.80365"></trkpt>
+<trkpt lat="21.30375" lon="105.80384"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chu Thien's Garden</name>
+<trkseg>
+<trkpt lat="21.30488" lon="105.80363"></trkpt>
+<trkpt lat="21.30464" lon="105.80373"></trkpt>
+<trkpt lat="21.30426" lon="105.80433"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1042806671</name>
+<trkseg>
+<trkpt lat="21.30604" lon="105.80388"></trkpt>
+<trkpt lat="21.30601" lon="105.80315"></trkpt>
+<trkpt lat="21.30588" lon="105.80297"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1051855639</name>
+<trkseg>
+<trkpt lat="21.30621" lon="105.80387"></trkpt>
+<trkpt lat="21.30639" lon="105.80405"></trkpt>
+<trkpt lat="21.30657" lon="105.80439"></trkpt>
+<trkpt lat="21.30668" lon="105.80499"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1051855641</name>
+<trkseg>
+<trkpt lat="21.30536" lon="105.80398"></trkpt>
+<trkpt lat="21.30544" lon="105.80420"></trkpt>
+<trkpt lat="21.30547" lon="105.80449"></trkpt>
+<trkpt lat="21.30552" lon="105.80458"></trkpt>
+<trkpt lat="21.30573" lon="105.80468"></trkpt>
+<trkpt lat="21.30580" lon="105.80476"></trkpt>
+<trkpt lat="21.30577" lon="105.80498"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1062018060</name>
+<trkseg>
+<trkpt lat="21.30398" lon="105.80680"></trkpt>
+<trkpt lat="21.30344" lon="105.80644"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chu Thien's Garden</name>
+<trkseg>
+<trkpt lat="21.30601" lon="105.80335"></trkpt>
+<trkpt lat="21.30570" lon="105.80337"></trkpt>
+<trkpt lat="21.30553" lon="105.80357"></trkpt>
+<trkpt lat="21.30517" lon="105.80364"></trkpt>
+<trkpt lat="21.30484" lon="105.80387"></trkpt>
+<trkpt lat="21.30447" lon="105.80401"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chu Thien's Garden</name>
+<trkseg>
+<trkpt lat="21.30455" lon="105.80260"></trkpt>
+<trkpt lat="21.30467" lon="105.80270"></trkpt>
+<trkpt lat="21.30495" lon="105.80276"></trkpt>
+<trkpt lat="21.30500" lon="105.80281"></trkpt>
+<trkpt lat="21.30501" lon="105.80292"></trkpt>
+<trkpt lat="21.30488" lon="105.80317"></trkpt>
+<trkpt lat="21.30486" lon="105.80332"></trkpt>
+<trkpt lat="21.30488" lon="105.80363"></trkpt>
+<trkpt lat="21.30504" lon="105.80371"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Trang Thieu's Trail</name>
+<trkseg>
+<trkpt lat="21.30483" lon="105.80453"></trkpt>
+<trkpt lat="21.30521" lon="105.80465"></trkpt>
+<trkpt lat="21.30557" lon="105.80505"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM steps 1258241157</name>
+<trkseg>
+<trkpt lat="21.30278" lon="105.80301"></trkpt>
+<trkpt lat="21.30308" lon="105.80276"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM steps 1258241158</name>
+<trkseg>
+<trkpt lat="21.30437" lon="105.80317"></trkpt>
+<trkpt lat="21.30421" lon="105.80301"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1266416141</name>
+<trkseg>
+<trkpt lat="21.30751" lon="105.80195"></trkpt>
+<trkpt lat="21.30728" lon="105.80224"></trkpt>
+<trkpt lat="21.30698" lon="105.80244"></trkpt>
+<trkpt lat="21.30665" lon="105.80291"></trkpt>
+<trkpt lat="21.30627" lon="105.80309"></trkpt>
+<trkpt lat="21.30618" lon="105.80319"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM footway 1415580819</name>
+<trkseg>
+<trkpt lat="21.30487" lon="105.80418"></trkpt>
+<trkpt lat="21.30481" lon="105.80436"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.30462" lon="105.80252"></trkpt>
+<trkpt lat="21.30491" lon="105.80226"></trkpt>
+<trkpt lat="21.30546" lon="105.80209"></trkpt>
+<trkpt lat="21.30580" lon="105.80189"></trkpt>
+<trkpt lat="21.30609" lon="105.80165"></trkpt>
+<trkpt lat="21.30645" lon="105.80159"></trkpt>
+<trkpt lat="21.30658" lon="105.80153"></trkpt>
+<trkpt lat="21.30665" lon="105.80144"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1474458464</name>
+<trkseg>
+<trkpt lat="21.30257" lon="105.80675"></trkpt>
+<trkpt lat="21.30279" lon="105.80684"></trkpt>
+<trkpt lat="21.30388" lon="105.80687"></trkpt>
+<trkpt lat="21.30398" lon="105.80680"></trkpt>
+<trkpt lat="21.30442" lon="105.80672"></trkpt>
+<trkpt lat="21.30491" lon="105.80711"></trkpt>
+<trkpt lat="21.30497" lon="105.80710"></trkpt>
+<trkpt lat="21.30504" lon="105.80696"></trkpt>
+<trkpt lat="21.30509" lon="105.80697"></trkpt>
+<trkpt lat="21.30504" lon="105.80734"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1476434263</name>
+<trkseg>
+<trkpt lat="21.30734" lon="105.80177"></trkpt>
+<trkpt lat="21.30673" lon="105.80159"></trkpt>
+<trkpt lat="21.30645" lon="105.80159"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1543157403</name>
+<trkseg>
+<trkpt lat="21.30656" lon="105.80328"></trkpt>
+<trkpt lat="21.30618" lon="105.80319"></trkpt>
+<trkpt lat="21.30601" lon="105.80320"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.30892" lon="105.80180"></trkpt>
+<trkpt lat="21.30903" lon="105.80174"></trkpt>
+<trkpt lat="21.30913" lon="105.80162"></trkpt>
+<trkpt lat="21.30947" lon="105.80158"></trkpt>
+<trkpt lat="21.31076" lon="105.80169"></trkpt>
+<trkpt lat="21.31144" lon="105.80159"></trkpt>
+<trkpt lat="21.31196" lon="105.80162"></trkpt>
+<trkpt lat="21.31202" lon="105.80177"></trkpt>
+<trkpt lat="21.31211" lon="105.80180"></trkpt>
+<trkpt lat="21.31316" lon="105.80173"></trkpt>
+<trkpt lat="21.31354" lon="105.80162"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1051855644</name>
+<trkseg>
+<trkpt lat="21.30698" lon="105.80390"></trkpt>
+<trkpt lat="21.30759" lon="105.80390"></trkpt>
+<trkpt lat="21.30829" lon="105.80380"></trkpt>
+<trkpt lat="21.30904" lon="105.80389"></trkpt>
+<trkpt lat="21.30924" lon="105.80405"></trkpt>
+<trkpt lat="21.30937" lon="105.80391"></trkpt>
+<trkpt lat="21.30963" lon="105.80389"></trkpt>
+<trkpt lat="21.30986" lon="105.80380"></trkpt>
+<trkpt lat="21.30989" lon="105.80407"></trkpt>
+<trkpt lat="21.30977" lon="105.80412"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1062018059</name>
+<trkseg>
+<trkpt lat="21.30543" lon="105.80736"></trkpt>
+<trkpt lat="21.30718" lon="105.80822"></trkpt>
+<trkpt lat="21.30729" lon="105.80840"></trkpt>
+<trkpt lat="21.30748" lon="105.80837"></trkpt>
+<trkpt lat="21.30782" lon="105.80869"></trkpt>
+<trkpt lat="21.30785" lon="105.80869"></trkpt>
+<trkpt lat="21.30796" lon="105.80849"></trkpt>
+<trkpt lat="21.30800" lon="105.80851"></trkpt>
+<trkpt lat="21.30820" lon="105.80862"></trkpt>
+<trkpt lat="21.30850" lon="105.80869"></trkpt>
+<trkpt lat="21.30903" lon="105.80913"></trkpt>
+<trkpt lat="21.30928" lon="105.80910"></trkpt>
+<trkpt lat="21.30928" lon="105.80916"></trkpt>
+<trkpt lat="21.30922" lon="105.80919"></trkpt>
+<trkpt lat="21.30924" lon="105.80926"></trkpt>
+<trkpt lat="21.30977" lon="105.80930"></trkpt>
+<trkpt lat="21.31032" lon="105.80951"></trkpt>
+<trkpt lat="21.31036" lon="105.80959"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Trail</name>
+<trkseg>
+<trkpt lat="21.31321" lon="105.81030"></trkpt>
+<trkpt lat="21.31343" lon="105.81006"></trkpt>
+<trkpt lat="21.31361" lon="105.80999"></trkpt>
+<trkpt lat="21.31424" lon="105.80958"></trkpt>
+<trkpt lat="21.31458" lon="105.80946"></trkpt>
+<trkpt lat="21.31479" lon="105.80946"></trkpt>
+<trkpt lat="21.31495" lon="105.80953"></trkpt>
+<trkpt lat="21.31519" lon="105.80972"></trkpt>
+<trkpt lat="21.31550" lon="105.81017"></trkpt>
+<trkpt lat="21.31555" lon="105.81040"></trkpt>
+<trkpt lat="21.31572" lon="105.81080"></trkpt>
+<trkpt lat="21.31572" lon="105.81129"></trkpt>
+<trkpt lat="21.31560" lon="105.81175"></trkpt>
+<trkpt lat="21.31564" lon="105.81185"></trkpt>
+<trkpt lat="21.31577" lon="105.81194"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1165026792</name>
+<trkseg>
+<trkpt lat="21.31284" lon="105.80706"></trkpt>
+<trkpt lat="21.31290" lon="105.80741"></trkpt>
+<trkpt lat="21.31286" lon="105.80752"></trkpt>
+<trkpt lat="21.31242" lon="105.80783"></trkpt>
+<trkpt lat="21.31230" lon="105.80797"></trkpt>
+<trkpt lat="21.31214" lon="105.80831"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1165026793</name>
+<trkseg>
+<trkpt lat="21.31210" lon="105.80828"></trkpt>
+<trkpt lat="21.31184" lon="105.80853"></trkpt>
+<trkpt lat="21.31141" lon="105.80847"></trkpt>
+<trkpt lat="21.31150" lon="105.80815"></trkpt>
+<trkpt lat="21.31139" lon="105.80728"></trkpt>
+<trkpt lat="21.31118" lon="105.80674"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1177191067</name>
+<trkseg>
+<trkpt lat="21.31497" lon="105.80594"></trkpt>
+<trkpt lat="21.31539" lon="105.80601"></trkpt>
+<trkpt lat="21.31571" lon="105.80595"></trkpt>
+<trkpt lat="21.31589" lon="105.80566"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1177191076</name>
+<trkseg>
+<trkpt lat="21.31568" lon="105.80742"></trkpt>
+<trkpt lat="21.31514" lon="105.80736"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1230515701</name>
+<trkseg>
+<trkpt lat="21.31473" lon="105.80831"></trkpt>
+<trkpt lat="21.31620" lon="105.80818"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1363331298</name>
+<trkseg>
+<trkpt lat="21.31458" lon="105.80946"></trkpt>
+<trkpt lat="21.31476" lon="105.80982"></trkpt>
+<trkpt lat="21.31477" lon="105.81006"></trkpt>
+<trkpt lat="21.31471" lon="105.81044"></trkpt>
+<trkpt lat="21.31481" lon="105.81078"></trkpt>
+<trkpt lat="21.31499" lon="105.81104"></trkpt>
+<trkpt lat="21.31503" lon="105.81187"></trkpt>
+<trkpt lat="21.31531" lon="105.81190"></trkpt>
+<trkpt lat="21.31539" lon="105.81205"></trkpt>
+<trkpt lat="21.31570" lon="105.81202"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1165026794</name>
+<trkseg>
+<trkpt lat="21.31152" lon="105.80694"></trkpt>
+<trkpt lat="21.31139" lon="105.80728"></trkpt>
+<trkpt lat="21.31110" lon="105.80729"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1169786511</name>
+<trkseg>
+<trkpt lat="21.31496" lon="105.80610"></trkpt>
+<trkpt lat="21.31506" lon="105.80611"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1169786512</name>
+<trkseg>
+<trkpt lat="21.31535" lon="105.80600"></trkpt>
+<trkpt lat="21.31528" lon="105.80684"></trkpt>
+<trkpt lat="21.31514" lon="105.80736"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1169786514</name>
+<trkseg>
+<trkpt lat="21.31480" lon="105.80767"></trkpt>
+<trkpt lat="21.31472" lon="105.80742"></trkpt>
+<trkpt lat="21.31448" lon="105.80721"></trkpt>
+<trkpt lat="21.31435" lon="105.80711"></trkpt>
+<trkpt lat="21.31405" lon="105.80701"></trkpt>
+<trkpt lat="21.31356" lon="105.80702"></trkpt>
+<trkpt lat="21.31287" lon="105.80722"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Trail</name>
+<trkseg>
+<trkpt lat="21.31188" lon="105.80420"></trkpt>
+<trkpt lat="21.31203" lon="105.80431"></trkpt>
+<trkpt lat="21.31226" lon="105.80477"></trkpt>
+<trkpt lat="21.31242" lon="105.80500"></trkpt>
+<trkpt lat="21.31264" lon="105.80519"></trkpt>
+<trkpt lat="21.31307" lon="105.80574"></trkpt>
+<trkpt lat="21.31366" lon="105.80623"></trkpt>
+<trkpt lat="21.31433" lon="105.80646"></trkpt>
+<trkpt lat="21.31473" lon="105.80685"></trkpt>
+<trkpt lat="21.31487" lon="105.80705"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1177191066</name>
+<trkseg>
+<trkpt lat="21.31527" lon="105.80690"></trkpt>
+<trkpt lat="21.31490" lon="105.80689"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Ham Lon Trail</name>
+<trkseg>
+<trkpt lat="21.31144" lon="105.80457"></trkpt>
+<trkpt lat="21.31125" lon="105.80448"></trkpt>
+<trkpt lat="21.31100" lon="105.80450"></trkpt>
+<trkpt lat="21.31088" lon="105.80456"></trkpt>
+<trkpt lat="21.31080" lon="105.80448"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1499519732</name>
+<trkseg>
+<trkpt lat="21.30983" lon="105.80515"></trkpt>
+<trkpt lat="21.31006" lon="105.80538"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1499519733</name>
+<trkseg>
+<trkpt lat="21.30989" lon="105.80407"></trkpt>
+<trkpt lat="21.30996" lon="105.80410"></trkpt>
+<trkpt lat="21.31004" lon="105.80397"></trkpt>
+<trkpt lat="21.31034" lon="105.80429"></trkpt>
+<trkpt lat="21.31073" lon="105.80442"></trkpt>
+<trkpt lat="21.31080" lon="105.80448"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1473497630</name>
+<trkseg>
+<trkpt lat="21.31458" lon="105.80946"></trkpt>
+<trkpt lat="21.31448" lon="105.80930"></trkpt>
+<trkpt lat="21.31435" lon="105.80929"></trkpt>
+<trkpt lat="21.31430" lon="105.80923"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1363331302</name>
+<trkseg>
+<trkpt lat="21.31856" lon="105.80736"></trkpt>
+<trkpt lat="21.31872" lon="105.80760"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1169786518</name>
+<trkseg>
+<trkpt lat="21.32026" lon="105.80864"></trkpt>
+<trkpt lat="21.31932" lon="105.80862"></trkpt>
+<trkpt lat="21.31916" lon="105.80874"></trkpt>
+<trkpt lat="21.31914" lon="105.80890"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1171625080</name>
+<trkseg>
+<trkpt lat="21.31989" lon="105.81129"></trkpt>
+<trkpt lat="21.32016" lon="105.81143"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1171625086</name>
+<trkseg>
+<trkpt lat="21.31703" lon="105.80893"></trkpt>
+<trkpt lat="21.31716" lon="105.80912"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1177191070</name>
+<trkseg>
+<trkpt lat="21.31828" lon="105.81160"></trkpt>
+<trkpt lat="21.31818" lon="105.81147"></trkpt>
+<trkpt lat="21.31819" lon="105.81134"></trkpt>
+<trkpt lat="21.31824" lon="105.81120"></trkpt>
+<trkpt lat="21.31825" lon="105.81089"></trkpt>
+<trkpt lat="21.31833" lon="105.81077"></trkpt>
+<trkpt lat="21.31835" lon="105.81020"></trkpt>
+<trkpt lat="21.31844" lon="105.80986"></trkpt>
+<trkpt lat="21.31887" lon="105.80952"></trkpt>
+<trkpt lat="21.31913" lon="105.80940"></trkpt>
+<trkpt lat="21.31948" lon="105.80937"></trkpt>
+<trkpt lat="21.31970" lon="105.80943"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1281379862</name>
+<trkseg>
+<trkpt lat="21.31874" lon="105.80788"></trkpt>
+<trkpt lat="21.31866" lon="105.80828"></trkpt>
+<trkpt lat="21.31872" lon="105.80843"></trkpt>
+<trkpt lat="21.31880" lon="105.80848"></trkpt>
+<trkpt lat="21.31933" lon="105.80844"></trkpt>
+<trkpt lat="21.31945" lon="105.80848"></trkpt>
+<trkpt lat="21.31944" lon="105.80860"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1281379863</name>
+<trkseg>
+<trkpt lat="21.31905" lon="105.80845"></trkpt>
+<trkpt lat="21.31913" lon="105.80864"></trkpt>
+<trkpt lat="21.31921" lon="105.80868"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1363331300</name>
+<trkseg>
+<trkpt lat="21.31940" lon="105.81186"></trkpt>
+<trkpt lat="21.31963" lon="105.81206"></trkpt>
+<trkpt lat="21.31991" lon="105.81258"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1421746922</name>
+<trkseg>
+<trkpt lat="21.31707" lon="105.81320"></trkpt>
+<trkpt lat="21.31714" lon="105.81328"></trkpt>
+<trkpt lat="21.31734" lon="105.81331"></trkpt>
+<trkpt lat="21.31744" lon="105.81341"></trkpt>
+<trkpt lat="21.31763" lon="105.81347"></trkpt>
+<trkpt lat="21.31786" lon="105.81340"></trkpt>
+<trkpt lat="21.31792" lon="105.81352"></trkpt>
+<trkpt lat="21.31816" lon="105.81358"></trkpt>
+<trkpt lat="21.31831" lon="105.81370"></trkpt>
+<trkpt lat="21.31835" lon="105.81379"></trkpt>
+<trkpt lat="21.31829" lon="105.81414"></trkpt>
+<trkpt lat="21.31837" lon="105.81426"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1421746925</name>
+<trkseg>
+<trkpt lat="21.31620" lon="105.80818"></trkpt>
+<trkpt lat="21.31632" lon="105.80820"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 952879580</name>
+<trkseg>
+<trkpt lat="21.31789" lon="105.80776"></trkpt>
+<trkpt lat="21.31803" lon="105.80764"></trkpt>
+<trkpt lat="21.31930" lon="105.80700"></trkpt>
+<trkpt lat="21.31960" lon="105.80655"></trkpt>
+<trkpt lat="21.31979" lon="105.80603"></trkpt>
+<trkpt lat="21.32084" lon="105.80517"></trkpt>
+<trkpt lat="21.32149" lon="105.80487"></trkpt>
+<trkpt lat="21.32177" lon="105.80481"></trkpt>
+<trkpt lat="21.32191" lon="105.80484"></trkpt>
+<trkpt lat="21.32200" lon="105.80495"></trkpt>
+<trkpt lat="21.32209" lon="105.80611"></trkpt>
+<trkpt lat="21.32216" lon="105.80631"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 952879582</name>
+<trkseg>
+<trkpt lat="21.31632" lon="105.80820"></trkpt>
+<trkpt lat="21.31654" lon="105.80847"></trkpt>
+<trkpt lat="21.31698" lon="105.80870"></trkpt>
+<trkpt lat="21.31713" lon="105.80872"></trkpt>
+<trkpt lat="21.31723" lon="105.80867"></trkpt>
+<trkpt lat="21.31762" lon="105.80805"></trkpt>
+<trkpt lat="21.31789" lon="105.80776"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Trail</name>
+<trkseg>
+<trkpt lat="21.31837" lon="105.81426"></trkpt>
+<trkpt lat="21.31855" lon="105.81426"></trkpt>
+<trkpt lat="21.31903" lon="105.81389"></trkpt>
+<trkpt lat="21.31912" lon="105.81388"></trkpt>
+<trkpt lat="21.31980" lon="105.81506"></trkpt>
+<trkpt lat="21.31987" lon="105.81529"></trkpt>
+<trkpt lat="21.32022" lon="105.81581"></trkpt>
+<trkpt lat="21.32026" lon="105.81595"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1169786516</name>
+<trkseg>
+<trkpt lat="21.31620" lon="105.80818"></trkpt>
+<trkpt lat="21.31645" lon="105.80854"></trkpt>
+<trkpt lat="21.31703" lon="105.80893"></trkpt>
+<trkpt lat="21.31715" lon="105.80892"></trkpt>
+<trkpt lat="21.31723" lon="105.80886"></trkpt>
+<trkpt lat="21.31772" lon="105.80816"></trkpt>
+<trkpt lat="21.31835" lon="105.80764"></trkpt>
+<trkpt lat="21.31855" lon="105.80756"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1169786519</name>
+<trkseg>
+<trkpt lat="21.31891" lon="105.80780"></trkpt>
+<trkpt lat="21.31880" lon="105.80795"></trkpt>
+<trkpt lat="21.31876" lon="105.80820"></trkpt>
+<trkpt lat="21.31878" lon="105.80839"></trkpt>
+<trkpt lat="21.31881" lon="105.80842"></trkpt>
+<trkpt lat="21.31894" lon="105.80841"></trkpt>
+<trkpt lat="21.31920" lon="105.80830"></trkpt>
+<trkpt lat="21.31964" lon="105.80844"></trkpt>
+<trkpt lat="21.31984" lon="105.80843"></trkpt>
+<trkpt lat="21.32007" lon="105.80829"></trkpt>
+<trkpt lat="21.32120" lon="105.80702"></trkpt>
+<trkpt lat="21.32144" lon="105.80687"></trkpt>
+<trkpt lat="21.32183" lon="105.80676"></trkpt>
+<trkpt lat="21.32220" lon="105.80640"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1173954304</name>
+<trkseg>
+<trkpt lat="21.32218" lon="105.80470"></trkpt>
+<trkpt lat="21.32209" lon="105.80470"></trkpt>
+<trkpt lat="21.32209" lon="105.80482"></trkpt>
+<trkpt lat="21.32202" lon="105.80482"></trkpt>
+<trkpt lat="21.32197" lon="105.80489"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1174496432</name>
+<trkseg>
+<trkpt lat="21.31587" lon="105.80821"></trkpt>
+<trkpt lat="21.31576" lon="105.80794"></trkpt>
+<trkpt lat="21.31579" lon="105.80769"></trkpt>
+<trkpt lat="21.31568" lon="105.80742"></trkpt>
+<trkpt lat="21.31576" lon="105.80724"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1174496433</name>
+<trkseg>
+<trkpt lat="21.31611" lon="105.80818"></trkpt>
+<trkpt lat="21.31584" lon="105.80734"></trkpt>
+<trkpt lat="21.31570" lon="105.80713"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1145714462</name>
+<trkseg>
+<trkpt lat="21.32375" lon="105.80640"></trkpt>
+<trkpt lat="21.32437" lon="105.80596"></trkpt>
+<trkpt lat="21.32444" lon="105.80586"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1230515702</name>
+<trkseg>
+<trkpt lat="21.32216" lon="105.80631"></trkpt>
+<trkpt lat="21.32225" lon="105.80643"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM track 1363331301</name>
+<trkseg>
+<trkpt lat="21.32234" lon="105.80504"></trkpt>
+<trkpt lat="21.32244" lon="105.80544"></trkpt>
+<trkpt lat="21.32226" lon="105.80582"></trkpt>
+<trkpt lat="21.32217" lon="105.80631"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Lake Trail</name>
+<trkseg>
+<trkpt lat="21.32633" lon="105.80829"></trkpt>
+<trkpt lat="21.32602" lon="105.80853"></trkpt>
+<trkpt lat="21.32596" lon="105.80861"></trkpt>
+<trkpt lat="21.32592" lon="105.80883"></trkpt>
+<trkpt lat="21.32576" lon="105.80900"></trkpt>
+<trkpt lat="21.32562" lon="105.80922"></trkpt>
+<trkpt lat="21.32562" lon="105.80960"></trkpt>
+<trkpt lat="21.32555" lon="105.80985"></trkpt>
+<trkpt lat="21.32538" lon="105.81009"></trkpt>
+<trkpt lat="21.32515" lon="105.81018"></trkpt>
+<trkpt lat="21.32425" lon="105.81024"></trkpt>
+<trkpt lat="21.32395" lon="105.81013"></trkpt>
+<trkpt lat="21.32368" lon="105.81010"></trkpt>
+<trkpt lat="21.32328" lon="105.80962"></trkpt>
+<trkpt lat="21.32283" lon="105.80927"></trkpt>
+<trkpt lat="21.32256" lon="105.80897"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1569959787</name>
+<trkseg>
+<trkpt lat="21.32515" lon="105.81018"></trkpt>
+<trkpt lat="21.32552" lon="105.81045"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1171625081</name>
+<trkseg>
+<trkpt lat="21.32180" lon="105.81588"></trkpt>
+<trkpt lat="21.32189" lon="105.81587"></trkpt>
+<trkpt lat="21.32215" lon="105.81571"></trkpt>
+</trkseg>
+</trk>
+<trk><name>Chom Nui Trail</name>
+<trkseg>
+<trkpt lat="21.32226" lon="105.81636"></trkpt>
+<trkpt lat="21.32216" lon="105.81635"></trkpt>
+<trkpt lat="21.32192" lon="105.81618"></trkpt>
+<trkpt lat="21.32180" lon="105.81588"></trkpt>
+<trkpt lat="21.32154" lon="105.81574"></trkpt>
+<trkpt lat="21.32109" lon="105.81565"></trkpt>
+<trkpt lat="21.32080" lon="105.81567"></trkpt>
+<trkpt lat="21.32008" lon="105.81605"></trkpt>
+</trkseg>
+</trk>
+<trk><name>OSM path 1171625082</name>
+<trkseg>
+<trkpt lat="21.32226" lon="105.81636"></trkpt>
+<trkpt lat="21.32253" lon="105.81678"></trkpt>
+</trkseg>
+</trk>
+</gpx>

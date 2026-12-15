@@ -1,0 +1,2 @@
+(c) OpenStreetMap contributors (ODbL). Elevation: AWS Terrain Tiles (SRTM and others)
+source=osm-render preset=native zooms=12-15 bbox=105.33000,21.03000,105.42000,21.10000 tiles=105

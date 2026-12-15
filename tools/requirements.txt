@@ -1,0 +1,7 @@
+# Trail Slate tools. Python 3.10+ (tested on 3.13). Install into the local venv:
+#   python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt
+pillow>=10.1      # image handling, drawing, fonts (load_default(size) needs 10.1+)
+numpy>=1.24       # palette reduction, contours
+requests>=2.28    # tile, Overpass and DEM fetching
+fitparse>=1.2     # reading Garmin .fit files
+pytest>=7         # tests

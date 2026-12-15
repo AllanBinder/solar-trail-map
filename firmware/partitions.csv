@@ -1,0 +1,40 @@
+# Trail Slate partition table, ESP32-S3-Zero (4 MB flash), with two OTA app
+# slots so firmware can be updated over WiFi with rollback (2026-12-06).
+#
+# THIS TABLE CAN ONLY BE CHANGED OVER USB. A WiFi update writes an app slot,
+# never the table, so on a sealed slate these sizes are final. The first flash
+# of this layout must be over USB: `pio run -e s3zero -t upload` (writes the
+# bootloader, this table, otadata and the app) and then `-t uploadfs` (the
+# LittleFS partition moved, so the old map files are gone).
+#
+# Layout (bootloader at 0x0, this table at 0x8000):
+#   nvs      0x009000  20 KB   unchanged offset and size, so the saved view,
+#                              compass calibration and WiFi network survive
+#   otadata  0x00E000   8 KB   which slot boots + rollback state. 0xE000 is
+#                              also where PlatformIO writes boot_app0.bin on a
+#                              USB upload (selects app0).
+#   app0     0x010000  1152 KB (0x120000 = 1,179,648 bytes)
+#   app1     0x130000  1152 KB
+#   spiffs   0x250000  1728 KB (0x1B0000 = 1,769,472 bytes, 432 blocks of 4 KB)
+#
+# Slot size: the app with WiFi + web server + Update + mDNS measured 991,120
+# bytes (firmware.bin, 2026-12-06, after the review fixes), so a slot leaves
+# 188,528 bytes (19.0 % of the image, 16 % of the slot) of room to grow. Slots must be 64 KB multiples; one step smaller (0x110000)
+# would leave only 13 % and gain 128 KB of map storage. Firmware larger than
+# a slot can never be installed on a sealed slate, so the extra room wins.
+#
+# Filesystem: the Ham Lon pack + trail (1,419,449 bytes of files) occupy 352
+# of the 432 blocks in the LittleFS image (1,441,792 bytes with metadata),
+# leaving about 320 KB. Usable for map packs plus trails: about 1.65 MB
+# (the budget in tools/make_pack.py --budget).
+#
+# The filesystem entry is named "spiffs" because that is the name PlatformIO
+# and the Arduino core look for when building/locating the filesystem image;
+# the image itself is LittleFS (board_build.filesystem = littlefs).
+#
+# Name,   Type, SubType, Offset,   Size,     Flags
+nvs,      data, nvs,     0x9000,   0x5000,
+otadata,  data, ota,     0xe000,   0x2000,
+app0,     app,  ota_0,   0x10000,  0x120000,
+app1,     app,  ota_1,   0x130000, 0x120000,
+spiffs,   data, spiffs,  0x250000, 0x1B0000,

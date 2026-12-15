@@ -1,0 +1,16 @@
+.DS_Store
+.pio/
+.venv/
+cache/
+__pycache__/
+.pytest_cache/
+.backup-*/
+firmware/host/build/
+tools/out/
+tools/regions/build/
+tools/previews/*
+!tools/previews/bavi_trails_z14.png
+!tools/previews/hamlon_trails_z14.png
+# Internal notes, not part of the public repo
+SPEC.md
+firmware/DEVLOG.md
