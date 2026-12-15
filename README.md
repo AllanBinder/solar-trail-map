@@ -60,10 +60,10 @@ compass detection, and updates over WiFi with rollback.
 
 Not proven yet:
 
-- **No GPS position fix so far.** The module is powered and sends data, but the
-  first unit has only ever shown 0 satellites.
-- The compass has not been calibrated or checked against a real one. It is only
-  right when held flat.
+- GPS and compass have had one short test. It found 6 satellites and the arrow
+  showed the right position and heading, but it has not been used on a trail.
+- The compass has not been measured against a real one. It is only right when
+  held flat.
 - The BMM150 compass is supported in code but has never been tested on hardware.
 - Battery life has not been measured.
 
