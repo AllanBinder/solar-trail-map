@@ -56,15 +56,13 @@ Then send the pack over WiFi from the map's own web page. Details:
 ## State of this version (1.3.3)
 
 Works on the first unit: map, buttons, display, battery level, solar charging,
-compass detection, and updates over WiFi with rollback.
+GPS position, compass heading, and updates over WiFi with rollback.
 
 Battery on the first unit: around 20 hours of on time, and about 12 hours in the
 sun to charge. After a flat battery, plug USB-C power in to restart it.
 
 Not proven yet:
 
-- GPS and compass have had one short test. It found 6 satellites and the arrow
-  showed the right position and heading, but it has not been used on a trail.
 - The compass has not been measured against a real one. It is only right when
   held flat.
 - The BMM150 compass is supported in code but has never been tested on hardware.
